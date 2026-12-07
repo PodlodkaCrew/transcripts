@@ -1,19 +1,47 @@
-================================================================================
 📌 ЭПИЗОД #197
-================================================================================
+Название: Podlodka #197 — Персональный репозиторий знаний
+Дата выхода: 2021-01-03
+Длительность: 01:41:17
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/197
+Аудио: https://soundcloud.com/podlodka/podlodka-197-personalnyy-repozitoriy-znaniy
+Ведущие: Егор Толстой
+Гости: Константин Валеев
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Вместе с Константином Валеевым обсудили разные способы и сложности при организации базы знаний. В центре выпуска оказался самый хайповый из подходов на данный момент Zettelkasten. Естественно обсудили софт. По окончанию выпуска Егор побежал переезжать на новый сервис, а Стас писать в блог, чтобы оправдать затраты на ведение репозитория.
 
-📝 НАЗВАНИЕ: Podlodka #197 — Персональный репозиторий знаний
+Поддержи лучший подкаст про IT: http://www.patreon.com/podlodka
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
+Telegram-чат: https://t.me/podlodka
+Telegram-канал: https://t.me/podlodkanews
+Страница в Facebook: http://www.facebook.com/podlodkacast/
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
 
-📅 ДАТА ВЫХОДА: 03.01.2021
+Обзор инструментов от нашего гостя:
+Инструментов для ведения заметок в Zettlekasten много, начиная от просто бумажных карточек как в оригинальной методике Лумана. В принципе подойдёт любой инструмент поддерживающий теги и ссылки между заметками.
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:41:17
+Но есть инструменты поудобнее, специально заточенные под Zettelkasten или же достаточно навороченные штуки, которые можно под него приспособить. Например, сейчас становится популярным Roam Research — онлайн сервис для ведения текстов, очень интересные, рекомендую попробовать.
 
-🔗 ССЫЛКА: https://podlodka.io/197
+- Просто бумажные карточки и ручка
+- Сервисы вроде Wiki, Evernote
+- Connected Text: http://connectedtext.com/
+- Workflowy: https://workflowy.com/
+- Roam Research: https://roamresearch.com/
+- Zettelkasten: http://zettelkasten.danielluedecke.de/en/
+- Zettlr: https://www.zettlr.com/
+- Emacs + Zetteldeft: https://github.com/EFLS/zetteldeft
+- Obsidian: https://obsidian.md/download
+- Foam — набор плагинов для VS Code: https://github.com/foambubble/foam
+- Плагин https://github.com/renerocksai/sublime_zk для Sublime Text
+- nVALT: https://brettterpstra.com/projects/nvalt/
+- The Archive: https://zettelkasten.de/the-archive/
+- The Brain: https://www.thebrain.com/ для Windows
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-197-personalnyy-repozitoriy-znaniy
-
-👥 ГОСТИ:
-  • Константин Валеев
+Лично я пробовал почти их все в итоге остановился:
+- IA Writer на мобильных
+- The Archive, чтобы быстро добавлять заметки на Маке
+- VS Code Foam — для вдумчивой работы над заметками (аналог — Obsidian)
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Константин Валеев рассказывает о различных методах и трудностях в организации персонального репозитория знаний, с акцентом на метод Zettelkasten и обзоре соответствующего программного обеспечения.
@@ -68,43 +96,7 @@
 - Персональная база знаний — это инструмент, ценность которого определяется его активным использованием для синтеза новых идей и создания контента.
 - Важно не увлекаться сложностью системы ради неё самой, а выстроить процесс, который решает конкретные задачи и не создаёт излишнего когнитивного трения.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Вместе с Константином Валеевым обсудили разные способы и сложности при организации базы знаний. В центре выпуска оказался самый хайповый из подходов на данный момент Zettelkasten. Естественно обсудили софт. По окончанию выпуска Егор побежал переезжать на новый сервис, а Стас писать в блог, чтобы оправдать затраты на ведение репозитория.
-
-Поддержи лучший подкаст про IT: http://www.patreon.com/podlodka
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-Telegram-чат: https://t.me/podlodka
-Telegram-канал: https://t.me/podlodkanews
-Страница в Facebook: http://www.facebook.com/podlodkacast/
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
-
-Обзор инструментов от нашего гостя:
-Инструментов для ведения заметок в Zettlekasten много, начиная от просто бумажных карточек как в оригинальной методике Лумана. В принципе подойдёт любой инструмент поддерживающий теги и ссылки между заметками.
-
-Но есть инструменты поудобнее, специально заточенные под Zettelkasten или же достаточно навороченные штуки, которые можно под него приспособить. Например, сейчас становится популярным Roam Research — онлайн сервис для ведения текстов, очень интересные, рекомендую попробовать.
-
-- Просто бумажные карточки и ручка
-- Сервисы вроде Wiki, Evernote
-- Connected Text: http://connectedtext.com/
-- Workflowy: https://workflowy.com/
-- Roam Research: https://roamresearch.com/
-- Zettelkasten: http://zettelkasten.danielluedecke.de/en/
-- Zettlr: https://www.zettlr.com/
-- Emacs + Zetteldeft: https://github.com/EFLS/zetteldeft
-- Obsidian: https://obsidian.md/download
-- Foam — набор плагинов для VS Code: https://github.com/foambubble/foam
-- Плагин https://github.com/renerocksai/sublime_zk для Sublime Text
-- nVALT: https://brettterpstra.com/projects/nvalt/
-- The Archive: https://zettelkasten.de/the-archive/
-- The Brain: https://www.thebrain.com/ для Windows
-
-Лично я пробовал почти их все в итоге остановился:
-- IA Writer на мобильных
-- The Archive, чтобы быстро добавлять заметки на Маке
-- VS Code Foam — для вдумчивой работы над заметками (аналог — Obsidian)
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: обратная связь, инструменты, управление знаниями, zettelkasten, персональная база знаний, markdown, обработка информации, atomic notes, сетевая структура, second brain, obsidian, roam research, foam, граф связей, devonthink
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

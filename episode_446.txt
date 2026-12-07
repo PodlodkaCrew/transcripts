@@ -1,19 +1,57 @@
-================================================================================
 📌 ЭПИЗОД #446
-================================================================================
+Название: Podlodka #446 – AI-агенты и безопасность
+Дата выхода: 2025-10-13
+Длительность: 00:53:00
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/446
+Аудио: https://soundcloud.com/podlodka/podlodka-446
+Ведущие: Стас Цыганов, Анна Симонова
+Гости: Ильдар Исхаков
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+В этом выпуске обсуждаем безопасность AI-агентов: как происходят атаки через tool-calling и промпт-инъекции, и какие угрозы несут недобросовестные тулы и галлюцинации моделей. Разбираемся, что такое MCP-сервера, «USB-C для LLM» и почему одна невинная команда может привести к взлому или утечке.
 
-📝 НАЗВАНИЕ: Podlodka #446 – AI-агенты и безопасность
+В гостях Ильдар Исхаков – основатель компании по безопасности AI-агентов и фанат опенсорса. Ильдар рассказал о концепции «летальной триады» и о том, как сохранить баланс между функциональностью и безопасностью с помощью readonly-режимов, guardrails и паттернов вроде CAMEL.
 
-📅 ДАТА ВЫХОДА: 13.10.2025
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 00:53:00
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
 
-🔗 ССЫЛКА: https://podlodka.io/446
+Ведущие в выпуске:
+Стас Цыганов, Аня Симонова
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-446
+Полезные ссылки:
 
-👥 ГОСТИ:
-  • Ильдар Исхаков
+Archestra.AI
+https://archestra.ai
+
+Блог Simon Willison
+https://simonwillison.net/2025/Sep/18/agents/ 
+
+Статья “Why AI systems may never be secure, and what to do about it”
+https://www.economist.com/science-and-technology/2025/09/22/why-ai-systems-may-never-be-secure-and-what-to-do-about-it 
+
+Статья “Anthropic: How we built our multi-agent research system”
+https://simonwillison.net/2025/Jun/14/multi-agent-research-system/ 
+
+Статья “An Introduction to Google’s Approach to AI Agent Security”
+https://simonwillison.net/2025/Jun/15/ai-agent-security/ 
+
+Google's Approach for Secure AI Agents
+https://research.google/pubs/an-introduction-to-googles-approach-for-secure-ai-agents/ 
+
+Статья “Design Patterns for Securing LLM Agents against Prompt Injections”
+https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/
+
+Код для статьи "Defeating Prompt Injections by Design"
+https://github.com/google-research/camel-prompt-injection 
+
+Статья “CaMeL offers a promising new direction for mitigating prompt injection attacks“
+https://simonwillison.net/2025/Apr/11/camel/ 
+
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Ильдар Исхаков рассказывает о безопасности AI-агентов, обсуждая атаки через tool-calling и промпт-инъекции, а также концепцию «летальной триады» и методы сохранения баланса между функциональностью и безопасностью.
@@ -59,52 +97,7 @@
 - Безопасность **AI-агентов** требует системного подхода, основанного на строгих правилах и архитектурных паттернах, а не только на попытках «научить» модель быть безопасной.
 - Ключевая задача — изолировать обработку недоверенных данных от выполнения действий, имеющих доступ к приватной информации и внешним системам.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-В этом выпуске обсуждаем безопасность AI-агентов: как происходят атаки через tool-calling и промпт-инъекции, и какие угрозы несут недобросовестные тулы и галлюцинации моделей. Разбираемся, что такое MCP-сервера, «USB-C для LLM» и почему одна невинная команда может привести к взлому или утечке.
-
-В гостях Ильдар Исхаков – основатель компании по безопасности AI-агентов и фанат опенсорса. Ильдар рассказал о концепции «летальной триады» и о том, как сохранить баланс между функциональностью и безопасностью с помощью readonly-режимов, guardrails и паттернов вроде CAMEL.
-
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
-
-Ведущие в выпуске:
-Стас Цыганов, Аня Симонова
-
-Полезные ссылки:
-
-Archestra.AI
-https://archestra.ai
-
-Блог Simon Willison
-https://simonwillison.net/2025/Sep/18/agents/ 
-
-Статья “Why AI systems may never be secure, and what to do about it”
-https://www.economist.com/science-and-technology/2025/09/22/why-ai-systems-may-never-be-secure-and-what-to-do-about-it 
-
-Статья “Anthropic: How we built our multi-agent research system”
-https://simonwillison.net/2025/Jun/14/multi-agent-research-system/ 
-
-Статья “An Introduction to Google’s Approach to AI Agent Security”
-https://simonwillison.net/2025/Jun/15/ai-agent-security/ 
-
-Google's Approach for Secure AI Agents
-https://research.google/pubs/an-introduction-to-googles-approach-for-secure-ai-agents/ 
-
-Статья “Design Patterns for Securing LLM Agents against Prompt Injections”
-https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/
-
-Код для статьи "Defeating Prompt Injections by Design"
-https://github.com/google-research/camel-prompt-injection 
-
-Статья “CaMeL offers a promising new direction for mitigating prompt injection attacks“
-https://simonwillison.net/2025/Apr/11/camel/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: ai-агенты, безопасность, уязвимости, llm, промпт-инъекция, dual llm, паттерны защиты, летальная триада, изолирование операций, недоверенный контент, приватные данные, коммуникация наружу, small language models, архитектурные паттерны, графана
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

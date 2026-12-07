@@ -1,19 +1,42 @@
-================================================================================
 📌 ЭПИЗОД #439
-================================================================================
+Название: Podlodka #439 – Как рассуждают LLM
+Дата выхода: 2025-08-26
+Длительность: 01:34:08
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/439
+Аудио: https://soundcloud.com/podlodka/podlodka-439
+Ведущие: Екатерина Петрова, Егор Толстой
+Гости: Евгений Никишин
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Один из главных вау-эффектов текущего поколения LLM – когда ты впервые видишь, как AI рассуждает перед тем, как выдать ответ на сложный вопрос. Чтобы разобраться с тем, что происходит у таких моделей под капотом, как их обучают и верифицируют результаты работы, мы пригласили Евгения Никишина, исследователя из OpenAI, работающего над масштабированием reasoning моделей и test-time compute.
 
-📝 НАЗВАНИЕ: Podlodka #439 – Как рассуждают LLM
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
 
-📅 ДАТА ВЫХОДА: 26.08.2025
+Ведущие в выпуске:
+Катя Петрова, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:34:08
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/439
+Личный сайт Жени 
+https://evgenii-nikishin.github.io/ 
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-439
+Learning to reason with LLMs 
+https://openai.com/index/learning-to-reason-with-llms/
 
-👥 ГОСТИ:
-  • Евгений Никишин
+Бумага “The Illusion of Thinking” от Apple
+https://machinelearning.apple.com/research/illusion-of-thinking
+
+DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning
+https://arxiv.org/abs/2501.12948
+
+Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
+https://arxiv.org/abs/2201.11903 
+
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Евгений Никишин рассказывает о том, как работают LLM, их обучение и верификация результатов, а также о масштабировании моделей reasoning.
@@ -67,37 +90,7 @@
 - **Reasoning-модели**, обученные с помощью **Reinforcement Learning**, представляют собой новую парадигму в развитии LLM, позволяя решать более сложные и нетривиальные задачи.
 - Основные направления дальнейшего развития — увеличение автономности моделей для решения комплексных задач и применение **RL** в новых областях, в первую очередь в **робототехнике (Robotics)**.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Один из главных вау-эффектов текущего поколения LLM – когда ты впервые видишь, как AI рассуждает перед тем, как выдать ответ на сложный вопрос. Чтобы разобраться с тем, что происходит у таких моделей под капотом, как их обучают и верифицируют результаты работы, мы пригласили Евгения Никишина, исследователя из OpenAI, работающего над масштабированием reasoning моделей и test-time compute.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
-
-Ведущие в выпуске:
-Катя Петрова, Егор Толстой
-
-Полезные ссылки:
-
-Личный сайт Жени 
-https://evgenii-nikishin.github.io/ 
-
-Learning to reason with LLMs 
-https://openai.com/index/learning-to-reason-with-llms/
-
-Бумага “The Illusion of Thinking” от Apple
-https://machinelearning.apple.com/research/illusion-of-thinking
-
-DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning
-https://arxiv.org/abs/2501.12948
-
-Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
-https://arxiv.org/abs/2201.11903
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: reasoning модели, large language models, reinforcement learning, chain of thought, test-time compute scaling, openai, обучение с подкреплением, функция награды, инференс, deepseek, qwen, alpha go, robotics
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

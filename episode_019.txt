@@ -1,19 +1,32 @@
-================================================================================
 📌 ЭПИЗОД #19
-================================================================================
+Название: Podlodka #19 – DISCOVER, JIT-компиляция для Swift, CoreML и конференция ADDC
+Дата выхода: 2017-08-06
+Длительность: 01:47:24
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/19
+Аудио: https://soundcloud.com/podlodka/podlodka-19-discover-jit-kompilyatsiya-dlya-swift-coreml-i-konferentsiya-addc
+Ведущие: Глеб Новик, Стас Цыганов, Егор Толстой
+Гости: Александр Зимин
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Очередной разговорный выпуск – такие мы планируем записывать каждый месяц. В этот раз мы позвали Александра Зимина, который поведал нам о своих карьерных планах, а заодно поучаствовал в обсуждении нескольких актуальных тем: DISCOVER, JIT-компиляцию для Swift, CoreML и конференцию ADDC.
 
-📝 НАЗВАНИЕ: Podlodka #19 – DISCOVER, JIT-компиляция для Swift, CoreML и конференция ADDC
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 06.08.2017
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: t.me/podlodka 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: twitter.com/PodlodkaPodcast 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:47:24
-
-🔗 ССЫЛКА: https://podlodka.io/19
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-19-discover-jit-kompilyatsiya-dlya-swift-coreml-i-konferentsiya-addc
-
-👥 ГОСТИ:
-  • Александр Зимин
+Содержание и ссылки:
+- 00:00:21 - Представляем гостя
+- 00:01:40 - Саша рассказывает про планы
+- 00:06:47 - DISCOVER, just another architecture? - http://tech.gotinder.com/the-new-swipe-right-with-swift/
+- 00:35:45 - Процесс тестирования в Badoo - https://habrahabr.ru/company/badoo/blog/334034/
+- 00:56:40 - JIT компиляция для server-side Swift - https://lists.swift.org/pipermail/swift-evolution/Week-of-Mon-20170710/037970.html
+- 01:14:20 - Немного про CoreML - https://goo.gl/b6RWVx
+- 01:30:47 - ADDC'17 - https://www.youtube.com/playlist?list=PLwR4QwnnbBuJbeU_7CTBzUQn9Z3C05Q_m
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Александр Зимин рассказывает о своих карьерных планах и обсуждает DISCOVER, JIT-компиляцию для Swift, CoreML и конференцию ADDC.
@@ -64,28 +77,7 @@
 - Выпуск охватил широкий спектр тем: от критики сложных архитектур и процессов разработки до глубоких технических концепций, таких как JIT-компиляция и `Core ML`.
 - Общий тренд — упрощение сложных технологий для массового использования и повышение ответственности разработчиков за конечный продукт.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Очередной разговорный выпуск – такие мы планируем записывать каждый месяц. В этот раз мы позвали Александра Зимина, который поведал нам о своих карьерных планах, а заодно поучаствовал в обсуждении нескольких актуальных тем: DISCOVER, JIT-компиляцию для Swift, CoreML и конференцию ADDC.
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: t.me/podlodka 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: twitter.com/PodlodkaPodcast 
-
-Содержание и ссылки:
-- 00:00:21 - Представляем гостя
-- 00:01:40 - Саша рассказывает про планы
-- 00:06:47 - DISCOVER, just another architecture? - http://tech.gotinder.com/the-new-swipe-right-with-swift/
-- 00:35:45 - Процесс тестирования в Badoo - https://habrahabr.ru/company/badoo/blog/334034/
-- 00:56:40 - JIT компиляция для server-side Swift - https://lists.swift.org/pipermail/swift-evolution/Week-of-Mon-20170710/037970.html
-- 01:14:20 - Немного про CoreML - https://goo.gl/b6RWVx
-- 01:30:47 - ADDC'17 - https://www.youtube.com/playlist?list=PLwR4QwnnbBuJbeU_7CTBzUQn9Z3C05Q_m
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: ios, архитектура, clean architecture, dci, badoo, core ml, машинное обучение, jit компиляция, swift, exploratory testing, cocoaheads, addc, sugar api, nlp, lean architecture
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

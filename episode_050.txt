@@ -1,19 +1,55 @@
-================================================================================
 📌 ЭПИЗОД #50
-================================================================================
+Название: Podlodka #50 – Kotlin и Swift
+Дата выхода: 2018-03-11
+Длительность: 01:58:40
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/50
+Аудио: https://soundcloud.com/podlodka/podlodka-50-kotlin-i-swift
+Ведущие: Егор Толстой, Стас Цыганов
+Гости: Николай Иготти, Александр Бабаев
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+На наш юбилей мы свели в одном выпуске адептов двух главных языков современной мобильной разработки – Николая Иготти, техлида проекта Kotlin/Native в JetBrains, и Шурика Бабаева, технического руководителя питерского офиса RedMadRobot. Очень много говорили про особенности интеропа, синтаксиса, работы с памятью и других языковых особенностях. И, что особенно ценно, очень много нового узнали про Kotlin/Native. 
 
-📝 НАЗВАНИЕ: Podlodka #50 – Kotlin и Swift
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 11.03.2018
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:58:40
+Содержание:
+- 00:00:45 - Знакомство с гостями
+- 00:03:20 - Про цель выпуска
+- 00:04:13 - История развития Kotlin
+- 00:07:40 - История развития Swift
+- 00:09:00 - Интероп
+- 00:20:00 - Управление памятью
+- 00:29:55 - Языковые особенности
+- 01:02:20 - Синтаксис языков
+- 01:19:35 - Тулинг
+- 01:39:40 - Будущее Kotlin и Swift
+- 01:51:40 - Трудности перехода между языками
 
-🔗 ССЫЛКА: https://podlodka.io/50
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-50-kotlin-i-swift
-
-👥 ГОСТИ:
-  • Николай Иготти, Шурик Бабаев
+Полезные ссылки:
+- Общая информация о Котлине
+  https://kotlinlang.org/
+- Попробовать Котлин онлайн
+  https://try.kotlinlang.org 
+- Репозиторий Kotlin/Native
+  https://github.com/JetBrains/kotlin-native 
+- Разделение кода между разными мобильными платформами
+  https://github.com/JetBrains/kotlin-native/tree/master/samples/calculator 
+- Общая информация про Swift
+ https://swift.org 
+- Книга “The Swift Programming Language”
+ https://itunes.apple.com/book/id881256329 
+- Swift is like Kotlin
+ http://nilhcem.com/swift-is-like-kotlin/ 
+- Design Patterns in Swift Compare Kotlin
+  https://github.com/NikAshanin/Design-Patterns-In-Swift-Compare-Kotlin
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Николай Иготти и Шурик Бабаев рассказывают о сравнении Kotlin и Swift, обсуждая особенности интеропа, синтаксиса, работы с памятью и языковые особенности, а также делятся новыми знаниями о Kotlin/Native.
@@ -96,51 +132,7 @@
 - `Kotlin` и `Swift` — синтаксически и идеологически близкие языки, что значительно упрощает переход между ними. Основные различия лежат в экосистемах и платформах.
 - `Kotlin Native` позиционируется как прагматичное решение для переиспользования бизнес-логики между iOS и Android, делая ставку на качественный инструментарий и бесшовный интероп.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-На наш юбилей мы свели в одном выпуске адептов двух главных языков современной мобильной разработки – Николая Иготти, техлида проекта Kotlin/Native в JetBrains, и Шурика Бабаева, технического руководителя питерского офиса RedMadRobot. Очень много говорили про особенности интеропа, синтаксиса, работы с памятью и других языковых особенностях. И, что особенно ценно, очень много нового узнали про Kotlin/Native. 
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Содержание:
-- 00:00:45 - Знакомство с гостями
-- 00:03:20 - Про цель выпуска
-- 00:04:13 - История развития Kotlin
-- 00:07:40 - История развития Swift
-- 00:09:00 - Интероп
-- 00:20:00 - Управление памятью
-- 00:29:55 - Языковые особенности
-- 01:02:20 - Синтаксис языков
-- 01:19:35 - Тулинг
-- 01:39:40 - Будущее Kotlin и Swift
-- 01:51:40 - Трудности перехода между языками
-
-Полезные ссылки:
-- Общая информация о Котлине
-  https://kotlinlang.org/
-- Попробовать Котлин онлайн
-  https://try.kotlinlang.org 
-- Репозиторий Kotlin/Native
-  https://github.com/JetBrains/kotlin-native 
-- Разделение кода между разными мобильными платформами
-  https://github.com/JetBrains/kotlin-native/tree/master/samples/calculator 
-- Общая информация про Swift
-   https://swift.org 
-- Книга “The Swift Programming Language”
-   https://itunes.apple.com/book/id881256329 
-- Swift is like Kotlin
-   http://nilhcem.com/swift-is-like-kotlin/ 
-- Design Patterns in Swift Compare Kotlin
-  https://github.com/NikAshanin/Design-Patterns-In-Swift-Compare-Kotlin
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: kotlin, swift, kotlin native, interop, arc, swift evolution, extensions, enums, nullability, generics, intellij idea, xcode, server-side, coroutines, swiftnio
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #104
-================================================================================
+Название: Podlodka #104 — DevOps
+Дата выхода: 2019-03-25
+Длительность: 02:13:19
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/104
+Аудио: https://soundcloud.com/podlodka/podlodka-104-devops
+Ведущие: Екатерина Петрова
+Гости: Иван Евтухович
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Если вы все еще думаете, что DevOps — это новый модный вид системных администраторов, то мы идем к вам! История DevOps, основные практики, используемые технологии, успешные и не очень кейсы внедрения  — как всегда, копнули в тему глубоко. Не забыли и про корни, затронув тему мобильного девопса. Погружаться помогал Иван Евтухович, CEO Express 42: ребята помогают компаниям внедрять DevOps уже более 5 лет. 
+P.S И, конечно, выпуск не был бы полным без закапывания термина "DevOps-инженер"!
 
-📝 НАЗВАНИЕ: Podlodka #104 — DevOps
+Поддержи лучший подкаст про разработку:
+[www.patreon.com/podlodka]
 
-📅 ДАТА ВЫХОДА: 25.03.2019
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:13:19
+Telegram-чат: [t.me/podlodka]
+Telegram-канал: [t.me/podlodkanews]
+Страница в Facebook: [www.facebook.com/podlodkacast/]
+Twitter-аккаунт: [twitter.com/PodlodkaPodcast]
 
-🔗 ССЫЛКА: https://podlodka.io/104
+Полезные ссылки:
+* DevOpsDays - https://www.devopsdays.org/
+* State Of DevOps Report - https://devops-research.com/research.html
+* Техрадар ThoughtWorks - https://www.thoughtworks.com/radar
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-104-devops
+Книги:
+* Проект Феникс - https://www.ozon.ru/context/detail/id/33436922/
+* Философия DevOps - https://www.ozon.ru/context/detail/id/140385054/
+* Руководство по DevOps - https://www.ozon.ru/context/detail/id/147167144/
+* Accelerate -  https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339
 
-👥 ГОСТИ:
-  • Иван Евтухович
+Конференции и митапы:
+* Московский DevOps Meetup - https://www.meetup.com/DevOps-Moscow-in-Russian/
+* Онлайн-конференция по DevOps 25 апреля - https://devopsmarathon.ru/
+
+Будущее:
+* Проект облачной IDE Che - https://www.eclipse.org/che/
+* Один из serverless фреймворков - https://serverless.com/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Иван Евтухович рассказывает о DevOps, включая историю, основные практики, технологии, кейсы внедрения и мобильный девопс, а также развенчивает мифы о "DevOps-инженере".
@@ -67,41 +93,7 @@
 - DevOps — это в первую очередь культурный и процессный сдвиг, направленный на совместную ответственность команд за продукт.
 - Главная цель — ускорение поставки ценности пользователю через автоматизацию, быструю обратную связь и устранение барьеров между отделами.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Если вы все еще думаете, что DevOps — это новый модный вид системных администраторов, то мы идем к вам! История DevOps, основные практики, используемые технологии, успешные и не очень кейсы внедрения  — как всегда, копнули в тему глубоко. Не забыли и про корни, затронув тему мобильного девопса. Погружаться помогал Иван Евтухович, CEO Express 42: ребята помогают компаниям внедрять DevOps уже более 5 лет. 
-P.S И, конечно, выпуск не был бы полным без закапывания термина "DevOps-инженер"!
-
-Поддержи лучший подкаст про разработку:
-[www.patreon.com/podlodka]
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-
-Telegram-чат: [t.me/podlodka]
-Telegram-канал: [t.me/podlodkanews]
-Страница в Facebook: [www.facebook.com/podlodkacast/]
-Twitter-аккаунт: [twitter.com/PodlodkaPodcast]
-
-Полезные ссылки:
-* DevOpsDays - https://www.devopsdays.org/
-* State Of DevOps Report - https://devops-research.com/research.html
-* Техрадар ThoughtWorks - https://www.thoughtworks.com/radar
-
-Книги:
-* Проект Феникс - https://www.ozon.ru/context/detail/id/33436922/
-* Философия DevOps - https://www.ozon.ru/context/detail/id/140385054/
-* Руководство по DevOps - https://www.ozon.ru/context/detail/id/147167144/
-* Accelerate -  https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339
-
-Конференции и митапы:
-* Московский DevOps Meetup - https://www.meetup.com/DevOps-Moscow-in-Russian/
-* Онлайн-конференция по DevOps 25 апреля - https://devopsmarathon.ru/
-
-Будущее:
-* Проект облачной IDE Che - https://www.eclipse.org/che/
-* Один из serverless фреймворков - https://serverless.com/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: devops, инфраструктура как код, continuous delivery, автоматизированное тестирование, микросервисная архитектура, kubernetes, docker, sre, immutable server, канареечные релизы, prometheus, elk stack, serverless, unikernels, agile
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

@@ -1,7 +1,53 @@
 📌 ЭПИЗОД #504
-📝 НАЗВАНИЕ: Podlodka #504 – AI в легаси проектах
-📅 ДАТА ВЫХОДА: 2026-11-23
-🔗 ССЫЛКА: https://podlodka.io/504
+Название: Podlodka #504 – AI в легаси проектах
+Дата выхода: 2026-11-23
+Длительность: 02:14:03
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/504
+Аудио: https://soundcloud.com/podlodka/podlodka-504
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Сергей Тепляков
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Сергей Тепляков внедряет агентскую разработку в Microsoft в одни из самых сложных инженерных систем, которые можно себе представить – например, Azure Core или MSBuild. И он хорошо понимает, откуда берется сложность работы с агентами в таких проектах. В выпуске мы обсуждаем, как постепенно менять SDLC в таких проектах, какие инженерные практики сохраняют свою ценность, как сохранять контроль над кодовой базой и в чем ценность человека в этом процессе.
+
+Хочешь стать главным экспертом по AI в своей команде? Один из лучших способов – перенимать опыт у тех, кто уже внедряет AI и набивает шишки на практике. Вступай в Podlodka AI Engineers Club – закрытое сообщество 900 инженеров c еженедельными воркшопами, активным чатом и огромной базой знаний.
+https://podlodka.ai
+
+Реклама. ИП Толстая, ИНН 507503278104, erid: 2SDnjdiVwXz
+
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
+
+Ведущие в выпуске:
+Евгений Кателла, Егор Толстой
+
+Полезные ссылки:
+
+Youtube-канал 
+https://www.youtube.com/@DissectingTheCode
+
+Gihub 
+https://github.com/SergeyTeplyakov
+
+Self-Review canvas for Github Copilot App 
+https://github.com/SergeyTeplyakov/Self-Review
+
+Mastering C# course on DomeTrain 
+https://dometrain.com/course/mastering-csharp/
+
+Blog 
+https://sergeyteplyakov.github.io/Blog/
+
+X 
+https://x.com/STeplyakov
+
+Microsoft PDD Kit
+https://githubnext.com/projects/pdd-kit/ 
+
+
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

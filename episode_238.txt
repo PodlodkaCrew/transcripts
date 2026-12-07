@@ -1,19 +1,55 @@
-================================================================================
 📌 ЭПИЗОД #238
-================================================================================
+Название: Podlodka #238 – JavaScript
+Дата выхода: 2021-10-18
+Длительность: 01:51:41
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/238
+Аудио: https://soundcloud.com/podlodka/podlodka-238-javascript
+Ведущие: Стас Цыганов, Екатерина Петрова
+Гости: Артем Кобзарь
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Лучший выпуск про лучший язык программирования с лучшим гостем, а в гости пришел наш коллега по подкастном цеху, автор Hegel.js, а с недавних пор еще и разработчик из команды Kotlin/JS & Wasm: Артем Кобзарь. Начали с истории появления JS, традиционно для языковых выпусков обсудили сильные и слабые is not a function стороны, а закончили обсуждением как его выучить по-настоящему. Ведь большинство разработчиков не столько пишут на JS, сколько на фреймворках.
 
-📝 НАЗВАНИЕ: Podlodka #238 – JavaScript
+Гибкая и надежная IT-инфраструктура для игровых разработчиков в Selectel: https://slc.tl/Wcp8O
 
-📅 ДАТА ВЫХОДА: 18.10.2021
+Вчера стартанули Podlodka Android Crew! https://podlodka.io/droidcrew Промик для слушателей: DEBUG_IT_ALL
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:51:41
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-🔗 ССЫЛКА: https://podlodka.io/238
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-238-javascript
+Ведущие в выпуске:
+Стас Цыганов, Катя Петрова
 
-👥 ГОСТИ:
-  • Артем Кобзарь
+Полезные ссылки:
+Соцсети Артема:
+Twitter: https://twitter.com/rage_monk
+GitHub: https://github.com/JSMonk
+UnderJS: https://underjs.ru/
+JavaScript.Ninja: https://javascript.ninja/
+
+EcmaScript Spec (https://tc39.es/ecma262/)
+Ссылка на stage 2,3,4 пропозалы (https://github.com/tc39/proposals)
+Лендос от JB про историю js (https://www.jetbrains.com/ru-ru/lp/javascript-25/)
+Статья про JIT в JavaScriptCore (https://webkit.org/blog/10308/speculation-in-javascriptcore/)
+Hermes JS(https://github.com/facebook/hermes)
+Napa.js (https://github.com/microsoft/napajs)
+UnderJS Выпуск про баг в V8 (https://underjs.ru/podcast/2019/10/08/deoptimizing-v8-react.html)
+
+Книги:
+You Don't Know JS:
+https://www.amazon.com/gp/bookseries/B01N9EBP9V
+
+Выразительный JS: 
+https://www.litres.ru/mareyn-haverbeke/vyrazitelnyy-javascript-sovremennoe-veb-programm-50447564/
+
+Твитч канал Старцев: https://m.twitch.tv/codehag/home
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Артем Кобзарь рассказывает о JavaScript, его истории, сильных и слабых сторонах, а также о том, как его выучить по-настоящему, учитывая зависимость разработчиков от фреймворков.
@@ -79,51 +115,7 @@
 - JavaScript эволюционировал из простого скриптового языка для анимаций в мощную универсальную платформу для создания приложений любого типа.
 - Его главная сила — активное сообщество и богатая экосистема, которая, однако, порождает сложность и фрагментацию.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Лучший выпуск про лучший язык программирования с лучшим гостем, а в гости пришел наш коллега по подкастном цеху, автор Hegel.js, а с недавних пор еще и разработчик из команды Kotlin/JS & Wasm: Артем Кобзарь. Начали с истории появления JS, традиционно для языковых выпусков обсудили сильные и слабые is not a function стороны, а закончили обсуждением как его выучить по-настоящему. Ведь большинство разработчиков не столько пишут на JS, сколько на фреймворках.
-
-Гибкая и надежная IT-инфраструктура для игровых разработчиков в Selectel: https://slc.tl/Wcp8O
-
-Вчера стартанули Podlodka Android Crew! https://podlodka.io/droidcrew Промик для слушателей: DEBUG_IT_ALL
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Стас Цыганов, Катя Петрова
-
-Полезные ссылки:
-Соцсети Артема:
-Twitter: https://twitter.com/rage_monk
-GitHub: https://github.com/JSMonk
-UnderJS: https://underjs.ru/
-JavaScript.Ninja: https://javascript.ninja/
-
-EcmaScript Spec (https://tc39.es/ecma262/)
-Ссылка на stage 2,3,4 пропозалы (https://github.com/tc39/proposals)
-Лендос от JB про историю js (https://www.jetbrains.com/ru-ru/lp/javascript-25/)
-Статья про JIT в JavaScriptCore (https://webkit.org/blog/10308/speculation-in-javascriptcore/)
-Hermes JS(https://github.com/facebook/hermes)
-Napa.js (https://github.com/microsoft/napajs)
-UnderJS Выпуск про баг в V8 (https://underjs.ru/podcast/2019/10/08/deoptimizing-v8-react.html)
-
-Книги:
-You Don't Know JS:
-https://www.amazon.com/gp/bookseries/B01N9EBP9V
-
-Выразительный JS: 
-https://www.litres.ru/mareyn-haverbeke/vyrazitelnyy-javascript-sovremennoe-veb-programm-50447564/
-
-Твитч канал Старцев: https://m.twitch.tv/codehag/home
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: javascript, ecmascript, v8, node.js, прототипное наследование, асинхронность, react, vue, angular, web workers, electron, jit-компиляция, спекулятивные оптимизации, tc39, слабая типизация
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

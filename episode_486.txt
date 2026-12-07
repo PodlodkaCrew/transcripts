@@ -1,7 +1,59 @@
 📌 ЭПИЗОД #486
-📝 НАЗВАНИЕ: Podlodka #486 – Spec-Driven Development
-📅 ДАТА ВЫХОДА: 2026-07-20
-🔗 ССЫЛКА: https://podlodka.io/486
+Название: Podlodka #486 – Spec-Driven Development
+Дата выхода: 2026-07-20
+Длительность: 02:17:45
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/486
+Аудио: https://soundcloud.com/podlodka/podlodka-486
+Ведущие: Егор Толстой, Стас Цыганов
+Гости: Алексей Верховский
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+В разработке с агентами нам больше всего не хватает контроля за результатом и уверенности в нем. Один из способов их получить – использовать подход Spec-Driven Development, в котором перед тем, как отправить агента писать код, мы готовим ему понятное описание задачи и с продуктовой, и с архитектурной стороны. Вместе с Алексеем Верховским, мейнтейнером фреймворка BMAD, мы разбираемся во всех прикладных вопросах вокруг разработки по SDD.
+
+А если вы хотите вкатиться не только в SDD, но и в другие практики AI разработки, вступайте в наше закрытое сообщество Podlodka AI Engineers Club – закрытый чат, еженедельные стримы, хакатоны.
+https://podlodka.ai
+
+
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
+
+Ведущие в выпуске:
+ Егор Толстой, Стас Цыганов
+
+Полезные ссылки:
+
+BMAD Method
+https://github.com/bmad-code-org/BMAD-METHOD 
+
+Quick Dev skill explainer – скилл, покрывающий весь цикл одной coding-сессии целиком
+https://docs.bmad-method.org/explanation/quick-dev/
+
+OpenSpec
+https://github.com/Fission-AI/OpenSpec/
+
+Lost in the Middle: How Language Models Use Long Contexts
+https://arxiv.org/abs/2307.03172 
+
+Classifier Context Rot: Monitor Performance Degrades with Context Length
+https://arxiv.org/abs/2605.12366 
+
+No Silver Bullet
+https://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf 
+
+Tracer Bullets — The Pragmatic Programmer concept, explained
+https://www.barbarianmeetscoding.com/notes/books/pragmatic-programmer/tracer-bullets/ 
+
+From Plan to Action: How Well Do Agents Follow the Plan?
+https://arxiv.org/abs/2604.12147 
+
+Cross-Context Review: Improving LLM Output Quality by Separating Production and Review Sessions
+https://arxiv.org/html/2603.12123 
+
+Understanding Spec-Driven-Development: Kiro, Spec-Kit, and Tessl
+https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html 
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

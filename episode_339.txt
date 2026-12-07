@@ -1,19 +1,50 @@
-================================================================================
 📌 ЭПИЗОД #339
-================================================================================
+Название: Podlodka #339 – Кодировки текста
+Дата выхода: 2023-09-25
+Длительность: 01:09:50
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/339
+Аудио: https://soundcloud.com/podlodka/podlodka-339
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Никита Прокопов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+There is no such thing as a plain text. Мы позвали в гости Никиту Прокопова, автора Fira Code, и разработчика сразу нескольких UI фреймворков, чтобы поговорить о том, как компьютеры работают с текстом. Тема большая, поэтому первый выпуск мы решили посвятить исключительно кодировкам: истории их развития, принципам работы и самым странным проблемам, с которыми предстоит столкнуться при их использовании. Предупреждаем – после прослушивания этого выпуска вам станет сложнее спать по ночам!
 
-📝 НАЗВАНИЕ: Podlodka #339 – Кодировки текста
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-📅 ДАТА ВЫХОДА: 25.09.2023
+Ведущие в выпуске:
+Евгений Кателла, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:09:50
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/339
+The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets
+https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-339
+Декодер от Лебедева
+https://www.artlebedev.ru/decoder/
 
-👥 ГОСТИ:
-  • Никита Прокопов
+Encodings of Japanese
+https://www.sljfaq.org/afaq/encodings.html
+
+Downloading ICU
+https://icu.unicode.org/download
+
+Emoji under the hood
+https://tonsky.me/blog/emoji/
+
+Твит про болгарицу
+https://twitter.com/nikitonsky/status/1171115067112398849
+
+Unicode
+https://home.unicode.org/
+
+Adopt a unicode character
+https://home.unicode.org/adopt-a-character/about-adopt-a-character/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Никита Прокопов рассказывает о кодировках текста, их истории развития, принципах работы и странных проблемах, с которыми можно столкнуться при их использовании в подкасте Podlodka #339.
@@ -52,46 +83,7 @@
 - **Unicode** решил проблему несовместимости кодировок, но ввёл новые уровни сложности, требующие понимания графемных кластеров, нормализации и локалей.
 - В следующем выпуске планируется обсудить пайплайн отображения текста: от байтов до пикселей на экране, включая работу со шрифтами, лэйаутом и растеризацией.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-There is no such thing as a plain text. Мы позвали в гости Никиту Прокопова, автора Fira Code, и разработчика сразу нескольких UI фреймворков, чтобы поговорить о том, как компьютеры работают с текстом. Тема большая, поэтому первый выпуск мы решили посвятить исключительно кодировкам: истории их развития, принципам работы и самым странным проблемам, с которыми предстоит столкнуться при их использовании. Предупреждаем – после прослушивания этого выпуска вам станет сложнее спать по ночам!
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Егор Толстой
-
-Полезные ссылки:
-
-The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets
-https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/
-
-Декодер от Лебедева
-https://www.artlebedev.ru/decoder/
-
-Encodings of Japanese
-https://www.sljfaq.org/afaq/encodings.html
-
-Downloading ICU
-https://icu.unicode.org/download
-
-Emoji under the hood
-https://tonsky.me/blog/emoji/
-
-Твит про болгарицу
-https://twitter.com/nikitonsky/status/1171115067112398849
-
-Unicode
-https://home.unicode.org/
-
-Adopt a unicode character
-https://home.unicode.org/adopt-a-character/about-adopt-a-character/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: unicode, ascii, кодировки, utf-8, utf-16, unicode consortium, графемные кластеры, нормализация, локализация, koi8-r, shiftjis, private use area, bmp, cjk
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

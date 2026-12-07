@@ -1,19 +1,55 @@
-================================================================================
 📌 ЭПИЗОД #433
-================================================================================
+Название: Podlodka #433 – Как оцениваются LLM
+Дата выхода: 2025-07-15
+Длительность: 01:27:43
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/433
+Аудио: https://soundcloud.com/podlodka/podlodka-433
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Паша Чижов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Когда-то для оценки AI мы использовали только тест Тьюринга – человек общался с собеседником через чат, а потом пытался определить, кожаным или кремниевым был его собеседник. Сегодня мы видим, что оценка качества работы LLM – гораздо более сложная задача. Вместе с Пашей Чижовым из PleIAs мы закопались в то, как вообще сегодня оценивается AI, и обсудили все виды бенчмарков, арен, метрик, их врожденные недостатки, а заодно и как быть, когда по капоту вашего КАМАЗа ползет черт.
 
-📝 НАЗВАНИЕ: Podlodka #433 – Как оцениваются LLM
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
 
-📅 ДАТА ВЫХОДА: 15.07.2025
+Ведущие в выпуске:
+Евгений Кателла, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:27:43
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/433
+Бенчмарки
+https://huggingface.co/datasets/cais/mmlu
+https://huggingface.co/datasets/MMMU/MMMU
+https://huggingface.co/datasets/allenai/ai2_arc
+https://huggingface.co/datasets/Rowan/hellaswag
+https://huggingface.co/datasets/allenai/winogrande
+https://huggingface.co/datasets/Idavidrein/gpqa
+https://lastexam.ai/
+https://www.swebench.com/
+https://arcprize.org/arc-agi
+https://github.com/t3dotgg/SnitchBench
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-433
+Арена
+https://lmarena.ai/
 
-👥 ГОСТИ:
-  • Паша Чижов
+Фреймворк для эвалов
+https://github.com/EleutherAI/lm-evaluation-harness
+
+Бумаги
+https://arxiv.org/abs/2504.07825
+https://arxiv.org/abs/2311.12022
+https://arxiv.org/abs/2406.12045
+
+Тех репорты с таблицами
+https://www.anthropic.com/news/claude-4
+https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/#gemini-2-5-pro
+https://openai.com/index/introducing-o3-and-o4-mini/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Паша Чижов из PleIAs рассказывает о сложностях оценки качества работы LLM, обсуждая бенчмарки, арены, метрики и их недостатки, а также подходы к улучшению AI.
@@ -80,51 +116,7 @@
 - Современная оценка LLM — это сложная индустрия с множеством проблем, от низкого качества данных в бенчмарках до их попадания в обучающие выборки.
 - Наблюдается тренд на усложнение бенчмарков (оценка агентов, мультимодальность) и унификацию инструментов для более честного сравнения моделей.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Когда-то для оценки AI мы использовали только тест Тьюринга – человек общался с собеседником через чат, а потом пытался определить, кожаным или кремниевым был его собеседник. Сегодня мы видим, что оценка качества работы LLM – гораздо более сложная задача. Вместе с Пашей Чижовым из PleIAs мы закопались в то, как вообще сегодня оценивается AI, и обсудили все виды бенчмарков, арен, метрик, их врожденные недостатки, а заодно и как быть, когда по капоту вашего КАМАЗа ползет черт.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
-
-Ведущие в выпуске:
-Евгений Кателла, Егор Толстой
-
-Полезные ссылки:
-
-Бенчмарки
-https://huggingface.co/datasets/cais/mmlu
-https://huggingface.co/datasets/MMMU/MMMU
-https://huggingface.co/datasets/allenai/ai2_arc
-https://huggingface.co/datasets/Rowan/hellaswag
-https://huggingface.co/datasets/allenai/winogrande
-https://huggingface.co/datasets/Idavidrein/gpqa
-https://lastexam.ai/
-https://www.swebench.com/
-https://arcprize.org/arc-agi
-https://github.com/t3dotgg/SnitchBench
-
-Арена
-https://lmarena.ai/
-
-Фреймворк для эвалов
-https://github.com/EleutherAI/lm-evaluation-harness
-
-Бумаги
-https://arxiv.org/abs/2504.07825
-https://arxiv.org/abs/2311.12022
-https://arxiv.org/abs/2406.12045
-
-Тех репорты с таблицами
-https://www.anthropic.com/news/claude-4
-https://ai.meta.com/blog/llama-4-multimodal-intelligence/
-https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/#gemini-2-5-pro
-https://openai.com/index/introducing-o3-and-o4-mini/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: llm, бенчмарки, оценка моделей, natural language understanding, reasoning, retrieval augmented generation, question-answering, data contamination, llm arena, мультимодальность, безопасность, эффективность, токенизация, lm evaluation harness
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

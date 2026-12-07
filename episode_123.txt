@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #123
-================================================================================
+Название: Podlodka #123 – Голосовые ассистенты
+Дата выхода: 2019-08-05
+Длительность: 01:32:42
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/123
+Аудио: https://soundcloud.com/podlodka/podlodka-123-golosovye-assistenty
+Ведущие: Егор Толстой, Екатерина Петрова
+Гости: Павел Гвай
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Надоело двигать кнопки и парсить JSON'ы, хочется чего-то новенького? Как насчет создания приложений под голосовые ассистенты? Павел Гвай из KODE погрузил подлодку в эту развивающуюся индустрию. Почему приложения на самом не "голосовые", а "разговорные", как создается типичное ПО под ассистенты и что ждет нас в будущем — все это в новом выпуске!
 
-📝 НАЗВАНИЕ: Podlodka #123 – Голосовые ассистенты
+Курс SkillFactory по Data Science: https://clc.to/qw0ZtA 
+10% скидка по кодовому слову: Podlodka (скидка может быть добавлена к уже имеющейся)
 
-📅 ДАТА ВЫХОДА: 05.08.2019
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:32:42
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
+Telegram-чат: t.me/podlodka
+Telegram-канал: t.me/podlodkanews
+Страница в Facebook: facebook.com/podlodkacast/
+Twitter-аккаунт: twitter.com/PodlodkaPodcast
 
-🔗 ССЫЛКА: https://podlodka.io/123
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-123-golosovye-assistenty
-
-👥 ГОСТИ:
-  • Павел Гвай
+Полезные ссылки:
+— Доклад Паши о различиях блок-схем и канваса в проектировании голосовых приложений
+https://youtu.be/5GgHsvTV4mQ
+— Пример сторибордов и канваса
+https://www.figma.com/file/Tn1qRNFEmxnJM9sZy0iV3rAn/Situational-Design-Framework?node-id=0%3A1
+— Situational Design от Paul Cutsinger
+https://m.media-amazon.com/images/G/01/mobile-apps/dex/alexa/alexa-skills-kit/guide/ASK_SituationalDesign-guide._CB485840826_.pdf
+— Гайдлайны Alexa 
+https://developer.amazon.com/docs/alexa-design/get-started.html
+— Гайдлайны Google
+https://designguidelines.withgoogle.com/conversation/conversation-design/welcome.html
+— Вики от Ассоциации Разговорного Дизайна (ACIX)
+http://acixd.org/wiki/doku.php
+— Tortu, инструмент для быстрого прототипирования голосовых приложений
+https://tortu.io
+— Чат про Разговорные интерфейсы
+https://t.me/conversational_interfaces_ru
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Павел Гвай рассказывает о создании приложений для голосовых ассистентов, различии между "голосовыми" и "разговорными" приложениями, процессе разработки и будущем этой индустрии.
@@ -82,41 +108,7 @@
 - Разработка разговорных приложений — это комплексный процесс, где проектирование диалогов и тестирование гипотез играют более важную роль, чем в классической разработке.
 - Индустрия сталкивается с серьезными вызовами (монетизация, discovery, приватность), но активный рост инвестиций и развитие инструментов указывают на ее высокий потенциал.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Надоело двигать кнопки и парсить JSON'ы, хочется чего-то новенького? Как насчет создания приложений под голосовые ассистенты? Павел Гвай из KODE погрузил подлодку в эту развивающуюся индустрию. Почему приложения на самом не "голосовые", а "разговорные", как создается типичное ПО под ассистенты и что ждет нас в будущем — все это в новом выпуске!
-
-Курс SkillFactory по Data Science: https://clc.to/qw0ZtA 
-10% скидка по кодовому слову: Podlodka (скидка может быть добавлена к уже имеющейся)
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-Telegram-чат: t.me/podlodka
-Telegram-канал: t.me/podlodkanews
-Страница в Facebook: facebook.com/podlodkacast/
-Twitter-аккаунт: twitter.com/PodlodkaPodcast
-
-Полезные ссылки:
-— Доклад Паши о различиях блок-схем и канваса в проектировании голосовых приложений
-https://youtu.be/5GgHsvTV4mQ
-— Пример сторибордов и канваса
-https://www.figma.com/file/Tn1qRNFEmxnJM9sZy0iV3rAn/Situational-Design-Framework?node-id=0%3A1
-— Situational Design от Paul Cutsinger
-https://m.media-amazon.com/images/G/01/mobile-apps/dex/alexa/alexa-skills-kit/guide/ASK_SituationalDesign-guide._CB485840826_.pdf
-— Гайдлайны Alexa 
-https://developer.amazon.com/docs/alexa-design/get-started.html
-— Гайдлайны Google
-https://designguidelines.withgoogle.com/conversation/conversation-design/welcome.html
-— Вики от Ассоциации Разговорного Дизайна (ACIX)
-http://acixd.org/wiki/doku.php
-— Tortu, инструмент для быстрого прототипирования голосовых приложений
-https://tortu.io
-— Чат про Разговорные интерфейсы
-https://t.me/conversational_interfaces_ru
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: голосовые ассистенты, разговорные интерфейсы, vui, nlu, alexa, google assistant, siri, asr, интенты, слоты, dialogflow, rasa, монетизация, приватность, wizard of oz
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

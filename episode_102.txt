@@ -1,19 +1,38 @@
-================================================================================
 📌 ЭПИЗОД #102
-================================================================================
+Название: Podlodka #102 – Многопоточность
+Дата выхода: 2019-03-10
+Длительность: 01:23:12
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/102
+Аудио: https://soundcloud.com/podlodka/podlodka-102-mnogopotochnost
+Ведущие: Стас Цыганов, Екатерина Петрова
+Гости: Роман Елизаров
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Podlodka #102 – Многопоточность
 
-📝 НАЗВАНИЕ: Podlodka #102 – Многопоточность
+Многие её побаиваются, и не исключено, что кто-то из-за неё даже заваливал собеседования на особо каверзных вопросах. Многопоточность! Что это такое, и с чего все началось? Чем отличаются concurrency и параллелизм, как это все работает? Об этом всём мы поговорили с человеком, чья работа (помимо всего прочего) – проектировать механизм корутин в языке Kotlin. У нас в гостях Роман Елизаров из JetBrains.
 
-📅 ДАТА ВЫХОДА: 10.03.2019
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:23:12
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: t.me/podlodka 
+Telegram-канал: t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: twitter.com/PodlodkaPodcast
 
-🔗 ССЫЛКА: https://podlodka.io/102
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-102-mnogopotochnost
-
-👥 ГОСТИ:
-  • Роман Елизаров
+Полезные ссылки:
+– HJ Boehn “Threads cannot be implemented as a library”
+http://www.hpl.hp.com/techreports/2004/HPL-2004-209.pdf
+– R. Elizarov “What is shared access to mutable state” 
+https://proandroiddev.com/what-is-concurrent-access-to-mutable-state-f386e5cb8292
+– B. Goetz “Java Concurrency in Practice” 
+https://www.amazon.com/Java-Concurrency-Practice-Brian-Goetz/dp/0321349601
+– JLS Chapter 17 (Java Memory Model) 
+https://docs.oracle.com/javase/specs/jls/se7/html/jls-17.html
+– M. Herlihy & N. Shavit “Art of Multiprocessor programming” 
+https://www.amazon.com/Art-Multiprocessor-Programming-Revised-Reprint/dp/0123973376
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Алексей Федоров рассказывает о многопоточности, её применении в программировании и основных проблемах, с которыми разработчики сталкиваются при работе с ней.
@@ -67,34 +86,7 @@
 - Современная разработка движется от низкоуровневого управления потоками к использованию безопасных и удобных высокоуровневых абстракций.
 - Выбор конкретного инструмента (корутины, акторы, `Rx`) должен быть прагматичным и зависеть от решаемой задачи и предметной области.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Podlodka #102 – Многопоточность
-
-Многие её побаиваются, и не исключено, что кто-то из-за неё даже заваливал собеседования на особо каверзных вопросах. Многопоточность! Что это такое, и с чего все началось? Чем отличаются concurrency и параллелизм, как это все работает? Об этом всём мы поговорили с человеком, чья работа (помимо всего прочего) – проектировать механизм корутин в языке Kotlin. У нас в гостях Роман Елизаров из JetBrains.
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: t.me/podlodka 
-Telegram-канал: t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: twitter.com/PodlodkaPodcast
-
-Полезные ссылки:
-– HJ Boehn “Threads cannot be implemented as a library”
-http://www.hpl.hp.com/techreports/2004/HPL-2004-209.pdf
-– R. Elizarov “What is shared access to mutable state” 
-https://proandroiddev.com/what-is-concurrent-access-to-mutable-state-f386e5cb8292
-– B. Goetz “Java Concurrency in Practice” 
-https://www.amazon.com/Java-Concurrency-Practice-Brian-Goetz/dp/0321349601
-– JLS Chapter 17 (Java Memory Model) 
-https://docs.oracle.com/javase/specs/jls/se7/html/jls-17.html
-– M. Herlihy & N. Shavit “Art of Multiprocessor programming” 
-https://www.amazon.com/Art-Multiprocessor-Programming-Revised-Reprint/dp/0123973376
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: kotlin, многопоточность, корутины, асинхронность, параллелизм, concurrency, shared mutable state, data races, deadlocks, async/await, goroutines, акторы, futures, gpu-программирование, java memory model
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

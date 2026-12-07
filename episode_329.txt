@@ -1,19 +1,41 @@
-================================================================================
 📌 ЭПИЗОД #329
-================================================================================
+Название: Podlodka #329 – Data-engineering
+Дата выхода: 2023-07-17
+Длительность: 01:50:04
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/329
+Аудио: https://soundcloud.com/podlodka/podlodka-329
+Ведущие: Евгений Кателла, Стас Цыганов
+Гости: Глеб Кантеров
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Чтобы принимать разумные решения, нужны данные. А чтобы данные были качественные и своевременные – нужны дата-инженеры! Кто они, чем занимаются и при чем тут биг дата – выясняем с Глебом Кантеровым.
 
-📝 НАЗВАНИЕ: Podlodka #329 – Data-engineering
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 17.07.2023
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:50:04
+Ведущие в выпуске:
+Женя Кателла, Стас Цыганов
 
-🔗 ССЫЛКА: https://podlodka.io/329
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-329
+Книга Data Warehouse Toolkit
+https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/books/data-warehouse-dw-toolkit/
 
-👥 ГОСТИ:
-  • Глеб Кантеров
+Книга Building The Data Warehouse 
+https://www.wiley.com/en-gb/Building+the+Data+Warehouse%2C+4th+Edition-p-9780471774235
+
+Книга Streaming Systems https://www.oreilly.com/library/view/streaming-systems/9781491983867/
+
+Книга Designing data intensive applications (“кабанчик”) https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/?_gl=1*1jvuswg*_ga*MTI2Mzk0NzEwMC4xNjg5NTg3MTk1*_ga_092EL089CH*MTY4OTU4NzE5NS4xLjAuMTY4OTU4NzI0OS42LjAuMA..
+
+Youtube-канал Databricks с записями Data + AI summit https://www.youtube.com/@Databricks/featured
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Глеб Кантеров рассказывает о роли дата-инженеров, их задачах и связи с биг датой в контексте обеспечения качественных и своевременных данных для принятия решений.
@@ -66,37 +88,7 @@
 - Основная задача дата-инженера — обеспечить аналитиков и дата-сайентистов качественными и доступными данными, минимизируя их инженерную работу.
 - Современный стек технологий, основанный на `SQL` и `Python`, делает порог входа в профессию ниже, а многие задачи решаются с помощью готовых облачных сервисов.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Чтобы принимать разумные решения, нужны данные. А чтобы данные были качественные и своевременные – нужны дата-инженеры! Кто они, чем занимаются и при чем тут биг дата – выясняем с Глебом Кантеровым.
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Стас Цыганов
-
-Полезные ссылки:
-
-Книга Data Warehouse Toolkit
-https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/books/data-warehouse-dw-toolkit/
-
-Книга Building The Data Warehouse 
-https://www.wiley.com/en-gb/Building+the+Data+Warehouse%2C+4th+Edition-p-9780471774235
-
-Книга Streaming Systems https://www.oreilly.com/library/view/streaming-systems/9781491983867/
-
-Книга Designing data intensive applications (“кабанчик”) https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/?_gl=1*1jvuswg*_ga*MTI2Mzk0NzEwMC4xNjg5NTg3MTk1*_ga_092EL089CH*MTY4OTU4NzE5NS4xLjAuMTY4OTU4NzI0OS42LjAuMA..
-
-Youtube-канал Databricks с записями Data + AI summit https://www.youtube.com/@Databricks/featured
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: data engineering, etl, elt, data quality, data platform, orchestration, batch processing, streaming processing, data modeling, data warehouse, data lake, lakehouse, python, sql, big data
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

@@ -1,19 +1,43 @@
-================================================================================
 📌 ЭПИЗОД #272
-================================================================================
+Название: Podlodka #272 – Мобильные архитектуры
+Дата выхода: 2022-06-13
+Длительность: 01:53:58
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/272
+Аудио: https://soundcloud.com/podlodka/podlodka-ep-272
+Ведущие: Екатерина Петрова, Евгений Кателла, Стас Цыганов, Егор Толстой
+Гости: Евгений Елчев
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Заходят как-то продакт Котлина, автор книги VIPER, любитель Java, developer advocate, iOS Тимлид команды ecomm «ВКонтакте» в бар и… НАЧИНАЮТ СПОРИТЬ ПРО МОБИЛЬНЫЕ АРХИТЕКТУРЫ 🤡 
+Мы, конечно, давно уже не мобильных подкаст, но свои корни надо помнить. В этом выпуске вместе с тем самым JonFir (Евгений Елчев) пытаемся разобраться, зачем мобильщики напридумывали себе кучу архитектур и есть ли между ними хоть какая-то разница. MVC, MVVM, MVI, VIPER, Redux, UDF, Ribs и другие всеми любимые аббревиатуры, а также легкий налет “Пробоины”!  
 
-📝 НАЗВАНИЕ: Podlodka #272 – Мобильные архитектуры
+Регистрируйтесь и разворачивайте надежную инфраструктуру для хранения персональных данных клиентов в Selectel: https://slc.tl/h9u80
 
-📅 ДАТА ВЫХОДА: 13.06.2022
+Промокод -500р на iOS Crew: Modern Coding: MVC_FOREVER
+https://podlodka.io/ioscrew 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:53:58
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-🔗 ССЫЛКА: https://podlodka.io/272
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-ep-272
+Ведущие в выпуске:
+Катя Петрова, Евгений Кателла, Стас Цыганов, Егор Толстой
 
-👥 ГОСТИ:
-  • Евгений Елчев
+Полезные ссылки:
+https://devcrowd.ru/ios-tools-22
+https://github.com/strongself/The-Book-of-VIPER
+https://lazyload.academy/ios-hardware-requirement/
+https://www.objc.io/books/app-architecture/
+https://github.com/pointfreeco/swift-composable-architecture
+https://lazyload.academy/ios-course/ 
+https://youtu.be/g6I4hE2Wqfc
+https://youtu.be/sM-AaI32hTc
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Евгений Елчев рассуждает о разнообразии мобильных архитектур, включая MVC, MVVM, MVI, VIPER, Redux, UDF, Ribs, и обсуждает, есть ли между ними существенные различия.
@@ -64,39 +88,7 @@
 - Для начинающих разработчиков рекомендуется не усложнять и выбрать простой, но понятный паттерн, например, `MVVM`, чтобы сосредоточиться на логике, а не на бойлерплейте.
 - Ключевой фактор успеха — не конкретные буквы в названии архитектуры, а общие договоренности в команде, осознанное проектирование и понимание, какие именно проблемы решают те или иные архитектурные решения.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Заходят как-то продакт Котлина, автор книги VIPER, любитель Java, developer advocate, iOS Тимлид команды ecomm «ВКонтакте» в бар и… НАЧИНАЮТ СПОРИТЬ ПРО МОБИЛЬНЫЕ АРХИТЕКТУРЫ 🤡 
-Мы, конечно, давно уже не мобильных подкаст, но свои корни надо помнить. В этом выпуске вместе с тем самым JonFir (Евгений Елчев) пытаемся разобраться, зачем мобильщики напридумывали себе кучу архитектур и есть ли между ними хоть какая-то разница. MVC, MVVM, MVI, VIPER, Redux, UDF, Ribs и другие всеми любимые аббревиатуры, а также легкий налет “Пробоины”!  
-
-Регистрируйтесь и разворачивайте надежную инфраструктуру для хранения персональных данных клиентов в Selectel: https://slc.tl/h9u80
-
-Промокод -500р на iOS Crew: Modern Coding: MVC_FOREVER
-https://podlodka.io/ioscrew 
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Катя Петрова, Евгений Кателла, Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-https://devcrowd.ru/ios-tools-22
-https://github.com/strongself/The-Book-of-VIPER
-https://lazyload.academy/ios-hardware-requirement/
-https://www.objc.io/books/app-architecture/
-https://github.com/pointfreeco/swift-composable-architecture
-https://lazyload.academy/ios-course/ 
-https://youtu.be/g6I4hE2Wqfc
-https://youtu.be/sM-AaI32hTc
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: архитектура мобильных приложений, mvc, mvp, mvvm, viper, udf, redux, flux, mvi, ribs, tca, swiftui, jetpack compose, flutter, kotlin multiplatform
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

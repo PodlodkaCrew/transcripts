@@ -1,19 +1,47 @@
-================================================================================
 📌 ЭПИЗОД #362
-================================================================================
+Название: Podlodka #362 – FemTech
+Дата выхода: 2024-03-05
+Длительность: 01:21:10
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/362
+Аудио: https://soundcloud.com/podlodka/podlodka-362
+Ведущие: Екатерина Петрова, Анна Симонова, Стас Цыганов
+Гости: Ира Евдокимова
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+FemTech — технологии, которые улучшают жизнь и здоровье женщин. Если вы думаете, что дело заканчивается трекерами цикла… То, поверьте, этот выпуск вас удивит! Gender data gap — огромная и далеко не единственная проблема в сфере женского здравоохранения. Но наука, технологии, и общество не стоят на месте: создается все больше продуктов направленных на здоровье женщин и решение специфичных для них проблем. В этом выпуске вместе Ирой Евдокимовой, основательницей первого медиа о FemTech на русском языке, разбираемся, как технологии на любой вкус — от AI до блокчейна — помогают женщинам, а также что происходит на рынке FemTech продуктов.
 
-📝 НАЗВАНИЕ: Podlodka #362 – FemTech
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-📅 ДАТА ВЫХОДА: 05.03.2024
+Ведущие в выпуске:
+Катя Петрова, Аня Симонова, Стас Цыганов 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:21:10
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/362
+Innovation in Women's Health Report
+https://www.svb.com/trends-insights/reports/womens-health-report/
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-362
+Closing the data gaps in women’s health
+https://www.mckinsey.com/industries/life-sciences/our-insights/closing-the-data-gaps-in-womens-health
 
-👥 ГОСТИ:
-  • Ира Евдокимова
+Even in femtech, it still pays to be a male founder
+https://sifted.eu/articles/even-in-femtech-it-still-pays-to-be-a-male-founder
+
+2022 FemTech Landscape Report
+https://mailchi.mp/femhealthinsights/2022-landscape-report
+
+Femtech market size worldwide from 2021 to 2030
+https://www.statista.com/statistics/1333181/global-femtech-market-size/#:~:text=Femtech%20market%20size%20worldwide%202021%2D2030&text=In%202021%2C%20the%20femtech%20market,percent%20from%202022%20to%202030
+
+https://femtechforce.mave.digital/
+
+https://t.me/femtechforce
+
+https://www.linkedin.com/in/iraevdokimova/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Ира Евдокимова рассказывает о FemTech, технологиях улучшающих жизнь и здоровье женщин, включая AI и блокчейн, и обсуждает проблемы и перспективы рынка FemTech продуктов.
@@ -66,43 +94,7 @@
 - **FemTech** — это быстрорастущий рынок, решающий реальные проблемы, которые возникли из-за исторического недостатка данных и стигматизации женского здоровья.
 - Ключевые драйверы роста — новые технологии (`AI`, `Big Data`, `blockchain`), старение населения и растущее осознание специфических потребностей женщин.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-FemTech — технологии, которые улучшают жизнь и здоровье женщин. Если вы думаете, что дело заканчивается трекерами цикла… То, поверьте, этот выпуск вас удивит! Gender data gap — огромная и далеко не единственная проблема в сфере женского здравоохранения. Но наука, технологии, и общество не стоят на месте: создается все больше продуктов направленных на здоровье женщин и решение специфичных для них проблем. В этом выпуске вместе Ирой Евдокимовой, основательницей первого медиа о FemTech на русском языке, разбираемся, как технологии на любой вкус — от AI до блокчейна — помогают женщинам, а также что происходит на рынке FemTech продуктов.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Катя Петрова, Аня Симонова, Стас Цыганов 
-
-Полезные ссылки:
-
-Innovation in Women's Health Report
-https://www.svb.com/trends-insights/reports/womens-health-report/
-
-Closing the data gaps in women’s health
-https://www.mckinsey.com/industries/life-sciences/our-insights/closing-the-data-gaps-in-womens-health
-
-Even in femtech, it still pays to be a male founder
-https://sifted.eu/articles/even-in-femtech-it-still-pays-to-be-a-male-founder
-
-2022 FemTech Landscape Report
-https://mailchi.mp/femhealthinsights/2022-landscape-report
-
-Femtech market size worldwide from 2021 to 2030
-https://www.statista.com/statistics/1333181/global-femtech-market-size/#:~:text=Femtech%20market%20size%20worldwide%202021%2D2030&text=In%202021%2C%20the%20femtech%20market,percent%20from%202022%20to%202030
-
-https://femtechforce.mave.digital/
-
-https://t.me/femtechforce
-
-https://www.linkedin.com/in/iraevdokimova/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: femtech, женское здоровье, технологии, гендерный разрыв, фертильность, менопауза, ai, big data, blockchain, инвестиции, рынок, носимые устройства, имплантируемые устройства, menowashing, медицинский газлайтинг
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

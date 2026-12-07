@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #244
-================================================================================
+Название: Podlodka #244 – Геймдизайн
+Дата выхода: 2021-11-29
+Длительность: 01:10:55
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/244
+Аудио: https://soundcloud.com/podlodka/podlodka-244-geymdizayn
+Ведущие: Стас Цыганов, Егор Толстой
+Гости: Святослав Торик
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Геймдизайн – наука или искусство? А что должны знать и уметь люди, которые профессионально им занимаются? Как оценить, насколько игра получается веселой? На эти и другие вопросы нам помог ответить Святослав Торик, Head of Game Design в компании Nexters.
 
-📝 НАЗВАНИЕ: Podlodka #244 – Геймдизайн
+Решите задачи e-commerce-проектов с гибкой IT-инфраструктурой Selectel: https://slc.tl/8bajG
 
-📅 ДАТА ВЫХОДА: 29.11.2021
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:10:55
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🔗 ССЫЛКА: https://podlodka.io/244
+Ведущие в выпуске:
+Стас Цыганов, Егор Толстой
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-244-geymdizayn
+Полезные ссылки:
+Elements of Game Design
+https://www.amazon.de/-/en/Robert-Zubek/dp/0262043912/
 
-👥 ГОСТИ:
-  • Святослав Торик
+The Gamer's Brain: How Neuroscience and Ux Can Impact Video Game Design
+https://www.amazon.de/-/en/Celia-Games-North-Carolina-Hodent/dp/1498775500/
+
+Игра в цифры. Как аналитика позволяет видеоиграм жить лучше
+https://www.litres.ru/vasiliy-sabirov/igra-v-cifry-kak-analitika-pozvolyaet-videoigram-zhit-luch/chitat-onlayn/
+
+Коллективный блог «Манжеты ГД»
+https://gdcuffs.com/
+
+Курсы devtodev
+https://www.devtodev.com/education/online-course
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Святослав Торик рассказывает о геймдизайне, размышляя, является ли он наукой или искусством, и делится, что необходимо знать и уметь профессионалам в этой области, а также как оценить уровень веселья игры.
@@ -72,41 +98,7 @@
 - Геймдизайн — это в первую очередь системная работа по проектированию опыта, основанная на психологии, UX и аналитике, а не только на творчестве и «чуйке».
 - Для успешной карьеры важны междисциплинарные знания, насмотренность в разных жанрах и готовность постоянно учиться.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Геймдизайн – наука или искусство? А что должны знать и уметь люди, которые профессионально им занимаются? Как оценить, насколько игра получается веселой? На эти и другие вопросы нам помог ответить Святослав Торик, Head of Game Design в компании Nexters.
-
-Решите задачи e-commerce-проектов с гибкой IT-инфраструктурой Selectel: https://slc.tl/8bajG
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-Elements of Game Design
-https://www.amazon.de/-/en/Robert-Zubek/dp/0262043912/
-
-The Gamer's Brain: How Neuroscience and Ux Can Impact Video Game Design
-https://www.amazon.de/-/en/Celia-Games-North-Carolina-Hodent/dp/1498775500/
-
-Игра в цифры. Как аналитика позволяет видеоиграм жить лучше
-https://www.litres.ru/vasiliy-sabirov/igra-v-cifry-kak-analitika-pozvolyaet-videoigram-zhit-luch/chitat-onlayn/
-
-Коллективный блог «Манжеты ГД»
-https://gdcuffs.com/
-
-Курсы devtodev
-https://www.devtodev.com/education/online-course
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: геймдизайн, геймплей, ux, игры-сервисы, монетизация, метагейм, игровая экономика, плейтесты, когнитивная психология, карьера в геймдизайне, синдром самозванца, обратная связь, дизайн-документы, инструменты геймдизайнера, онлайн-курсы
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

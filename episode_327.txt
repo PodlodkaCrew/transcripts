@@ -1,19 +1,44 @@
-================================================================================
 📌 ЭПИЗОД #327
-================================================================================
+Название: Podlodka #327 – Event-driven архитектура
+Дата выхода: 2023-07-03
+Длительность: 01:17:43
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/327
+Аудио: https://soundcloud.com/podlodka/podlodka-327
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Виктор Гамов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Что делать, если система стала настолько сложной, что невозможно понять кто, как и в каком порядке должен вызвать какие API? Перейти на event-driven подход! Что это и зачем – разбираемся с Виктором Гамовым.
 
-📝 НАЗВАНИЕ: Podlodka #327 – Event-driven архитектура
+Слушать второй эпизод подкаста «Бреслав и Ложечкин»: https://clc.to/wF8N8A
+Канал с анонсами: https://t.me/breslavandlozhechkin
 
-📅 ДАТА ВЫХОДА: 03.07.2023
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:17:43
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🔗 ССЫЛКА: https://podlodka.io/327
+Ведущие в выпуске:
+Женя Кателла, Егор Толстой
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-327
+Полезные ссылки:
 
-👥 ГОСТИ:
-  • Виктор Гамов
+Твиттер гостя 
+https://twitter.com/gamussa
+
+YouTube канал с выступлениями 
+https://www.youtube.com/ViktorGamov 
+
+Сайт Виктора
+https://speaking.gamov.io/bio
+
+Книга Kafka in Action 
+https://www.manning.com/books/kafka-in-action
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Виктор Гамов рассказывает о переходе на event-driven архитектуру для решения проблем сложных систем и объясняет, как это работает и зачем это нужно.
@@ -75,40 +100,7 @@
 - **Event-Driven Architecture** — это мощный подход для построения масштабируемых, отказоустойчивых и слабосвязанных систем.
 - `Apache Kafka` является ключевым инструментом для реализации EDA, но её внедрение требует глубокого понимания принципов работы и наличия соответствующей экспертизы в команде.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Что делать, если система стала настолько сложной, что невозможно понять кто, как и в каком порядке должен вызвать какие API? Перейти на event-driven подход! Что это и зачем – разбираемся с Виктором Гамовым.
-
-Слушать второй эпизод подкаста «Бреслав и Ложечкин»: https://clc.to/wF8N8A
-Канал с анонсами: https://t.me/breslavandlozhechkin
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Егор Толстой
-
-Полезные ссылки:
-
-Твиттер гостя 
-https://twitter.com/gamussa
-
-YouTube канал с выступлениями 
-https://www.youtube.com/ViktorGamov 
-
-Сайт Виктора
-https://speaking.gamov.io/bio
-
-Книга Kafka in Action 
-https://www.manning.com/books/kafka-in-action
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: event-driven architecture, apache kafka, streaming data, kafka streams, stateless processing, stateful processing, data contracts, avro, protobuf, exactly once, orchestration, choreography, event gateway, outbox pattern, apache pulsar
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

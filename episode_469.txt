@@ -1,7 +1,43 @@
 📌 ЭПИЗОД #469
-📝 НАЗВАНИЕ: Podlodka #469 – Flutter
-📅 ДАТА ВЫХОДА: 2026-03-26
-🔗 ССЫЛКА: https://podlodka.io/469
+Название: Podlodka #469 – Flutter
+Дата выхода: 2026-03-26
+Длительность: 01:25:29
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/469
+Аудио: https://soundcloud.com/podlodka/podlodka-469
+Ведущие: Стас Цыганов, Евгений Кателла
+Гости: Марк Абраменко
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Flutter давно стал мейнстримной кросс-платформой и заметным игроком в мобильной разработке: его ценят за быструю разработку и хороший тулинг, в частности hot reload.
+Марк Абраменко, бывший Head of Flutter в Surf и мобильный инженер Rhino, разобрал ключевые темы: Impeller и миф о лагах на iOS, ограничения Dart для сложной логики и реальность «одной кодовой базы» для desktop, web и mobile. Конечно же, не могли обойти тему написания кода на Flutter с помощью AI-агентов.
+
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka
+
+Ведущие в выпуске:
+Стас Цыганов, Евгений Кателла
+
+Полезные ссылки:
+
+AppFlowy (пример большого из сложного приложения под десктоп)
+https://github.com/AppFlowy-IO/AppFlowy 
+
+Liquid glass easy (реализация liquid glass на Flutter)
+https://pub.dev/packages/liquid_glass_easy 
+
+Доклад: безопасность flutter приложений
+https://www.youtube.com/watch?v=ow-gCKMHehQ 
+
+Статья Славы Егорова про то, как работает Dart VM
+https://mrale.ph/dartvm/ 
+
+Канал Марка в TG
+https://t.me/mark_ramie 
+
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

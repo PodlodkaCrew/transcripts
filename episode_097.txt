@@ -1,19 +1,38 @@
-================================================================================
 📌 ЭПИЗОД #97
-================================================================================
+Название: Podlodka #97 – Системы типов
+Дата выхода: 2019-02-03
+Длительность: 01:27:22
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/97
+Аудио: https://soundcloud.com/podlodka/podlodka-97-sistemy-tipov
+Ведущие: Евгений Кателла
+Гости: Денис Редозубов
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+На первый взгляд может показаться, что типы в программировании – это просто и понятно. Во многих случаях это действительно так. Но что, если копнуть глубже? Можно ли добиться высокого уровня корректности и безопасности кода за счет типов еще на этапе компиляции? Этот вопрос, а также многие другие, связанные с типами в программировании, мы обсудили с Денисом Редозубовым, техническим директором typeable.io и продакшен-хаскеллистом с большим стажем.
 
-📝 НАЗВАНИЕ: Podlodka #97 – Системы типов
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 03.02.2019
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:27:22
-
-🔗 ССЫЛКА: https://podlodka.io/97
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-97-sistemy-tipov
-
-👥 ГОСТИ:
-  • Денис Редозубов
+Полезные ссылки:
+– Книга Types And Programming Languages 
+https://www.cis.upenn.edu/~bcpierce/tapl/
+– Книга Advanced Topics in Types and Programming Languages
+https://www.amazon.com/Advanced-Topics-Types-Programming-Languages/dp/0262162288
+– Книга Learn You a Haskell for Great Good 
+http://learnyouahaskell.com
+– Документация по языку Rust 
+https://doc.rust-lang.org/book/
+– Доказательство теоремы о четырех красках
+https://www.ams.org/notices/200811/tx081101382p.pdf
+– Доклад «Is a type a lifebuoy or a lamp"
+https://skillsmatter.com/skillscasts/8893-is-a-type-a-lifebuoy-or-a-lamp
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Денис Редозубов рассказывает о системах типов в программировании, их важности для корректности и безопасности кода, а также о своем опыте работы с Haskell в Podlodka #97.
@@ -54,34 +73,7 @@
 - Развитые системы типов позволяют писать более надежные программы, перенося проверки из рантайма в компиляцию и уменьшая когнитивную нагрузку на разработчика.
 - Рекомендованная литература для глубокого погружения — книга Бенджамина Пирса «Types and Programming Languages» (`TAPL`).
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-На первый взгляд может показаться, что типы в программировании – это просто и понятно. Во многих случаях это действительно так. Но что, если копнуть глубже? Можно ли добиться высокого уровня корректности и безопасности кода за счет типов еще на этапе компиляции? Этот вопрос, а также многие другие, связанные с типами в программировании, мы обсудили с Денисом Редозубовым, техническим директором typeable.io и продакшен-хаскеллистом с большим стажем.
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Полезные ссылки:
-– Книга Types And Programming Languages 
-https://www.cis.upenn.edu/~bcpierce/tapl/
-– Книга Advanced Topics in Types and Programming Languages
-https://www.amazon.com/Advanced-Topics-Types-Programming-Languages/dp/0262162288
-– Книга Learn You a Haskell for Great Good 
-http://learnyouahaskell.com
-– Документация по языку Rust 
-https://doc.rust-lang.org/book/
-– Доказательство теоремы о четырех красках
-https://www.ams.org/notices/200811/tx081101382p.pdf
-– Доклад «Is a type a lifebuoy or a lamp"
-https://skillsmatter.com/skillscasts/8893-is-a-type-a-lifebuoy-or-a-lamp
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: системы типов, haskell, типизация, статическая типизация, динамическая типизация, параметрический полиморфизм, дженерики, type inference, typesoundness, зависимые типы, изоморфизм карри-говарда, memory safety, type safety, типизация в программировании, обобщенный код
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

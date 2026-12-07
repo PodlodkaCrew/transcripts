@@ -1,19 +1,48 @@
-================================================================================
 📌 ЭПИЗОД #367
-================================================================================
+Название: Podlodka #367 – Zig
+Дата выхода: 2024-04-08
+Длительность: 02:09:34
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/367
+Аудио: https://soundcloud.com/podlodka/podlodka-367
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Алекс Кладов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+В выпуске мы придумали идеальное описание языка программирования Zig – это DSL для машинного кода. И за этим определением кроется куча интересных концепций, начиная от брутальной простоты в синтаксисе и фичах, заканчивая метапрограммированием, основанном на comptime вычислениях. Погружаться в все еще редкий, но уже не эзотерический язык нам помогал Алекс Кладов, который использует Zig в разработке настоящего продакшн проекта – базы данных TigerBeetle.
 
-📝 НАЗВАНИЕ: Podlodka #367 – Zig
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
 
-📅 ДАТА ВЫХОДА: 08.04.2024
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:09:34
+Ведущие в выпуске:
+Евгений Кателла, Егор Толстой
 
-🔗 ССЫЛКА: https://podlodka.io/367
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-367
+Zig And Rust
+https://matklad.github.io/2023/03/26/zig-and-rust.html
 
-👥 ГОСТИ:
-  • Алекс Кладов
+Assorted thoughts on zig (and rust)
+https://www.scattered-thoughts.net/writing/assorted-thoughts-on-zig-and-rust/
+
+Статья про устройство компилятора Zig
+​​https://mitchellh.com/zig
+
+Zig Language Reference
+https://ziglang.org/documentation/master/
+
+TigerBeetle Design Document
+https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/DESIGN.md
+
+2024 Financial Report and Fundraiser
+https://ziglang.org/news/2024-financials/
+
+Awesome Zig
+https://github.com/nrdmn/awesome-zig
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Алекс Кладов рассказывает о языке программирования Zig, его простоте, фичах, метапрограммировании и использовании в проекте TigerBeetle.
@@ -71,44 +100,7 @@
 - `Zig` — это прагматичный и минималистичный системный язык, который предоставляет беспрецедентный контроль над кодом через мощный механизм `comptime`.
 - Он является отличным выбором для высокопроизводительных проектов, разрабатываемых небольшими экспертными командами, но требует высокой дисциплины из-за отсутствия полных гарантий безопасности памяти и нестабильности до версии 1.0.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-В выпуске мы придумали идеальное описание языка программирования Zig – это DSL для машинного кода. И за этим определением кроется куча интересных концепций, начиная от брутальной простоты в синтаксисе и фичах, заканчивая метапрограммированием, основанном на comptime вычислениях. Погружаться в все еще редкий, но уже не эзотерический язык нам помогал Алекс Кладов, который использует Zig в разработке настоящего продакшн проекта – базы данных TigerBeetle.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Егор Толстой
-
-Полезные ссылки:
-
-Zig And Rust
-https://matklad.github.io/2023/03/26/zig-and-rust.html
-
-Assorted thoughts on zig (and rust)
-https://www.scattered-thoughts.net/writing/assorted-thoughts-on-zig-and-rust/
-
-Статья про устройство компилятора Zig
-​​https://mitchellh.com/zig
-
-Zig Language Reference
-https://ziglang.org/documentation/master/
-
-TigerBeetle Design Document
-https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/DESIGN.md
-
-2024 Financial Report and Fundraiser
-https://ziglang.org/news/2024-financials/
-
-Awesome Zig
-https://github.com/nrdmn/awesome-zig
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: zig, comptime, системное программирование, управление памятью, обработка ошибок, rust, c/c++, tigerbeetle, кросс-компиляция, производительность, безопасность памяти, инструментарий, экосистема, async/await, zig foundation
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

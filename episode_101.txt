@@ -1,19 +1,42 @@
-================================================================================
 📌 ЭПИЗОД #101
-================================================================================
+Название: Podlodka #101 – Базы данных
+Дата выхода: 2019-03-03
+Длительность: 02:31:58
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/101
+Аудио: https://soundcloud.com/podlodka/podlodka-101-bazy-dannykh
+Ведущие: Егор Толстой, Евгений Кателла, Екатерина Петрова
+Гости: Николай Голов
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Podlodka #101 – Базы данных
 
-📝 НАЗВАНИЕ: Podlodka #101 – Базы данных
+В этом выпуске мы проследили эволюцию баз данных как с технической, так и с прикладной стороны с помощью Николая Голова, руководителя Data Platform в Авито. Прослушав выпуск, вы наконец-то поймете, чем OLTP отличается от OLAP, почему Hadoop мертв, а колоночные базы покоряют рынок, что саги надежнее распределенных транзакций и что хранимые процедуры это боль.
 
-📅 ДАТА ВЫХОДА: 03.03.2019
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:31:58
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🔗 ССЫЛКА: https://podlodka.io/101
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-101-bazy-dannykh
-
-👥 ГОСТИ:
-  • Николай Голов
+Полезные ссылки:
+- Creating a flexible data warehouse for rapid growth, Николай Голов
+https://www.youtube.com/watch?v=0hL5NWpccS4&t=4s&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=2
+- Story of Blockchain, Николай Голов
+https://www.youtube.com/watch?v=2X2ffQolNro&t=0s&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=6
+- Целостность данных в микросервисной архитектуре, Николай Голов
+https://www.youtube.com/watch?v=6HvSpqBc8fA&t=35s&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=8
+- Lambda architecture для realtime-аналитики — риски и преимущества, Николай Голов
+https://www.youtube.com/watch?v=_-T0HQaUTWY&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=11&t=10s
+- Cloud Spanner от Google
+https://cloud.google.com/spanner
+- VoltDB
+https://www.voltdb.com/
+- Snowflake
+https://www.snowflake.com/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Алексей Ларин рассказывает о различиях между SQL и NoSQL базами данных, их преимуществах и недостатках, а также о том, как выбрать подходящую базу данных для вашего проекта в эпизоде Podlodka #101.
@@ -64,38 +87,7 @@
 - Эпоха универсальных баз данных прошла. Современная разработка строится на принципе **Polyglot Persistence** — выборе специализированного инструмента для каждой задачи.
 - Будущее за облачными базами данных, которые берут на себя сложность масштабирования и позволяют разработчикам сосредоточиться на бизнес-логике.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Podlodka #101 – Базы данных
-
-В этом выпуске мы проследили эволюцию баз данных как с технической, так и с прикладной стороны с помощью Николая Голова, руководителя Data Platform в Авито. Прослушав выпуск, вы наконец-то поймете, чем OLTP отличается от OLAP, почему Hadoop мертв, а колоночные базы покоряют рынок, что саги надежнее распределенных транзакций и что хранимые процедуры это боль.
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Полезные ссылки:
-- Creating a flexible data warehouse for rapid growth, Николай Голов
-https://www.youtube.com/watch?v=0hL5NWpccS4&t=4s&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=2
-- Story of Blockchain, Николай Голов
-https://www.youtube.com/watch?v=2X2ffQolNro&t=0s&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=6
-- Целостность данных в микросервисной архитектуре, Николай Голов
-https://www.youtube.com/watch?v=6HvSpqBc8fA&t=35s&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=8
-- Lambda architecture для realtime-аналитики — риски и преимущества, Николай Голов
-https://www.youtube.com/watch?v=_-T0HQaUTWY&list=PLdMXteIaGViJFoRUOoPjYaNqZFJY64TYr&index=11&t=10s
-- Cloud Spanner от Google
-https://cloud.google.com/spanner
-- VoltDB
-https://www.voltdb.com/
-- Snowflake
-https://www.snowflake.com/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: базы данных, oltp, olap, polyglot persistence, масштабирование, распределенные системы, columnar storage, row storage, spark, hadoop, saga, облачные базы данных, google cloud spanner, snowflake, хранимые процедуры
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

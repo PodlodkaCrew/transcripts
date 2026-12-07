@@ -1,19 +1,52 @@
-================================================================================
 📌 ЭПИЗОД #308
-================================================================================
+Название: Podlodka #308 – Ruby
+Дата выхода: 2023-02-20
+Длительность: 01:24:24
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/308
+Аудио: https://soundcloud.com/podlodka/podlodka-308
+Ведущие: Стас Цыганов, Егор Толстой
+Гости: Дмитрий Цепелев
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Руби очень интересный язык, который сочетает в себе гибкость написания кода с одной стороны и строгость, где это необходимо, с другой. В гости пришел Дмитрий Цепелев. С ним обсудили почему Ruby остается востребованным языком, но и разобрать реальные проблемы и мифы не забыли.
 
-📝 НАЗВАНИЕ: Podlodka #308 – Ruby
+Поддержи лучший подкаст про IT:
+https://www.patreon.com/podlodka  
 
-📅 ДАТА ВЫХОДА: 20.02.2023
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:24:24
+Ведущие в выпуске:
+Стас Цыганов, Егор Толстой
 
-🔗 ССЫЛКА: https://podlodka.io/308
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-308
+Блог Дмитрия 
+https://dmitrytsepelev.dev
 
-👥 ГОСТИ:
-  • Дмитрий Цепелев
+Твиттер Дмитрия
+https://twitter.com/dmitrytsepelev 
+
+Доклад про объектную модель Ruby и метапрограммирование https://dmitrytsepelev.dev/talks/2022-05-20-ruby-object-model.html
+
+Пост про создание интерпретатора для почти естественного языка с помощью метапрограммирования 
+https://dmitrytsepelev.dev/natural-language-programming-with-ruby
+https://dry-rb.org
+
+Про memory bloat 
+https://www.speedshop.co/2017/12/04/malloc-doubles-ruby-memory.html
+
+https://spreecommerce.org/ruby-on-rails-most-popular-among-top-y-combinator-companies/ 8 out of the 10 most valued companies from YCombinator use RoR
+
+https://guides.rubyonrails.org/getting_started.html
+
+https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/
+
+https://www.manning.com/books/the-well-grounded-rubyist-third-edition
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Дмитрий Цепелев рассказывает о причинах популярности Ruby, его гибкости и строгости, а также развенчивает мифы и обсуждает реальные проблемы языка.
@@ -60,48 +93,7 @@
 - Ruby — это выразительный, полностью объектно-ориентированный язык, созданный для удобства и продуктивности разработчика. Его главная сила — фреймворк `Ruby on Rails`, который позволяет быстро создавать веб-приложения.
 - Основные вызовы связаны с производительностью (GVL) и управлением памятью, что требует от разработчиков осознанного подхода к написанию кода, особенно при работе с большими объёмами данных.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Руби очень интересный язык, который сочетает в себе гибкость написания кода с одной стороны и строгость, где это необходимо, с другой. В гости пришел Дмитрий Цепелев. С ним обсудили почему Ruby остается востребованным языком, но и разобрать реальные проблемы и мифы не забыли.
-
-Поддержи лучший подкаст про IT:
-https://www.patreon.com/podlodka  
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-
-Блог Дмитрия 
-https://dmitrytsepelev.dev
-
-Твиттер Дмитрия
-https://twitter.com/dmitrytsepelev 
-
-Доклад про объектную модель Ruby и метапрограммирование https://dmitrytsepelev.dev/talks/2022-05-20-ruby-object-model.html
-
-Пост про создание интерпретатора для почти естественного языка с помощью метапрограммирования 
-https://dmitrytsepelev.dev/natural-language-programming-with-ruby
-https://dry-rb.org
-
-Про memory bloat 
-https://www.speedshop.co/2017/12/04/malloc-doubles-ruby-memory.html
-
-https://spreecommerce.org/ruby-on-rails-most-popular-among-top-y-combinator-companies/ 8 out of the 10 most valued companies from YCombinator use RoR
-
-https://guides.rubyonrails.org/getting_started.html
-
-https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/
-
-https://www.manning.com/books/the-well-grounded-rubyist-third-edition
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: ruby, ruby on rails, объектно-ориентированное программирование, метапрограммирование, dsl, gvl, mvc, rails way, sorbet, rbs, ruby ecosystem, performance, memory management, web development
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

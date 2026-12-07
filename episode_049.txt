@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #49
-================================================================================
+Название: Podlodka #49 - Server side swift
+Дата выхода: 2018-03-04
+Длительность: 01:33:28
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/49
+Аудио: https://soundcloud.com/podlodka/podlodka-49-server-side-swift
+Ведущие: Глеб Новик, Стас Цыганов, Егор Толстой
+Гости: Самвел Меджлумян
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+На чем поднять бекенд своего нового проекта? В 49 выпуске обсудили плюсы и минусы серверной разработки на Swift. В гостях - Самвел Меджлумян, iOS-разработчик из Mail.ru и организатор CocoaHeads Moscow.
 
-📝 НАЗВАНИЕ: Podlodka #49 - Server side swift
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 04.03.2018
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: t.me/podlodka 
+Telegram-канал: t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: twitter.com/PodlodkaPodcast
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:33:28
+Содержание:
+- 00:01:05 - Знакомство с гостем
+- 00:02:30 - Почему Swift?
+- 00:11:01 - S3
+- 00:17:50 - Сравнение с JAVA/ROR/PHP/Node.js
+- 00:32:33 - Фреймворки для S3
+- 00:52:10 - S3-фреймворки, как прыжок веры
+- 01:08:09 - Как выбирают фреймворки бекендеры
+- 01:18:00 - Примеры проектов написанных на S3
+- 01:21:03 - Библиотека SwiftNIO
+- 01:30:30 - Подведение черты
 
-🔗 ССЫЛКА: https://podlodka.io/49
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-49-server-side-swift
+Полезные ссылки:
 
-👥 ГОСТИ:
-  • Самвел Меджлумян
+https://modocache.io/how-to-port-the-swift-runtime-to-android
+https://laravel-forge-menubar.com/articles/server-side-swift-for-laravel-developers-part-1
+https://swift.org/server-apis/
+https://academy.realm.io/posts/tryswift-chris-robert-end-to-end-application-development-swift-backend/
+https://github.com/cocoaheadsru/server
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Самвел Меджлумян рассказывает о плюсах и минусах серверной разработки на Swift, а также о выборе технологии для бекенда нового проекта.
@@ -59,41 +85,7 @@
 - **Server-Side Swift** — это быстрорастущая, но всё ещё сырая технология, которая заслуживает внимания благодаря высокой производительности и активной поддержке со стороны Apple и сообщества.
 - На данный момент она лучше всего подходит для небольших проектов, MVP и для команд с сильной экспертизой в `Swift`, но использование в крупных production-системах сопряжено со значительными рисками.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-На чем поднять бекенд своего нового проекта? В 49 выпуске обсудили плюсы и минусы серверной разработки на Swift. В гостях - Самвел Меджлумян, iOS-разработчик из Mail.ru и организатор CocoaHeads Moscow.
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: t.me/podlodka 
-Telegram-канал: t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: twitter.com/PodlodkaPodcast
-
-Содержание:
-- 00:01:05 - Знакомство с гостем
-- 00:02:30 - Почему Swift?
-- 00:11:01 - S3
-- 00:17:50 - Сравнение с JAVA/ROR/PHP/Node.js
-- 00:32:33 - Фреймворки для S3
-- 00:52:10 - S3-фреймворки, как прыжок веры
-- 01:08:09 - Как выбирают фреймворки бекендеры
-- 01:18:00 - Примеры проектов написанных на S3
-- 01:21:03 - Библиотека SwiftNIO
-- 01:30:30 - Подведение черты
-
-
-Полезные ссылки:
-
-https://modocache.io/how-to-port-the-swift-runtime-to-android
-https://laravel-forge-menubar.com/articles/server-side-swift-for-laravel-developers-part-1
-https://swift.org/server-apis/
-https://academy.realm.io/posts/tryswift-chris-robert-end-to-end-application-development-swift-backend/
-https://github.com/cocoaheadsru/server
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: server-side swift, swift, vapor, swiftnio, perfect, kitura, zewo, apple, performance, json parsing, c10k problem, swift foundation, swift work group, swift frameworks, swift community
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

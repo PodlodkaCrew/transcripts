@@ -1,19 +1,30 @@
-================================================================================
 📌 ЭПИЗОД #120
-================================================================================
+Название: Podlodka #120 – Kubernetes
+Дата выхода: 2019-07-14
+Длительность: 01:42:48
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/120
+Аудио: https://soundcloud.com/podlodka/podlodka-120-kubernetes
+Ведущие: Егор Толстой, Стас Цыганов, Екатерина Петрова
+Гости: Андрей Шорин, Михаил Жучков
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Нужен ли Kubernetes или нет, оправдано ли, что все мало мальски большие компании пилят кубы?  Этот выпуск необычен не только тем, что в нем сразу два гостя, но и тем, что они вступили в диспут во время выпуска в попытке ответить на эти вопросы. Андрей Шорин и Михаил Жучков из программного комитета DevOpsConf обсудили и по пунктам разобрали плюсы и минусы этой технологии.
 
-📝 НАЗВАНИЕ: Podlodka #120 – Kubernetes
+Поддержи лучший подкаст про мобильную разработку: http://www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 14.07.2019
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:42:48
+Telegram-чат:  https://t.me/podlodka
+Telegram-канал:  https://t.me/podlodkanews
+Страница в Facebook:  http://www.facebook.com/podlodkacast/
+Twitter-аккаунт:  https://twitter.com/PodlodkaPodcast
 
-🔗 ССЫЛКА: https://podlodka.io/120
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-120-kubernetes
-
-👥 ГОСТИ:
-  • Андрей Шорин, Михаил Жучков
+Полезные ссылки:
+- What is Kubernetes https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/
+- Kubernetes components https://kubernetes.io/docs/concepts/overview/components/
+- Top 5 Kubernetes Best Practices From Sandeep Dinesh (Google):
+LoadBalancerhttps://www.weave.works/blog/kubernetes-best-practices
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Андрей Шорин и Михаил Жучков рассуждают о необходимости Kubernetes, обсуждая его плюсы и минусы в контексте использования крупными компаниями.
@@ -57,26 +68,7 @@
 - `Kubernetes` — это не серебряная пуля, а мощный инструмент, который решает проблемы масштабирования и ускорения разработки в крупных проектах с большим количеством микросервисов.
 - Главная цель дискуссии — стимулировать слушателей к критическому мышлению и осознанному выбору технологий, а не слепому следованию трендам.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Нужен ли Kubernetes или нет, оправдано ли, что все мало мальски большие компании пилят кубы?  Этот выпуск необычен не только тем, что в нем сразу два гостя, но и тем, что они вступили в диспут во время выпуска в попытке ответить на эти вопросы. Андрей Шорин и Михаил Жучков из программного комитета DevOpsConf обсудили и по пунктам разобрали плюсы и минусы этой технологии.
-
-Поддержи лучший подкаст про мобильную разработку: http://www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-
-Telegram-чат:  https://t.me/podlodka
-Telegram-канал:  https://t.me/podlodkanews
-Страница в Facebook:  http://www.facebook.com/podlodkacast/
-Twitter-аккаунт:  https://twitter.com/PodlodkaPodcast
-
-Полезные ссылки:
-- What is Kubernetes https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/
-- Kubernetes components https://kubernetes.io/docs/concepts/overview/components/
-- Top 5 Kubernetes Best Practices From Sandeep Dinesh (Google):
-LoadBalancerhttps://www.weave.works/blog/kubernetes-best-practices
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: kubernetes, контейнеризация, оркестрация, микросервисы, devops, openshift, docker swarm, nomad, service discovery, безопасность, paas, vendor lock-in, rolling-релизы, stateful-приложения, монолитная архитектура
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

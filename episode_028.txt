@@ -1,19 +1,33 @@
-================================================================================
 📌 ЭПИЗОД #28
-================================================================================
+Название: Podlodka #28 – Грехи программиста, MVI и закон Конвея
+Дата выхода: 2017-10-08
+Длительность: 01:52:54
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/28
+Аудио: https://soundcloud.com/podlodka/podlodka-28-talks-4
+Ведущие: Стас Цыганов, Глеб Новик
+Гости: Леша Кудрявцев
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Talks выпуск, а значит за обычный тайминг выпуска обсудим сразу кучу тем. Будет и про код непосредственно, естественно не обойдем стороной архитектуру. Поговорим про организацию команды и про разработчика непосредственно. Но начнем с обсуждения нескольких тем, тянущихся с предыдущего выпуска. В гости пришел наш звукач, а по совместительству разработчик Авито - Леша Кудрявцев.
 
-📝 НАЗВАНИЕ: Podlodka #28 – Грехи программиста, MVI и закон Конвея
+Содержание:
+00:00:36 - Знакомство с гостем
+00:01:44 - Null is Evil - https://www.lucidchart.com/techblog/2015/08/31/the-worst-mistake-of-computer-science/
+00:05:19 - Почему switch тоже нельзя - http://sergeyteplyakov.blogspot.ru/2016/08/whats-wrong-with-switch-operator.html
+00:13:24 - MVI - http://hannesdorfmann.com/android/mosby3-mvi-1
+00:27:17 - 7 грехов программиста - https://medium.com/russian/7-%D0%B3%D1%80%D0%B5%D1%85%D0%BE%D0%B2-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0-%D0%B3%D0%BE%D1%80%D0%B4%D1%8B%D0%BD%D1%8F-fffd58553f8f
+00:36:16 - Правило Конвея - https://www.thoughtworks.com/insights/blog/applying-conways-law-improve-your-software-development
+00:57:30 - Написание неидеального кода -  https://www.prolificinteractive.com/2017/09/06/writing-imperfect-code/
+01:24:52 - Разбор гайдлайнов от Эпла - https://habrahabr.ru/company/everydaytools/blog/338982/
+01:31:16 - Слежка за пользователем через доступ к галлерее - https://github.com/KrauseFx/detect.location
+01:34:39 - Распознавание китайского рукописного текста от Apple - https://machinelearning.apple.com/2017/09/12/handwriting.html
+01:38:55 - Эвент от Гугла 4 октября
+01:47:00 - Хактоберфест - https://hacktoberfest.digitalocean.com/
 
-📅 ДАТА ВЫХОДА: 08.10.2017
+Поддержи лучший подкаст про мобильную разработку, как Денис - один из первых мичманов в нашем экипаже: patreon.com/podlodka
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:52:54
-
-🔗 ССЫЛКА: https://podlodka.io/28
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-28-talks-4
-
-👥 ГОСТИ:
-  • Леша Кудрявцев
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! Facebook: facebook.com/podlodkacast/ Twitter: twitter.com/PodlodkaPodcast
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Леша Кудрявцев рассказывает о грехах программиста, MVI, законе Конвея, коде, архитектуре, организации команды и аспектах работы разработчика.
@@ -81,29 +95,7 @@
 - Выпуск посвящен прагматичному подходу к разработке: от выбора инструментов до организации командной работы.
 - Ключевая мысль — многие общепринятые «лучшие практики» стоит применять осознанно, а не слепо, и всегда учитывать контекст задачи.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Talks выпуск, а значит за обычный тайминг выпуска обсудим сразу кучу тем. Будет и про код непосредственно, естественно не обойдем стороной архитектуру. Поговорим про организацию команды и про разработчика непосредственно. Но начнем с обсуждения нескольких тем, тянущихся с предыдущего выпуска. В гости пришел наш звукач, а по совместительству разработчик Авито - Леша Кудрявцев.
-
-Содержание:
-00:00:36 - Знакомство с гостем
-00:01:44 - Null is Evil - https://www.lucidchart.com/techblog/2015/08/31/the-worst-mistake-of-computer-science/
-00:05:19 - Почему switch тоже нельзя - http://sergeyteplyakov.blogspot.ru/2016/08/whats-wrong-with-switch-operator.html
-00:13:24 - MVI - http://hannesdorfmann.com/android/mosby3-mvi-1
-00:27:17 - 7 грехов программиста - https://medium.com/russian/7-%D0%B3%D1%80%D0%B5%D1%85%D0%BE%D0%B2-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0-%D0%B3%D0%BE%D1%80%D0%B4%D1%8B%D0%BD%D1%8F-fffd58553f8f
-00:36:16 - Правило Конвея - https://www.thoughtworks.com/insights/blog/applying-conways-law-improve-your-software-development
-00:57:30 - Написание неидеального кода -  https://www.prolificinteractive.com/2017/09/06/writing-imperfect-code/
-01:24:52 - Разбор гайдлайнов от Эпла - https://habrahabr.ru/company/everydaytools/blog/338982/
-01:31:16 - Слежка за пользователем через доступ к галлерее - https://github.com/KrauseFx/detect.location
-01:34:39 - Распознавание китайского рукописного текста от Apple - https://machinelearning.apple.com/2017/09/12/handwriting.html
-01:38:55 - Эвент от Гугла 4 октября
-01:47:00 - Хактоберфест - https://hacktoberfest.digitalocean.com/
-
-Поддержи лучший подкаст про мобильную разработку, как Денис - один из первых мичманов в нашем экипаже: patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!  Facebook: facebook.com/podlodkacast/ Twitter: twitter.com/PodlodkaPodcast
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: nil, switch, mvi, закон конвея, гордыня, опциональные типы, data-driven, архитектура, чистый код, legacy-код, app store, exif-данные, hacktoberfest, pixel 2, machine learning
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

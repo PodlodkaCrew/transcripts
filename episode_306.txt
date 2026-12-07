@@ -1,19 +1,43 @@
-================================================================================
 📌 ЭПИЗОД #306
-================================================================================
+Название: Podlodka #306 – Observability и логирование
+Дата выхода: 2023-02-06
+Длительность: 01:22:11
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/306
+Аудио: https://soundcloud.com/podlodka/podlodka-306
+Ведущие: Евгений Кателла, Стас Цыганов
+Гости: Михаил Дружинин
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Так вышло, что за 300+ выпусков мы ни разу не обсуждали логи, хотя ими пользуются все. Сейчас мы не только исправили это недоразумение, но и поднялись на уровень выше – обсудили Observability, частью которого и является логирование. Гость – Михаил Дружинин.
 
-📝 НАЗВАНИЕ: Podlodka #306 – Observability и логирование
+Курс «Профессия Python-разработчик с трудоустройством» от Skillbox – https://clck.ru/33TzLV. Скидка 55% по промокоду: PODLODKA1.
 
-📅 ДАТА ВЫХОДА: 06.02.2023
+По промокоду POGODKA скидка на покупку билета на нашу конференцию про Go-разработку Podlodka Go Crew! Покупай билет на podlodka.io/gocrew
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:22:11
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-🔗 ССЫЛКА: https://podlodka.io/306
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-306
+Ведущие в выпуске:
+Женя Кателла, Стас Цыганов
 
-👥 ГОСТИ:
-  • Михаил Дружинин
+Полезные ссылки:
+
+Статьи про логирование и observability
+https://charity.wtf/2019/02/05/logs-vs-structured-events/amp/
+
+https://www.honeycomb.io/blog/lies-my-parents-told-me-about-logs/
+
+https://medium.com/@YuriShkuro/temple-six-pillars-of-observability-4ac3e3deb402
+
+Книга про Observability
+https://info.honeycomb.io/observability-engineering-oreilly-book-2022
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Михаил Дружинин рассказывает о важности логирования и концепции Observability в современной разработке.
@@ -59,39 +83,7 @@
 - Observability — это не только сбор телеметрии, но и способность интерпретировать её для управления системой и предотвращения сбоев.
 - В современных распределённых системах простые логи уступают место структурированным данным и распределённым трассировкам, которые обеспечивают необходимый контекст для быстрой диагностики.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Так вышло, что за 300+ выпусков мы ни разу не обсуждали логи, хотя ими пользуются все. Сейчас мы не только исправили это недоразумение, но и поднялись на уровень выше – обсудили Observability, частью которого и является логирование. Гость – Михаил Дружинин.
-
-Курс «Профессия Python-разработчик с трудоустройством» от Skillbox – https://clck.ru/33TzLV. Скидка 55% по промокоду: PODLODKA1.
-
-По промокоду POGODKA скидка на покупку билета на нашу конференцию про Go-разработку Podlodka Go Crew! Покупай билет на podlodka.io/gocrew
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Стас Цыганов
-
-Полезные ссылки:
-
-Статьи про логирование и observability
-https://charity.wtf/2019/02/05/logs-vs-structured-events/amp/
-
-https://www.honeycomb.io/blog/lies-my-parents-told-me-about-logs/
-
-https://medium.com/@YuriShkuro/temple-six-pillars-of-observability-4ac3e3deb402
-
-Книга про Observability
-https://info.honeycomb.io/observability-engineering-oreilly-book-2022
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: observability, логирование, распределённые трассировки, метрики, correlation id, структурированные логи, data security, интерпретация данных, data analysis, distributed systems, data filtering, data storage, data collection
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

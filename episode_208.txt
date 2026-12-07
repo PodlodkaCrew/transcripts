@@ -1,19 +1,43 @@
-================================================================================
 📌 ЭПИЗОД #208
-================================================================================
+Название: Podlodka #208 – Распределённые системы
+Дата выхода: 2021-03-21
+Длительность: 02:01:33
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/208
+Аудио: https://soundcloud.com/podlodka/podlodka-208-raspredelyonnye-sistemy
+Ведущие: Стас Цыганов, Евгений Кателла, Егор Толстой
+Гости: Андрей Печкуров
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Что такое распределённые системы? Как и почему они стали мейнстримом в backend-разработке? Какие плюсы они несут? Все эти вопросы мы обсудили с Андреем Печкуровым из Hazelcast примерно за 15 минут. А дальше почти 2 часа обсуждения технических сложностей и того с чем предстоит столкнуться на пути к распределенности!
 
-📝 НАЗВАНИЕ: Podlodka #208 – Распределённые системы
+Уже в ближайший понедельник 29 марта начнется конференция Podlodka Backend Crew, одной из тем недель которой будут как раз распределенные системы. По промокоду STAS777 скидос: https://podlodka.io/becrew
 
-📅 ДАТА ВЫХОДА: 21.03.2021
+Многие проблемы распределенных систем уходят с переходом в облака. Наши партнеры, компания Selectel (https://slc.tl/MEqHT), дают 1000р на облачную платформу по промокоду Podlodka. Вводить сюда: https://my.selectel.ru/vpc/
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:01:33
+Поддержи лучший подкаст про IT: www.patreon.com/podlodka
 
-🔗 ССЫЛКА: https://podlodka.io/208
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
+Telegram-чат: https://t.me/podlodka
+Telegram-канал: https://t.me/podlodkanews
+Страница в Facebook: www.facebook.com/podlodkacast/
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-208-raspredelyonnye-sistemy
-
-👥 ГОСТИ:
-  • Андрей Печкуров
+Полезные ссылки:
+- Consistency Models
+https://jepsen.io/consistency
+- Please stop calling databases CP or AP
+https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html
+- Distributed Locks are Dead; Long Live Distributed Locks!
+https://hazelcast.com/blog/long-live-distributed-locks/
+- Алгоритмы консенсуса. При чем тут Node.js?
+https://youtu.be/oO_4X8HwSTc
+- Patterns for distributed transactions within a microservices architecture
+https://developers.redhat.com/blog/2018/10/01/patterns-for-distributed-transactions-within-a-microservices-architecture/
+- Designing Data-Intensive Applications
+https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321
+- Building Microservices
+https://samnewman.io/books/building_microservices/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Андрей Печкуров рассказывает о распределённых системах, их значении в backend-разработке, преимуществах и технических сложностях, с которыми разработчики сталкиваются на пути к распределенности.
@@ -58,39 +82,7 @@
 - Распределенные системы — мейнстрим, но их внедрение требует понимания фундаментальных компромиссов между согласованностью, доступностью и производительностью.
 - Рекомендованная литература: книга Мартина Клеппмана «Designing Data-Intensive Applications» («книга с кабанчиком») как фундаментальный труд по теме.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Что такое распределённые системы? Как и почему они стали мейнстримом в backend-разработке? Какие плюсы они несут? Все эти вопросы мы обсудили с Андреем Печкуровым из Hazelcast примерно за 15 минут. А дальше почти 2 часа обсуждения технических сложностей и того с чем предстоит столкнуться на пути к распределенности!
-
-Уже в ближайший понедельник 29 марта начнется конференция Podlodka Backend Crew, одной из тем недель которой будут как раз распределенные системы. По промокоду STAS777 скидос: https://podlodka.io/becrew
-
-Многие проблемы распределенных систем уходят с переходом в облака. Наши партнеры, компания Selectel (https://slc.tl/MEqHT), дают 1000р на облачную платформу по промокоду Podlodka. Вводить сюда: https://my.selectel.ru/vpc/
-
-Поддержи лучший подкаст про IT: www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-Telegram-чат: https://t.me/podlodka
-Telegram-канал: https://t.me/podlodkanews
-Страница в Facebook: www.facebook.com/podlodkacast/
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
-
-Полезные ссылки:
-- Consistency Models
-https://jepsen.io/consistency
-- Please stop calling databases CP or AP
-https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html
-- Distributed Locks are Dead; Long Live Distributed Locks!
-https://hazelcast.com/blog/long-live-distributed-locks/
-- Алгоритмы консенсуса. При чем тут Node.js?
-https://youtu.be/oO_4X8HwSTc
-- Patterns for distributed transactions within a microservices architecture
-https://developers.redhat.com/blog/2018/10/01/patterns-for-distributed-transactions-within-a-microservices-architecture/
-- Designing Data-Intensive Applications
-https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321
-- Building Microservices
-https://samnewman.io/books/building_microservices/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: распределенные системы, отказоустойчивость, микросервисы, масштабируемость, теорема cap, алгоритмы консенсуса, paxos, raft, распределенные транзакции, паттерн saga, eventual consistency, google spanner, crdt, kafka, serverless
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

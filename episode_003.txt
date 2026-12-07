@@ -1,19 +1,42 @@
-================================================================================
 📌 ЭПИЗОД #3
-================================================================================
+Название: Podlodka #3 - IoC, DI и DIP
+Дата выхода: 2017-03-20
+Длительность: 02:00:14
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/3
+Аудио: https://soundcloud.com/podlodka/podlodka-3-ioc-di-i-dip
+Ведущие: Егор Толстой, Стас Цыганов, Глеб Новик
+Гости: Илья Пучка
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+В этом выпуске обсуждаем три очень тесно связанных, но все же разных термина: Inversion of Control, Dependency Injection и Dependency Inversion Principle. Наш гость, Илья Пучка, разработчик open source проектов DIP и Sorcery, рассказывает о практической реализации DI-контейнеров на Swift, отличиях FieryCrucible, DIP, Typhoon и Swinject. Ну и, конечно, раскроется главная интрига - куда пошли работать Стас и Глеб.
 
-📝 НАЗВАНИЕ: Podlodka #3 - IoC, DI и DIP
+Обсуждение:
+https://telegram.me/podlodka
 
-📅 ДАТА ВЫХОДА: 20.03.2017
+Содержание:
+- 00:00 - Приветствие
+- 01:20 - Знакомство с гостем этого выпуска, Ильей Пучка
+- 03:16 - Слабосвязанный код
+- 07:30 - Inversion of Control, Dependency Injection, Dependency Inversion Principle
+- 16:00 - Service Locator и DI-контейнеры
+- 36:33 - DI-контейнеры на Swift: DIP, Swinject, Typhoon, Fiery Crucible
+- 1:17:00 - Последние новости: запрет Rollout.io, изменение метадаты приложений, монорепозиторий в Uber, анонс KotlinConf.
+- 1:38:16 - Ответы на вопросы слушателей из нашего чата: карьерная лестница после старшего разработчика, способы попасть в IT
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:00:14
-
-🔗 ССЫЛКА: https://podlodka.io/3
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-3-ioc-di-i-dip
-
-👥 ГОСТИ:
-  • Илья Пучка
+Полезные ссылки:
+- Dependency Rejection
+  http://blog.ploeh.dk/
+- Репозиторий FieryCrucible
+  https://github.com/jkolb/FieryCrucible
+- Репозиторий DIP
+  https://github.com/AliSoftware/Dip
+- Ужесточение проверок Apple
+  https://forums.developer.apple.com/thread/73640
+- Открытое письмо в Apple от Rollout.io
+  https://rollout.io/blog/open-letter-to-apple-secure-javascript-injection-ios/
+- Монорепозиторий в Uber
+  https://eng.uber.com/ios-monorepo/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Илья Пучка рассказывает о Inversion of Control, Dependency Injection, Dependency Inversion Principle и практической реализации DI-контейнеров на Swift, а также о различиях между FieryCrucible, DIP, Typhoon и Swinject.
@@ -69,38 +92,7 @@
 - Внедрение зависимостей и связанные с ним принципы являются ключевыми для создания масштабируемых приложений.
 - DI-контейнеры — полезный инструмент, но начинать рекомендуется с ручной реализации DI, чтобы понять его основы.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-В этом выпуске обсуждаем три очень тесно связанных, но все же разных термина: Inversion of Control, Dependency Injection и Dependency Inversion Principle. Наш гость, Илья Пучка, разработчик open source проектов DIP и Sorcery, рассказывает о практической реализации DI-контейнеров на Swift, отличиях FieryCrucible, DIP, Typhoon и Swinject. Ну и, конечно, раскроется главная интрига - куда пошли работать Стас и Глеб.
-
-Обсуждение:
-https://telegram.me/podlodka
-
-Содержание:
-- 00:00 - Приветствие
-- 01:20 - Знакомство с гостем этого выпуска, Ильей Пучка
-- 03:16 - Слабосвязанный код
-- 07:30 - Inversion of Control, Dependency Injection, Dependency Inversion Principle
-- 16:00 - Service Locator и DI-контейнеры
-- 36:33 - DI-контейнеры на Swift: DIP, Swinject, Typhoon, Fiery Crucible
-- 1:17:00 - Последние новости: запрет Rollout.io, изменение метадаты приложений, монорепозиторий в Uber, анонс KotlinConf.
-- 1:38:16 - Ответы на вопросы слушателей из нашего чата: карьерная лестница после старшего разработчика, способы попасть в IT
-
-Полезные ссылки:
-- Dependency Rejection
-  http://blog.ploeh.dk/
-- Репозиторий FieryCrucible
-  https://github.com/jkolb/FieryCrucible
-- Репозиторий DIP
-  https://github.com/AliSoftware/Dip
-- Ужесточение проверок Apple
-  https://forums.developer.apple.com/thread/73640
-- Открытое письмо в Apple от Rollout.io
-  https://rollout.io/blog/open-letter-to-apple-secure-javascript-injection-ios/
-- Монорепозиторий в Uber
-  https://eng.uber.com/ios-monorepo/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: слабосвязанный код, dependency injection, inversion of control, di-контейнеры, swift, dip, service locator, open-closed principle, typhoon, swinject, карьерный рост, монорепозиторий, kotlinconf, apple политика, вход в it
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

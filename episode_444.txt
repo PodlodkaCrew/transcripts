@@ -1,19 +1,42 @@
-================================================================================
 📌 ЭПИЗОД #444
-================================================================================
+Название: Podlodka #444 – Архитектура LLM
+Дата выхода: 2025-09-30
+Длительность: 01:24:26
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/444
+Аудио: https://soundcloud.com/podlodka/podlodka-444
+Ведущие: Евгений Кателла, Андрей Смирнов
+Гости: Владислав Танковый
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Берты, трансформеры, эмбеддинги, аттеншены, энкодеры с декодерами и другие страшные слова – все это разберем в выпуске с Владиславом Танковым, директором по AI в JetBrains, попутно разложив большие языковые модели на составные части.
 
-📝 НАЗВАНИЕ: Podlodka #444 – Архитектура LLM
 
-📅 ДАТА ВЫХОДА: 30.09.2025
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:24:26
+Ведущие в выпуске:
+Женя Кателла, Андрей Смирнов
 
-🔗 ССЫЛКА: https://podlodka.io/444
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-444
+Illustrated Transformer
+https://jalammar.github.io/illustrated-transformer/
 
-👥 ГОСТИ:
-  • Владислав Танковый
+Attention is all you need
+https://arxiv.org/abs/1706.03762 
+
+Illustrated BERT
+https://jalammar.github.io/illustrated-bert/ 
+
+GPT-family models overview
+https://towardsdatascience.com/meet-gpt-the-decoder-only-transformer-12f4a7918b36/ 
+
+A bit of overview of tokenization
+https://huggingface.co/learn/llm-course/en/chapter6/1
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Владислав Танковый рассказывает о архитектуре больших языковых моделей, включая берты, трансформеры, эмбеддинги и аттеншены.
@@ -56,38 +79,7 @@
 - Выпуск представляет собой детальный разбор внутреннего устройства современных LLM: от базовых концепций машинного обучения до архитектуры трансформеров и этапов создания чат-моделей.
 - Обсуждение архитектуры приложений, использующих LLM, перенесено в следующий выпуск.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Берты, трансформеры, эмбеддинги, аттеншены, энкодеры с декодерами и другие страшные слова – все это разберем в выпуске с Владиславом Танковым, директором по AI в JetBrains, попутно разложив большие языковые модели на составные части.
-
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodcastPodlodka 
-
-Ведущие в выпуске:
-Женя Кателла, Андрей Смирнов
-
-Полезные ссылки:
-
-Illustrated Transformer
-https://jalammar.github.io/illustrated-transformer/
-
-Attention is all you need
-https://arxiv.org/abs/1706.03762 
-
-Illustrated BERT
-https://jalammar.github.io/illustrated-bert/ 
-
-GPT-family models overview
-https://towardsdatascience.com/meet-gpt-the-decoder-only-transformer-12f4a7918b36/ 
-
-A bit of overview of tokenization
-https://huggingface.co/learn/llm-course/en/chapter6/1
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: машинное обучение, языковые модели, bert, gpt, трансформеры, эмбеддинги, attention, instruction tuning, chat fine-tuning, alignment, tokenization, named entity recognition, ai slop, direct preference optimization, jetbrains
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

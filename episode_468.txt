@@ -1,7 +1,54 @@
 📌 ЭПИЗОД #468
-📝 НАЗВАНИЕ: Podlodka #468 – Маленькие языковые модели
-📅 ДАТА ВЫХОДА: 2026-03-19
-🔗 ССЫЛКА: https://podlodka.io/468
+Название: Podlodka #468 – Маленькие языковые модели
+Дата выхода: 2026-03-19
+Длительность: 01:31:22
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/468
+Аудио: https://soundcloud.com/podlodka/podlodka-468
+Ведущие: Евгений Кателла, Андрей Смирнов
+Гости: Иван Ямщиков
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Что делать, чтобы рынок ИИ не захватили монополисты, и мы все не стали радикально зависимы от OpenAI, Anthropic и других корпораций? Научиться работать с локальным ИИ! Чтобы разобраться в теме мы позвали Ивана Ямщикова из Pleias, и поговорили про то, как устроены маленькие языковые модели. 
+Занятный факт: пока мы писали выпуск, вышла новость о том, что Nvidia в партнерстве с Pleias выпустила открытый датасет в рамках проекта Nvidia Nemotron. Почему открытые датасеты важны для маленьких моделей – тоже обсудили в выпуске!
+
+
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka
+
+Ведущие в выпуске:
+Женя Кателла, Андрей Смирнов
+
+Полезные ссылки:
+
+Telegram-канал Ивана
+t.me/progulka
+
+YouTube-канал Ивана
+https://www.youtube.com/@kroniker
+
+Статьи про различные аспекты маленьких языковых моделей
+https://arxiv.org/pdf/2409.06857
+https://github.com/UbiquitousLearning/SLM_Survey
+https://arxiv.org/pdf/2411.03350
+https://arxiv.org/pdf/2402.13116
+https://research.nvidia.com/labs/lpr/slm-agents/
+
+Книга “от 0 к 1”
+https://www.goodreads.com/book/show/18050143-zero-to-one
+
+Новость про mRNA вакцину для собаки
+https://www.theaustralian.com.au/business/technology/tech-boss-uses-ai-and-chatgpt-to-create-cancer-vaccine-for-his-dying-dog/news-story/
+
+Про Qwen
+https://arxiv.org/abs/2601.11061
+
+Анонс коллаборации Pleias и Nvidia
+https://huggingface.co/datasets/nvidia/Nemotron-Personas-France
+https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Open-Model-Families-to-Power-the-Next-Wave-of-Agentic-Physical-and-Healthcare-AI/default.aspx
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

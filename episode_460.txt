@@ -1,7 +1,57 @@
 📌 ЭПИЗОД #460
-📝 НАЗВАНИЕ: Podlodka #460  – Emacs
-📅 ДАТА ВЫХОДА: 2026-01-19
-🔗 ССЫЛКА: https://podlodka.io/460
+Название: Podlodka #460  – Emacs
+Дата выхода: 2026-01-19
+Длительность: 01:34:24
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/460
+Аудио: https://soundcloud.com/podlodka/podlodka-460
+Ведущие: Екатерина Петрова, Стас Цыганов
+Гости: Дмитрий Бушенко
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Программируемый текстовый редактор для программирования — от программистов. Звучит как утопия? Нет, это Emacs!
+Инструменту уже больше 40 лет, но он отказывается умирать. Более того, некоторые разработчики переезжают на него с современных IDE. Чтобы разобраться в этой магии, мы позвали Дмитрия Бушенко — ветерана разработки и знатока Emacs.
+Разобрали архитектуру и то, как она обеспечивает невероятную расширяемость Emacs, почему этот редактор иногда называют операционной системой (без нормального текстового редактора), узнали, почему гость бросил Vim ради Emacs, и поразмышляли, есть ли смысл страдать с конфигами в эпоху AI и VS Code.
+Выпуск для тех, кто хочет понять философию true-инженерии и тотальной кастомизации.
+
+
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka
+
+Ведущие в выпуске:
+Катя Петрова, Стас Цыганов
+
+Полезные ссылки:
+
+YouTube-канал Дмитрия
+https://www.youtube.com/@dbushenko
+
+YouTube-канал Куда зовет дорога
+https://www.youtube.com/@dmitry.bushenko
+
+Файл display.c
+https://reid.org/~brian/misc/gosling-emacs-1999.tar 
+
+Блог Sacha Chua
+https://sachachua.com/blog/
+
+GNU Emacs
+https://www.gnu.org/software/emacs/
+
+Сайт MELPA 
+https://melpa.org/
+
+An Emacs framework for the stubborn martian hacker
+https://github.com/doomemacs/doomemacs
+
+Документация по Emacs
+https://codeberg.org/IDEmacs/IDEmacs
+
+A community driven list of useful Emacs packages, libraries and other items
+https://github.com/emacs-tw/awesome-emacs
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

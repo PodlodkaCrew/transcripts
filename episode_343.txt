@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #343
-================================================================================
+Название: Podlodka #343 – Domain Specific Languages
+Дата выхода: 2023-10-25
+Длительность: 01:30:51
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/343
+Аудио: https://soundcloud.com/podlodka/podlodka-343
+Ведущие: Евгений Кателла, Екатерина Петрова
+Гости: Александр Гранин
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Представьте, что можно взять свой любимый язык программирования, а внутри него сделать другой язык, который будет понятными словами описывать вашу предметную область. А нам и представлять не надо, мы про DSL записали целый выпуск! Разбираемся в теме с Александром Граниным.
 
-📝 НАЗВАНИЕ: Podlodka #343 – Domain Specific Languages
+Твиттер гостя: https://twitter.com/graninas
 
-📅 ДАТА ВЫХОДА: 25.10.2023
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:30:51
+Ведущие в выпуске:
+Женя Кателла, Катя Петрова
 
-🔗 ССЫЛКА: https://podlodka.io/343
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-343
+Статья про DSL для документации
+https://blog.jetbrains.com/writerside/2023/08/harnessing-the-power-of-the-kotlin-dsl-for-documentation/ 
 
-👥 ГОСТИ:
-  • Александр Гранин
+Рекомендации книг от гостя:
+
+Building User-Friendly DSLs, Meinte Boersma 
+https://www.manning.com/books/building-user-friendly-dsls#:~:text=Building%20User%2DFriendly%20DSLs%20shows,data%20analysts%2C%20and%20financial%20experts.
+
+Domain Specific Languages, Martin Fowler, Rebecca Parsons
+https://martinfowler.com/books/dsl.html
+
+Domain Specific Languages, Andrzej Wąsowski , Thorsten Berger
+http://dsl.design/
+
+Functional Design and Architecture, Alexander Granin
+https://www.manning.com/books/functional-design-and-architecture
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Александр Гранин рассказывает о создании и использовании Domain Specific Languages (DSL) внутри любимых языков программирования для описания предметных областей.
@@ -68,41 +94,7 @@
 - DSL — это мощный, хотя и недооценённый, инструмент для моделирования предметных областей, который делает код чище, безопаснее и понятнее.
 - Выбор между внутренним и внешним DSL зависит от бизнес-требований, сложности домена и необходимости гибкого конфигурирования системы без участия разработчиков.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Представьте, что можно взять свой любимый язык программирования, а внутри него сделать другой язык, который будет понятными словами описывать вашу предметную область. А нам и представлять не надо, мы про DSL записали целый выпуск! Разбираемся в теме с Александром Граниным.
-
-Твиттер гостя: https://twitter.com/graninas
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Катя Петрова
-
-Полезные ссылки:
-
-Статья про DSL для документации
-https://blog.jetbrains.com/writerside/2023/08/harnessing-the-power-of-the-kotlin-dsl-for-documentation/ 
-
-Рекомендации книг от гостя:
-
-Building User-Friendly DSLs, Meinte Boersma 
-https://www.manning.com/books/building-user-friendly-dsls#:~:text=Building%20User%2DFriendly%20DSLs%20shows,data%20analysts%2C%20and%20financial%20experts.
-
-Domain Specific Languages, Martin Fowler, Rebecca Parsons
-https://martinfowler.com/books/dsl.html
-
-Domain Specific Languages, Andrzej Wąsowski , Thorsten Berger
-http://dsl.design/
-
-Functional Design and Architecture, Alexander Granin
-https://www.manning.com/books/functional-design-and-architecture
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: dsl, domain-specific languages, внутренние dsl, внешние dsl, ddd, ubiquitous language, алгебраические типы данных, перегрузка операторов, fluent interfaces, комбинаторные парсеры, sql, xml, graphvis, регулярные выражения, cucumber
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

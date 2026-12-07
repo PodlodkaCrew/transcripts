@@ -1,19 +1,47 @@
-================================================================================
 📌 ЭПИЗОД #223
-================================================================================
+Название: Podlodka #223 – Техническая документация
+Дата выхода: 2021-07-05
+Длительность: 01:37:17
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/223
+Аудио: https://soundcloud.com/podlodka/podlodka-223-tekhnicheskaya-dokumentatsiya
+Ведущие: Стас Цыганов, Егор Толстой
+Гости: Андрей Поляков
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Техническая документация окружает нас повсюду – по нажатию подсказки в IDE, на GitHub-странице используемой библиотеки, в коробке с новенькой умной колонкой или стулом из IKEA. Какая-то документация помогает вам решить проблемы, а какая-то – только их создает. Андрей Поляков, тимлид команды технических писателей в Kotlin, рассказал все про то, как сделать документацию полезной.
 
-📝 НАЗВАНИЕ: Podlodka #223 – Техническая документация
+Selectel — разверните IT-инфраструктуру проекта без изучения многостраничной документации: https://slc.tl/rJroW
 
-📅 ДАТА ВЫХОДА: 05.07.2021
+12 июля стартует новый сезон Podlodka Frontend Crew. Подробности: https://podlodka.io/fecrew. Промокод для слушателей подкаста: PODLODKA_IS_NOT_A_FUNCTION
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:37:17
+Вакансия в команду техписателей Kotlin: https://www.jetbrains.com/careers/jobs/technical-writer-397/
 
-🔗 ССЫЛКА: https://podlodka.io/223
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-223-tekhnicheskaya-dokumentatsiya
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-👥 ГОСТИ:
-  • Андрей Поляков
+Ведущие в выпуске:
+Стас Цыганов, Егор Толстой
+
+Полезные ссылки:
+- Google Technical Writing
+https://developers.google.com/tech-writing
+- Microsoft Writing Styleguide
+https://docs.microsoft.com/en-us/style-guide/welcome/
+- Node.js docs
+https://nodejs.org/en/docs/
+- Qt docs
+https://doc.qt.io/
+- .NET reference
+https://docs.microsoft.com/en-us/dotnet/api/?view=net-5.0 
+- LinkedIn Андрея
+https://www.linkedin.com/in/koshachy/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Андрей Поляков рассказывает о создании полезной технической документации, её важности и влиянии на решение проблем.
@@ -78,43 +106,7 @@
 - Качественная техническая документация ориентирована на сценарии пользователя, имеет четкую структуру и консистентную терминологию.
 - Автоматизация, генерация из кода и помощь сообщества — ключевые инструменты для поддержки документации в актуальном состоянии.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Техническая документация окружает нас повсюду – по нажатию подсказки в IDE, на GitHub-странице используемой библиотеки, в коробке с новенькой умной колонкой или стулом из IKEA. Какая-то документация помогает вам решить проблемы, а какая-то – только их создает. Андрей Поляков, тимлид команды технических писателей в Kotlin, рассказал все про то, как сделать документацию полезной.
-
-Selectel — разверните IT-инфраструктуру проекта без изучения многостраничной документации: https://slc.tl/rJroW
-
-12 июля стартует новый сезон Podlodka Frontend Crew. Подробности: https://podlodka.io/fecrew. Промокод для слушателей подкаста: PODLODKA_IS_NOT_A_FUNCTION
-
-Вакансия в команду техписателей Kotlin: https://www.jetbrains.com/careers/jobs/technical-writer-397/
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-- Google Technical Writing
-https://developers.google.com/tech-writing
-- Microsoft Writing Styleguide
-https://docs.microsoft.com/en-us/style-guide/welcome/
-- Node.js docs
-https://nodejs.org/en/docs/
-- Qt docs
-https://doc.qt.io/
-- .NET reference
-https://docs.microsoft.com/en-us/dotnet/api/?view=net-5.0 
-- LinkedIn Андрея
-https://www.linkedin.com/in/koshachy/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: техническая документация, технический писатель, ux writing, open source, enterprise, автоматизация, документация, структура документации, антипаттерны, openapi, markdown, kotlin, frontend, ci/cd, javadoc
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

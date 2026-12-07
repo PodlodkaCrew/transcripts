@@ -1,19 +1,56 @@
-================================================================================
 📌 ЭПИЗОД #45
-================================================================================
+Название: Podlodka #45 – QA в мобильной разработке
+Дата выхода: 2018-02-04
+Длительность: 01:43:08
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/45
+Аудио: https://soundcloud.com/podlodka/podlodka-45-qa-v-mobilnoy-razrabotke
+Ведущие: Егор Толстой, Стас Цыганов, Глеб Новик
+Гости: Александр Хозей
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Как избежать перевернутой пирамиды тестирования? Чем отличаются quality assurance и quality control? Должны ли тестировщики писать unit-тесты? Эти вопросы, как и множество других, мы обсудили вместе с Александром Хозей, ответственным за все ручное нативное мобильное тестирование в Badoo.
 
-📝 НАЗВАНИЕ: Podlodka #45 – QA в мобильной разработке
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 04.02.2018
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:43:08
+Содержание:
+- 00:00:45 - Знакомство с гостем
+- 00:05:15 - В чем состоит работа тестировщика
+- 00:08:30 - Виды, типы и уровни тестирования
+- 00:29:28 - Белый, серый и черный ящики
+- 00:33:45 - Закапываем рекордеры UI тестов
+- 00:37:50 - Пирамида тестирования в Badoo, Тинькофф, Avito и Туту.ру
+- 01:00:48 - Quality Assurance и Quality Control
+- 01:23:35 - Особенности мобильного тестирования
+- 01:40:19 - Подведение черты
 
-🔗 ССЫЛКА: https://podlodka.io/45
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-45-qa-v-mobilnoy-razrabotke
-
-👥 ГОСТИ:
-  • Александр Хозей
+Полезные ссылки:
+- Тестирование мобильных приложений: tips & tricks
+  https://habrahabr.ru/company/badoo/blog/269189/
+- Обзор и сравнение инструментов автоматизации
+  https://habrahabr.ru/company/badoo/blog/347986/
+- Tap into mobile application testing
+  https://leanpub.com/testmobileapps
+- Mindmap’ы по мобильному тестированию
+  https://www.pinterest.com/rosiesherry/testing-mindmaps/
+  http://apps.testinsane.com/mindmaps
+- OWASP Mobile Security Project
+  https://www.owasp.org/index.php/OWASP_Mobile_Security_Project#tab=Home
+- Удобная карта с распределением iOS/Android/WP по континентам
+  https://www.kantarworldpanel.com/global/smartphone-os-market-share/
+- Про тестирование геолокации
+  https://www.youtube.com/watch?v=AiRGHjxaVf0&index=1&list=PL3xVZC4USRNSy5I6oikQaQtBKMzmPwYW7
+- Тестирование в Badoo «с высоты птичьего полёта» 
+  https://habrahabr.ru/company/badoo/blog/334034/
+- Блог про XCUITest
+  https://alexilyenko.github.io/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Александр Хозей рассказывает о QA в мобильной разработке, различиях между quality assurance и quality control, а также о роли тестировщиков в написании unit-тестов.
@@ -79,52 +116,7 @@
 - Контроль качества — это комплексный процесс, в который вовлечена вся команда, а не только отдел тестирования.
 - Сбалансированная пирамида автоматизации и продуманные релизные процессы являются основой для быстрой и надежной доставки продукта пользователям.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Как избежать перевернутой пирамиды тестирования? Чем отличаются quality assurance и quality control? Должны ли тестировщики писать unit-тесты? Эти вопросы, как и множество других, мы обсудили вместе с Александром Хозей, ответственным за все ручное нативное мобильное тестирование в Badoo.
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Содержание:
-- 00:00:45 - Знакомство с гостем
-- 00:05:15 - В чем состоит работа тестировщика
-- 00:08:30 - Виды, типы и уровни тестирования
-- 00:29:28 - Белый, серый и черный ящики
-- 00:33:45 - Закапываем рекордеры UI тестов
-- 00:37:50 - Пирамида тестирования в Badoo, Тинькофф, Avito и Туту.ру
-- 01:00:48 - Quality Assurance и Quality Control
-- 01:23:35 - Особенности мобильного тестирования
-- 01:40:19 - Подведение черты
-
-Полезные ссылки:
-- Тестирование мобильных приложений: tips & tricks
-  https://habrahabr.ru/company/badoo/blog/269189/
-- Обзор и сравнение инструментов автоматизации
-  https://habrahabr.ru/company/badoo/blog/347986/
-- Tap into mobile application testing
-  https://leanpub.com/testmobileapps
-- Mindmap’ы по мобильному тестированию
-  https://www.pinterest.com/rosiesherry/testing-mindmaps/
-  http://apps.testinsane.com/mindmaps
-- OWASP Mobile Security Project
-  https://www.owasp.org/index.php/OWASP_Mobile_Security_Project#tab=Home
-- Удобная карта с распределением iOS/Android/WP по континентам
-  https://www.kantarworldpanel.com/global/smartphone-os-market-share/
-- Про тестирование геолокации
-  https://www.youtube.com/watch?v=AiRGHjxaVf0&index=1&list=PL3xVZC4USRNSy5I6oikQaQtBKMzmPwYW7
-- Тестирование в Badoo «с высоты птичьего полёта» 
-  https://habrahabr.ru/company/badoo/blog/334034/
-- Блог про XCUITest
-  https://alexilyenko.github.io/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: мобильное тестирование, контроль качества, автоматизация тестирования, unit-тесты, ui-тесты, qa процессы, интеграционное тестирование, ручное тестирование, пирамида тестирования, функциональное тестирование, нефункциональное тестирование, приемочное тестирование, локализация, фрагментация, инструменты тестирования
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

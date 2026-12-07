@@ -1,19 +1,46 @@
-================================================================================
 📌 ЭПИЗОД #148
-================================================================================
+Название: Podlodka #148 – Корни инженерной культуры Восточной Европы
+Дата выхода: 2020-01-27
+Длительность: 01:32:16
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/148
+Аудио: https://soundcloud.com/podlodka/podlodka-148-korni-inzhenernoy-kultury-vostochnoy-evropy
+Ведущие: Евгений Кателла, Стас Цыганов, Егор Толстой
+Гости: Алексей Помигалов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Представьте, что вы пришли на экскурсию в музей истории IT, и ваш экскурсовод ведет вас по залам, параллельно рассказывая, как формировалась инженерная культура, присущая странам Восточной Европы. А теперь возьмите наушники и позвольте этому экскурсоводу обрести свой голос, который принадлежит Алексею Помигалову, куратору музейного проекта ДатаАрт и кандидату исторических наук.
 
-📝 НАЗВАНИЕ: Podlodka #148 – Корни инженерной культуры Восточной Европы
+Поддержи лучший подкаст про IT: www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 27.01.2020
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:32:16
+Ведущие в выпуске:
+Евгений Кателла, Стас Цыганов, Егор Толстой
 
-🔗 ССЫЛКА: https://podlodka.io/148
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-148-korni-inzhenernoy-kultury-vostochnoy-evropy
-
-👥 ГОСТИ:
-  • Алексей Помигалов
+Полезные ссылки:
+- Андрей Шкляров: «В Индии не стесняются красочно расписывать, почему „да“, в Восточной Европе — почему „нет“»
+https://www.dataart.com.ua/news/andrej-shklyarov-v-indii-ne-stesnyayutsya-krasochno-raspisy-vat-pochemu-da-v-vostochnoj-evrope-pochemu-net/
+- Парадоксы IT-образования, или Зачем программистам читать классику
+https://dataart.ua/news/paradoksy-it-obrazovaniya-ili-zachem-programmistam-chitat-klassiku/
+- Чмыхало А. Ю.  “Влияние русской инжененрной культуры на развитие инженерного образования в США”. // “Вестник Томского государственного университета культурологии и искусствоведения”, 2019, № 34. 
+https://cyberleninka.ru/article/n/vliyanie-russkoy-inzhenernoy-kultury-na-razvitie-inzhenernogo-obrazovaniya-v-ssha/viewer 
+- Гросс А. А., Пономарева М. А. “Кибернетика, теория демократии и неолиберальный дискурс в советском самиздате 1970-х годов.” 
+https://cyberleninka.ru/article/n/kibernetika-teoriya-demokratii-i-neoliberalnyy-diskurs-v-sovetskom-samizdate-1970-h-godov/viewer
+- From Russia with Code,Duke Univeristy Press. 2019
+https://openlibrary.org/books/OL27324622M/From_Russia_with_code
+- Блог ДатаАрт на Хабре
+https://habr.com/ru/company/dataart/
+- Here’s the Thing About Polish Developers
+https://insanelab.com/blog/team-augmentation/polish-developers/
+- Looking for a software house in Poland? Do not do this. Polish developers are still living in the past
+https://codesthq.com/looking-for-a-software-house-in-poland-do-not-do-this-polish/
+- Don't Outsource Developers from Poland
+https://desmart.com/blog/don-t-outsource-developers-from-poland
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Алексей Помигалов рассказывает о формировании инженерной культуры стран Восточной Европы, опираясь на свой опыт куратора музейного проекта ДатаАрт и знания кандидата исторических наук.
@@ -59,42 +86,7 @@
 - Современная российская инженерная культура — это прямое наследие уникальных социально-экономических и политических условий СССР, включая сильное образование, плановую экономику и отсутствие коммерческих стимулов.
 - Понимание этих корней помогает объяснить такие черты, как «смекалка», недоверие к менеджменту и фокус на сложных задачах, а также эффективнее выстраивать рабочие процессы в кросс-культурных командах.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Представьте, что вы пришли на экскурсию в музей истории IT, и ваш экскурсовод ведет вас по залам, параллельно рассказывая, как формировалась инженерная культура, присущая странам Восточной Европы. А теперь возьмите наушники и позвольте этому экскурсоводу обрести свой голос, который принадлежит Алексею Помигалову, куратору музейного проекта ДатаАрт и кандидату исторических наук.
-
-Поддержи лучший подкаст про IT: www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-- Андрей Шкляров: «В Индии не стесняются красочно расписывать, почему „да“, в Восточной Европе — почему „нет“»
-https://www.dataart.com.ua/news/andrej-shklyarov-v-indii-ne-stesnyayutsya-krasochno-raspisy-vat-pochemu-da-v-vostochnoj-evrope-pochemu-net/
-- Парадоксы IT-образования, или Зачем программистам читать классику
-https://dataart.ua/news/paradoksy-it-obrazovaniya-ili-zachem-programmistam-chitat-klassiku/
-- Чмыхало А. Ю.  “Влияние русской инжененрной культуры на развитие инженерного образования в США”. // “Вестник Томского государственного университета культурологии и искусствоведения”, 2019, № 34. 
-https://cyberleninka.ru/article/n/vliyanie-russkoy-inzhenernoy-kultury-na-razvitie-inzhenernogo-obrazovaniya-v-ssha/viewer 
-- Гросс А. А., Пономарева М. А. “Кибернетика, теория демократии и неолиберальный дискурс в советском самиздате 1970-х годов.” 
-https://cyberleninka.ru/article/n/kibernetika-teoriya-demokratii-i-neoliberalnyy-diskurs-v-sovetskom-samizdate-1970-h-godov/viewer
-- From Russia with Code,Duke Univeristy Press. 2019
-https://openlibrary.org/books/OL27324622M/From_Russia_with_code
-- Блог ДатаАрт на Хабре
-https://habr.com/ru/company/dataart/
-- Here’s the Thing About Polish Developers
-https://insanelab.com/blog/team-augmentation/polish-developers/
-- Looking for a software house in Poland? Do not do this. Polish developers are still living in the past
-https://codesthq.com/looking-for-a-software-house-in-poland-do-not-do-this-polish/
-- Don't Outsource Developers from Poland
-https://desmart.com/blog/don-t-outsource-developers-from-poland
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: инженерная культура, восточная европа, советский союз, смекалка, образование, плановая экономика, дефицит, реверс-инжиниринг, недоверие к менеджменту, гибкие методологии, технологическая сложность, мотивация, исторические корни, шарашки, холодная война
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

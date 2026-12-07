@@ -1,19 +1,33 @@
-================================================================================
 📌 ЭПИЗОД #98
-================================================================================
+Название: Podlodka #98 – Kanban
+Дата выхода: 2019-02-10
+Длительность: 01:56:45
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/98
+Аудио: https://soundcloud.com/podlodka/podlodka-98-kanban
+Ведущие: Стас Цыганов, Екатерина Петрова
+Гости: Алексей Пименов
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Этот выпуск наверняка перевернет ваше представление о Канбане, да и вообще о гибких методологиях. Благодарности за столь мощный выпуск отправляются к Алексею Пименову. За два часа мы не только разобрались, что Kanban это не только доска в Jira, но и в деталях прошлись как его можно применять, какие есть ограничения, а также где ему учат.
 
-📝 НАЗВАНИЕ: Podlodka #98 – Kanban
+Поддержи лучший подкаст про мобильную разработку:
+ [www.patreon.com/podlodka](http://www.patreon.com/podlodka)  
 
-📅 ДАТА ВЫХОДА: 10.02.2019
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:56:45
+Telegram-чат: https://t.me/podlodka
+Telegram-канал: https://t.me/podlodkanews
+Страница в Facebook: http://www.facebook.com/podlodkacast/ 
+Twitter-аккаунт:  https://twitter.com/PodlodkaPodcast 
 
-🔗 ССЫЛКА: https://podlodka.io/98
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-98-kanban
-
-👥 ГОСТИ:
-  • Алексей Пименов
+Полезные ссылки:
+https://edu.leankanban.com/
+Канбан. Альтернативный путь в Agile: https://www.litres.ru/devid-anderson/kanban-alternativnyy-put-v-agile/
+Kanban from the Inside: https://www.amazon.com/Kanban-Inside-Understand-connect-introduce/dp/0985305193
+Fit for Purpose: https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118
+Kanban Maturity Model: https://www.amazon.com/Kanban-Maturity-Model-Fit-Purpose/dp/0985305150
+Practical Kanban: https://www.amazon.com/Practical-Kanban-Focus-Creating-Value-ebook/dp/B077RZ2JNS
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Алексей Пименов рассказывает о Канбане, его применении, ограничениях и обучении, переосмысливая гибкие методологии.
@@ -62,29 +76,7 @@
 - Kanban — это эволюционный метод управления изменениями, который фокусируется на улучшении потока работы и адаптации к существующему контексту.
 - Его ключевые элементы — визуализация, ограничение WIP, управление потоком и циклы обратной связи, а не просто доска со стикерами.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Этот выпуск наверняка перевернет ваше представление о Канбане, да и вообще о гибких методологиях. Благодарности за столь мощный выпуск отправляются к Алексею Пименову. За два часа мы не только разобрались, что Kanban это не только доска в Jira, но и в деталях прошлись как его можно применять, какие есть ограничения, а также где ему учат.
-
-Поддержи лучший подкаст про мобильную разработку:
- [www.patreon.com/podlodka](http://www.patreon.com/podlodka)  
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-
-Telegram-чат: https://t.me/podlodka
-Telegram-канал: https://t.me/podlodkanews
-Страница в Facebook: http://www.facebook.com/podlodkacast/ 
-Twitter-аккаунт:  https://twitter.com/PodlodkaPodcast 
-
-Полезные ссылки:
-https://edu.leankanban.com/
-Канбан. Альтернативный путь в Agile: https://www.litres.ru/devid-anderson/kanban-alternativnyy-put-v-agile/
-Kanban from the Inside: https://www.amazon.com/Kanban-Inside-Understand-connect-introduce/dp/0985305193
-Fit for Purpose: https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118
-Kanban Maturity Model: https://www.amazon.com/Kanban-Maturity-Model-Fit-Purpose/dp/0985305150
-Practical Kanban: https://www.amazon.com/Practical-Kanban-Focus-Creating-Value-ebook/dp/B077RZ2JNS
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: kanban, scrum, визуализация, wip-лимиты, управление потоком, lean kanban university, scrumban, метрики, обратная связь, выгорание, узкие места, service delivery manager, service request manager, muda, muri
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

@@ -1,19 +1,49 @@
-================================================================================
 📌 ЭПИЗОД #224
-================================================================================
+Название: Podlodka #224 – System Design
+Дата выхода: 2021-07-12
+Длительность: 01:10:48
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/224
+Аудио: https://soundcloud.com/podlodka/podlodka-224-system-design
+Ведущие: Евгений Кателла, Екатерина Петрова
+Гости: Элвин Рахманкулов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Спорить про архитектуру мы очень любим, поэтому пришла пора разобраться в том, как эти архитектуры создаются! System design — это не только этап интервью в FAANG. Это процесс создания архитектуры системы, которым занимаются не только бородатые Архитекторы Решений. Зачем нужен System Design (даже если вы пока "маленькие"), что в него входит, как отличить хороший System Design от плохого и какая же нотация лучше всех — все это в выпуске с Элвином Рахманкуловым, главой Mobile Competency Center в EPAM Systems.
 
-📝 НАЗВАНИЕ: Podlodka #224 – System Design
+Выделенный сервер Mac Mini с процессором M1 в Selectel для iOS-разработчиков: https://slc.tl/zIZ2o
 
-📅 ДАТА ВЫХОДА: 12.07.2021
+Конференция про техлидство, архитектуру систем и техническое совершенство: https://podlodka.io/techcrew. Старт 2 августа. Промокод для слушателей подкаста: i_love_uml
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:10:48
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-🔗 ССЫЛКА: https://podlodka.io/224
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-224-system-design
+Ведущие в выпуске:
+Евгений Кателла, Катя Петрова
 
-👥 ГОСТИ:
-  • Элвин Рахманкулов
+Полезные ссылки:
+Systems design - Wikipedia
+https://en.wikipedia.org/wiki/Systems_design
+Book: Views and viewpoints: Software Systems Architecture
+https://www.viewpoints-and-perspectives.info/home/book/
+Book: Software Architecture in Practice (SEI Series in Software Engineering)
+https://www.amazon.com/Software-Architecture-Practice-3rd-Engineering/dp/0321815734
+Books: Clean Architecture: A Craftsman’s Guide to Software Structure and Design (Robert C. Martin Series)
+https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164
+Architectural Katas: Practicing Architecture
+http://archkatas.herokuapp.com/rules.html
+System Design interviews on your tube (exponent)
+https://www.youtube.com/channel/UCjm_qVkCPjOVDz9BWjNqO9A
+C4 Model: The C4 model for visualising software architecture
+https://c4model.com/
+Software Engineering Institute
+https://www.sei.cmu.edu/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Элвин Рахманкулов рассказывает о System Design, его значении даже для начинающих, критериях оценки и лучших практиках в создании архитектуры систем в выпуске подкаста Podlodka #224.
@@ -65,45 +95,7 @@
 - Системный дизайн — это в первую очередь процесс **коммуникации**, направленный на создание понятной и соответствующей требованиям архитектуры.
 - Развитие этого навыка критически важно для карьерного роста разработчика, так как позволяет переходить от написания кода к проектированию сложных систем.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Спорить про архитектуру мы очень любим, поэтому пришла пора разобраться в том, как эти архитектуры создаются! System design — это не только этап интервью в FAANG. Это процесс создания архитектуры системы, которым занимаются не только бородатые Архитекторы Решений. Зачем нужен System Design (даже если вы пока "маленькие"), что в него входит, как отличить хороший System Design от плохого и какая же нотация лучше всех — все это в выпуске с Элвином Рахманкуловым, главой Mobile Competency Center в EPAM Systems.
-
-Выделенный сервер Mac Mini с процессором M1 в Selectel для iOS-разработчиков: https://slc.tl/zIZ2o
-
-Конференция про техлидство, архитектуру систем и техническое совершенство: https://podlodka.io/techcrew. Старт 2 августа. Промокод для слушателей подкаста: i_love_uml
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Катя Петрова
-
-Полезные ссылки:
-Systems design - Wikipedia
-https://en.wikipedia.org/wiki/Systems_design
-Book: Views and viewpoints: Software Systems Architecture
-https://www.viewpoints-and-perspectives.info/home/book/
-Book: Software Architecture in Practice (SEI Series in Software Engineering)
-https://www.amazon.com/Software-Architecture-Practice-3rd-Engineering/dp/0321815734
-Books: Clean Architecture: A Craftsman’s Guide to Software Structure and Design (Robert C. Martin Series)
-https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164
-Architectural Katas: Practicing Architecture
-http://archkatas.herokuapp.com/rules.html
-System Design interviews on your tube (exponent)
-https://www.youtube.com/channel/UCjm_qVkCPjOVDz9BWjNqO9A
-C4 Model: The C4 model for visualising software architecture
-https://c4model.com/
-Software Engineering Institute
-https://www.sei.cmu.edu/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: системный дизайн, архитектура системы, нефункциональные требования, технические навыки, коммуникационные навыки, визуализация, peer-review, solution architecture, технологический стек, интервью, mvp, прототип, c4 модель, uml, pre-sales
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

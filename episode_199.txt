@@ -1,19 +1,50 @@
-================================================================================
 📌 ЭПИЗОД #199
-================================================================================
+Название: Podlodka #199 – Игровой AI
+Дата выхода: 2021-01-18
+Длительность: 01:55:24
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/199
+Аудио: https://soundcloud.com/podlodka/podlodka-199-igrovoy-ai
+Ведущие: Стас Цыганов, Екатерина Петрова
+Гости: Александр Балакшин
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Возможно после этого выпуска вам уже будет не так интересно играть в игры, потому что вы узнаете как под капотом устроена логика противников, а самое главное, что игра ПОДДАЕТСЯ! Про игровой AI поговорили с разработчиком Rainbow 6 Siege и преподавателем в школе геймдева XYZ Александром Балакшиным. Закопались и в технические подробности разработки игрового процесса, потому что он сильно отличается от промышленной разработки из-за больших объемов данных и ресурсов. Ну и в этот раз мы действительно постарались над ссылками, обязательно ознакомьтесь!
 
-📝 НАЗВАНИЕ: Podlodka #199 – Игровой AI
+Поддержи лучший подкаст про IT: www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 18.01.2021
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
+Telegram-чат: https://t.me/podlodka
+Telegram-канал: https://t.me/podlodkanews
+Страница в Facebook: www.facebook.com/podlodkacast/
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:55:24
+Ведущие в выпуске: Стас Цыганов, Екатерина Петрова
 
-🔗 ССЫЛКА: https://podlodka.io/199
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-199-igrovoy-ai
-
-👥 ГОСТИ:
-  • Александр Балакшин
+Полезные ссылки:
+- Курс программирования игровой логики
+https://www.school-xyz.com/gamecode 
+- Introduction to AI with blueprints на
+Unreal learning portal
+https://learn.unrealengine.com/course/3318392 
+- Overwatch gameplay architecture and
+code
+https://www.youtube.com/watch?v=W3aieHjyNvw
+- AI в Fear
+https://www.rockpapershotgun.com/2017/04/03/why-fears-ai-is-still-the-best-in-first-person-shooters/ 
+- Марк Церни 
+https://www.youtube.com/watch?v=QOAW9ioWAvE
+- Использование AI бота для тестирования
+https://www.polygon.com/2020/10/16/21519815/baldurs-gate-3-testing-ai-super-gamerlarian-studios-development-pc-steam 
+- Open AI играет в прятки
+https://www.youtube.com/watch?v=Lu56xVlZ40M  
+- Open AI команда для Dota 2
+https://en.m.wikipedia.org/wiki/OpenAI_Five  
+- Использование машинного обучения для
+статического анализа кода
+https://techcrunch.com/2019/02/12/ubisoft-and-mozilla-team-up-to-develop-clever-commit-an-ai-coding-assistant/
+- История про «багфикс» alien colonial marines
+https://www.polygon.com/2018/7/15/17574248/aliens-colonial-marines-fixing-code-typoai-xenomorphs
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Александр Балакшин рассказывает о разработке игрового AI, логике противников в играх и особенностях игрового процесса, сравнивая его с промышленной разработкой.
@@ -60,46 +91,7 @@
 - Игровой ИИ в современных экшен-играх — это сложная, но детерминированная система, построенная на **деревьях поведения**, а не на самообучающихся нейросетях.
 - Ключевыми факторами при разработке являются производительность и управляемость поведения, что напрямую влияет на выбор технологий — от `ECS` в архитектуре до `Perforce` в качестве системы контроля версий.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Возможно после этого выпуска вам уже будет не так интересно играть в игры, потому что вы узнаете как под капотом устроена логика противников, а самое главное, что игра ПОДДАЕТСЯ! Про игровой AI поговорили с разработчиком Rainbow 6 Siege и преподавателем в школе геймдева XYZ Александром Балакшиным. Закопались и в технические подробности разработки игрового процесса, потому что он сильно отличается от промышленной разработки из-за больших объемов данных и ресурсов. Ну и в этот раз мы действительно постарались над ссылками, обязательно ознакомьтесь!
-
-Поддержи лучший подкаст про IT: www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-Telegram-чат: https://t.me/podlodka
-Telegram-канал: https://t.me/podlodkanews
-Страница в Facebook: www.facebook.com/podlodkacast/
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
-
-Ведущие в выпуске: Стас Цыганов, Екатерина Петрова
-
-Полезные ссылки:
-- Курс программирования игровой логики
-https://www.school-xyz.com/gamecode 
-- Introduction to AI with blueprints на
-Unreal learning portal
-https://learn.unrealengine.com/course/3318392 
-- Overwatch gameplay architecture and
-code
-https://www.youtube.com/watch?v=W3aieHjyNvw
-- AI в Fear
-https://www.rockpapershotgun.com/2017/04/03/why-fears-ai-is-still-the-best-in-first-person-shooters/ 
-- Марк Церни 
-https://www.youtube.com/watch?v=QOAW9ioWAvE
-- Использование AI бота для тестирования
-https://www.polygon.com/2020/10/16/21519815/baldurs-gate-3-testing-ai-super-gamerlarian-studios-development-pc-steam 
-- Open AI играет в прятки
-https://www.youtube.com/watch?v=Lu56xVlZ40M  
-- Open AI команда для Dota 2
-https://en.m.wikipedia.org/wiki/OpenAI_Five  
-- Использование машинного обучения для
-статического анализа кода
-https://techcrunch.com/2019/02/12/ubisoft-and-mozilla-team-up-to-develop-clever-commit-an-ai-coding-assistant/
-- История про «багфикс» alien colonial marines
-https://www.polygon.com/2018/7/15/17574248/aliens-colonial-marines-fixing-code-typoai-xenomorphs
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: игровой ии, aaa-игры, c++, behavior tree, data-oriented design, ecs, нейросети, перфоманс, прототипирование, ray tracing, unreal engine, perforce, код-ревью, геймдизайн, тестирование
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

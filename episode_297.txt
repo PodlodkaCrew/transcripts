@@ -1,19 +1,56 @@
-================================================================================
 📌 ЭПИЗОД #297
-================================================================================
+Название: Podlodka #297 – Функциональная архитектура
+Дата выхода: 2022-12-05
+Длительность: 01:23:29
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/297
+Аудио: https://soundcloud.com/podlodka/podlodka-297-funktsionalnaya-arkhitektura
+Ведущие: Евгений Кателла, Стас Цыганов
+Гости: Александр Гранин
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Думаю, многие слышали такие понятия, как SOLID, Clean Architecture, “слоистая модель” и другие, без которых не обходится ни один спор об архитектуре. Но все эти термины родились в процессе эволюции объектно-ориентированных подходов. Что это время происходит с архитектурой в функциональном мире, разбираемся с Александром Граниным.
 
-📝 НАЗВАНИЕ: Podlodka #297 – Функциональная архитектура
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 05.12.2022
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:23:29
+Ведущие в выпуске:
+Женя Кателла, Стас Цыганов
 
-🔗 ССЫЛКА: https://podlodka.io/297
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-297-funktsionalnaya-arkhitektura
+Alexander Granin, Functional Design and Architecture, 2е издание, Manning Publications
+https://www.manning.com/books/functional-design-and-architecture
 
-👥 ГОСТИ:
-  • Александр Гранин
+Scott Wlaschin, Domain Modeling Made Functional Tackle Software Complexity with Domain-Driven Design
+https://www.amazon.com/Domain-Modeling-Made-Functional-Domain-Driven/dp/1680502549
+
+Yehonathan Sharvit, Data-Oriented Programming: Reduce software complexity
+https://www.amazon.com/Data-Oriented-Programming-Unlearning-Yehonathan-Sharvit/dp/1617298573
+
+Will Kurt, Get Programming with Haskell
+https://www.amazon.ae/Get-Programming-Haskell-Will-Kurt/dp/1617293768
+
+Vitaly Bragilevsky, Haskell in Depth
+https://www.amazon.com/Haskell-Depth-Vitaly-Bragilevsky/dp/161729540X
+
+Michael Bevilacqua-Linn, Functional Programming Patterns in Scala and Clojure: Write Lean Programs for the JVM
+https://www.amazon.com/Functional-Programming-Patterns/s?k=Functional+Programming+Patterns
+
+Много докладов Александра об архитектуре и дизайне в ФП и ООП https://graninas.com/talks-eng/
+
+Соцсети гостя:
+
+Twitter: https://twitter.com/graninas
+YouTube: https://www.youtube.com/@AlexanderGranin
+TikTok: https://www.tiktok.com/@graninas
+LinkedIn: https://www.linkedin.com/in/graninas/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Александр Гранин рассказывает о функциональной архитектуре, включая SOLID, Clean Architecture и "слоистую модель", и их эволюции в функциональном программировании.
@@ -69,52 +106,7 @@
 - Функциональная архитектура предлагает строгие подходы к управлению сложностью через разделение чистого ядра (бизнес-логики) и нечистой периферии (эффектов).
 - Многие принципы и паттерны из мира ООП имеют свои аналоги в ФП, но реализуются с помощью других механизмов, таких как алгебраические типы, функции высшего порядка и монадические абстракции.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Думаю, многие слышали такие понятия, как SOLID, Clean Architecture, “слоистая модель” и другие, без которых не обходится ни один спор об архитектуре. Но все эти термины родились в процессе эволюции объектно-ориентированных подходов. Что это время происходит с архитектурой в функциональном мире, разбираемся с Александром Граниным.
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Стас Цыганов
-
-Полезные ссылки:
-
-Alexander Granin, Functional Design and Architecture, 2е издание, Manning Publications
-https://www.manning.com/books/functional-design-and-architecture
-
-Scott Wlaschin, Domain Modeling Made Functional Tackle Software Complexity with Domain-Driven Design
-https://www.amazon.com/Domain-Modeling-Made-Functional-Domain-Driven/dp/1680502549
-
-Yehonathan Sharvit, Data-Oriented Programming: Reduce software complexity
-https://www.amazon.com/Data-Oriented-Programming-Unlearning-Yehonathan-Sharvit/dp/1617298573
-
-Will Kurt, Get Programming with Haskell
-https://www.amazon.ae/Get-Programming-Haskell-Will-Kurt/dp/1617293768
-
-Vitaly Bragilevsky, Haskell in Depth
-https://www.amazon.com/Haskell-Depth-Vitaly-Bragilevsky/dp/161729540X
-
-Michael Bevilacqua-Linn, Functional Programming Patterns in Scala and Clojure: Write Lean Programs for the JVM
-https://www.amazon.com/Functional-Programming-Patterns/s?k=Functional+Programming+Patterns
-
-Много докладов Александра об архитектуре и дизайне в ФП и ООП https://graninas.com/talks-eng/
-
-Соцсети гостя:
-
-Twitter: https://twitter.com/graninas
-YouTube: https://www.youtube.com/@AlexanderGranin
-TikTok: https://www.tiktok.com/@graninas
-LinkedIn: https://www.linkedin.com/in/graninas/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: функциональная архитектура, функциональное программирование, чистые функции, декларативность, алгебраические типы данных, free monads, software transactional memory, type-driven development, haskell, scala, dsl, oop, solid, акторы, модульность
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

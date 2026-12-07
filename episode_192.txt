@@ -1,19 +1,39 @@
-================================================================================
 📌 ЭПИЗОД #192
-================================================================================
+Название: Podlodka #192 – Мобильная кроссплатформа
+Дата выхода: 2020-11-29
+Длительность: 02:39:16
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/192
+Аудио: https://soundcloud.com/podlodka/podlodka-192-crossplatform
+Ведущие: не подтверждены
+Гости: Евгений Сатуров, Владимир Иванов, Михаил Куренков
+Полнота состава: ведущие — не подтверждён, гости — частичный
+Описание:
+Кроссплатформа не то, что встретишь в каждой второй компании, но последние годы она сильно выросла относительно натива. В выпуске разобрали четыре самых популярных фреймворка: Flutter, ReactNative, KMM и Xamarin. Четыре гостя, четыре истории, четыре повода задуматься над использованием кроссплатформы у себя в проде.
 
-📝 НАЗВАНИЕ: Podlodka #192 – Мобильная кроссплатформа
+Приглашаем на кроссплатформенную Crew: https://podlodka.io/crossplatform-crew. Отличный способ вкопаться в тему еще глубже, а по промокоду «podlodka-cross» можно получить скидку на 300 рублей!
 
-📅 ДАТА ВЫХОДА: 29.11.2020
+Поддержи лучший подкаст про IT: www.patreon.com/podlodka
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:39:16
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
+Telegram-чат: https://t.me/podlodka
+Telegram-канал: https://t.me/podlodkanews
+Страница в Facebook: www.facebook.com/podlodkacast/
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
 
-🔗 ССЫЛКА: https://podlodka.io/192
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-192-crossplatform
-
-👥 ГОСТИ:
-  • Александр Алексеев, Михаил Куренков, Евгений Сатуров, Владимир Иванов
+Полезные ссылки:
+- Flutter-подкаст
+https://soundcloud.com/flutterdevpodcast
+- Сообщество Xamarin в России
+https://t.me/xamarin_russia
+- Статья Владимира Иванова «Flutter vs RN»
+https://vvsevolodovich.dev/flutter-vs-react-native-comparison-in-depth/
+- Популярность платформ от Bitrise:
+https://blog.bitrise.io/state-of-app-development-in-2019
+- Сравнение интереса из Google trends:
+https://trends.google.ru/trends/explore?date=today%205-y&q=xamarin,Flutter,React%20Native
+- React Native - Пишем нативные модули
+https://youtu.be/2EMOx4Qvbf0
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Четыре гостя рассказывают о преимуществах и недостатках использования кроссплатформенных фреймворков Flutter, ReactNative, KMM и Xamarin в разработке.
@@ -92,35 +112,7 @@
 - **Интеграция и использование**:
     - Существует инструмент `DotNet Embedding` для встраивания в нативные проекты, но кейс не самый популярный.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Кроссплатформа не то, что встретишь в каждой второй компании, но последние годы она сильно выросла относительно натива. В выпуске разобрали четыре самых популярных фреймворка: Flutter, ReactNative, KMM и Xamarin. Четыре гостя, четыре истории, четыре повода задуматься над использованием кроссплатформы у себя в проде.
-
-Приглашаем на кроссплатформенную Crew: https://podlodka.io/crossplatform-crew. Отличный способ вкопаться в тему еще глубже, а по промокоду «podlodka-cross» можно получить скидку на 300 рублей!
-
-Поддержи лучший подкаст про IT: www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях!
-Telegram-чат: https://t.me/podlodka
-Telegram-канал: https://t.me/podlodkanews
-Страница в Facebook: www.facebook.com/podlodkacast/
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast
-
-Полезные ссылки:
-- Flutter-подкаст
-https://soundcloud.com/flutterdevpodcast
-- Сообщество Xamarin в России
-https://t.me/xamarin_russia
-- Статья Владимира Иванова «Flutter vs RN»
-https://vvsevolodovich.dev/flutter-vs-react-native-comparison-in-depth/
-- Популярность платформ от Bitrise:
-https://blog.bitrise.io/state-of-app-development-in-2019
-- Сравнение интереса из Google trends:
-https://trends.google.ru/trends/explore?date=today%205-y&q=xamarin,Flutter,React%20Native
-- React Native - Пишем нативные модули
-https://youtu.be/2EMOx4Qvbf0
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: кросс-платформенные технологии, flutter, react native, kotlin multiplatform, xamarin, webview, нативные компоненты, общая бизнес-логика, hot reload, developer velocity, нативный ui, dart, javascript, c#, .net
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

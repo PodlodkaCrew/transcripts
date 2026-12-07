@@ -1,19 +1,34 @@
-================================================================================
 📌 ЭПИЗОД #127
-================================================================================
+Название: Podlodka #127 – Domain Driven Design
+Дата выхода: 2019-09-01
+Длительность: 00:55:06
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/127
+Аудио: https://soundcloud.com/podlodka/podlodka-127-domain-driven-design
+Ведущие: Екатерина Петрова
+Гости: Иван Матвеев
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+В выпуск про DDD к нам в гости пришел Иван Матвеев из Skyeng и рассказал не только про технические подробности, но и об идейной составляющий. Разобрались почему проектирование системы надо начинать не с базы данных, а модели надо представлять в разных контекстах. Многие слышали про DDD в контексте бекенд разработки, но попробовали переложить подход в другие области, и у нас даже что-то получилось. Всем домен!
 
-📝 НАЗВАНИЕ: Podlodka #127 – Domain Driven Design
+Поддержи лучший подкаст про IT: www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 01.09.2019
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 00:55:06
+Telegram-чат: https://t.me/podlodka 
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast 
 
-🔗 ССЫЛКА: https://podlodka.io/127
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-127-domain-driven-design
-
-👥 ГОСТИ:
-  • Иван Матвеев
+Полезные ссылки: 
+- The strategic practiсes of Domain Driven Design 
+http://www.ntcoding.co.uk/workshops/strategic-ddd-practices  
+- Ports-And-Adapters / Hexagonal Architecture
+http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html 
+- Micro-service and bounded context clarification 
+http://www.ouarzy.com/2016/07/25/micro-service-and-bounded-context-clarification 
+- Domain Driven Design Quickly
+https://www.infoq.com/minibooks/domain-driven-design-quickly
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Иван Матвеев рассказывает о Domain Driven Design, подходах к проектированию систем не с базы данных, применении DDD в разных контекстах, включая бекенд разработку, и идейной составляющей в Skyeng.
@@ -54,30 +69,7 @@
 - Ключ к успешному **DDD** — постоянная коммуникация с бизнесом и фокус на решении его задач, а не на слепом следовании техническим паттернам.
 - Ценность подхода растет пропорционально сложности системы, помогая управлять комплексными бизнес-правилами и поддерживать архитектуру в долгосрочной перспективе.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-В выпуск про DDD к нам в гости пришел Иван Матвеев из Skyeng и рассказал не только про технические подробности, но и об идейной составляющий. Разобрались почему проектирование системы надо начинать не с базы данных, а модели надо представлять в разных контекстах. Многие слышали про DDD в контексте бекенд разработки, но попробовали переложить подход в другие области, и у нас даже что-то получилось. Всем домен!
-
-Поддержи лучший подкаст про IT: www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-
-Telegram-чат: https://t.me/podlodka 
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast 
-
-Полезные ссылки: 
-- The strategic practiсes of Domain Driven Design 
-http://www.ntcoding.co.uk/workshops/strategic-ddd-practices  
-- Ports-And-Adapters / Hexagonal Architecture
-http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html 
-- Micro-service and bounded context clarification 
-http://www.ouarzy.com/2016/07/25/micro-service-and-bounded-context-clarification 
-- Domain Driven Design Quickly
-https://www.infoq.com/minibooks/domain-driven-design-quickly
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: domain-driven design, ddd, ограниченные контексты, ubiquitous language, гексагональная архитектура, context map, bounded context, enterprise-системы, бэкенд-разработка, clean architecture, микросервисы, бизнес-логика, архитектурные паттерны
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

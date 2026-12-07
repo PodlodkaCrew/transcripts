@@ -1,19 +1,62 @@
-================================================================================
 📌 ЭПИЗОД #331
-================================================================================
+Название: Podlodka #331 – Dart
+Дата выхода: 2023-07-31
+Длительность: 01:34:30
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/331
+Аудио: https://soundcloud.com/podlodka/podlodka-331
+Ведущие: Екатерина Петрова, Егор Толстой
+Гости: Слава Егоров
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Есть хорошая такая вероятность, что когда-нибудь Netflix купит права на экранизацию истории создания и развития языка Dart – настолько она захватывающая! Слава Егоров, лид команды нативного компилятора Dart, наблюдал за этой историей своими глазами, так как он был в команде разработки с нулевого дня. Если вы хотите получше узнать про философию Dart, его основные языковые фичи, сильные и слабые стороны, не скатываясь в обсуждение Flutter – этот выпуск для вас!
 
-📝 НАЗВАНИЕ: Podlodka #331 – Dart
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-📅 ДАТА ВЫХОДА: 31.07.2023
+Ведущие в выпуске:
+Катя Петрова, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:34:30
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/331
+The genius behind Google’s browser
+https://www.ft.com/content/03775904-177c-11de-8c9d-0000779fd2ac
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-331
+Design, Implementation, and Evaluation of the Resilient Smalltalk Embedded Platform
+http://esug.org/data/ESUG2004/Workshop/resilient-esug2004.pdf
 
-👥 ГОСТИ:
-  • Слава Егоров
+The History of Monty VM Project
+https://oops.math.spbu.ru/papers/The%20history%20of%20Monty%20VM%20project.pdf
+
+Toit Language website
+https://toitlang.org/
+
+Anders Hejlsberg and Lars Bak: TypeScript, JavaScript, and Dart
+https://www.youtube.com/watch?v=5AqbCQuK0gM
+
+Announcing Dart 2 Stable
+https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7
+
+Sky: An Experiment Writing Dart for Mobile
+https://www.youtube.com/watch?v=PnIWl33YMwA
+
+Evolving Dart: Leaving the ocean and learning to fly
+https://www.youtube.com/watch?v=9FA3brRCz2Q
+
+10 years of Dart
+https://mrale.ph/talks/vmil2020/
+
+Dart language evolution
+https://dart.dev/guides/language/evolution
+
+Announcing Dart 2.12
+https://medium.com/dartlang/announcing-dart-2-12-499a6e689c87
+
+Announcing Dart 3
+https://medium.com/dartlang/announcing-dart-3-53f065a10635
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Слава Егоров рассказывает о создании и развитии языка программирования Dart, его философии, ключевых особенностях, а также сильных и слабых сторонах, минуя тему Flutter.
@@ -78,58 +121,7 @@
 - `Dart` прошел путь от нишевой альтернативы `JavaScript` до зрелого кросс-платформенного языка, во многом благодаря успеху `Flutter`.
 - Будущее развитие сфокусировано на улучшении эргономики для разработчиков через мощные инструменты, такие как **метапрограммирование**.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Есть хорошая такая вероятность, что когда-нибудь Netflix купит права на экранизацию истории создания и развития языка Dart – настолько она захватывающая! Слава Егоров, лид команды нативного компилятора Dart, наблюдал за этой историей своими глазами, так как он был в команде разработки с нулевого дня. Если вы хотите получше узнать про философию Dart, его основные языковые фичи, сильные и слабые стороны, не скатываясь в обсуждение Flutter – этот выпуск для вас!
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Катя Петрова, Егор Толстой
-
-Полезные ссылки:
-
-The genius behind Google’s browser
-https://www.ft.com/content/03775904-177c-11de-8c9d-0000779fd2ac
-
-Design, Implementation, and Evaluation of the Resilient Smalltalk Embedded Platform
-http://esug.org/data/ESUG2004/Workshop/resilient-esug2004.pdf
-
-The History of Monty VM Project
-https://oops.math.spbu.ru/papers/The%20history%20of%20Monty%20VM%20project.pdf
-
-Toit Language website
-https://toitlang.org/
-
-Anders Hejlsberg and Lars Bak: TypeScript, JavaScript, and Dart
-https://www.youtube.com/watch?v=5AqbCQuK0gM
-
-Announcing Dart 2 Stable
-https://medium.com/dartlang/dart-2-stable-and-the-dart-web-platform-3775d5f8eac7
-
-Sky: An Experiment Writing Dart for Mobile
-https://www.youtube.com/watch?v=PnIWl33YMwA
-
-Evolving Dart: Leaving the ocean and learning to fly
-https://www.youtube.com/watch?v=9FA3brRCz2Q
-
-10 years of Dart
-https://mrale.ph/talks/vmil2020/
-
-Dart language evolution
-https://dart.dev/guides/language/evolution
-
-Announcing Dart 2.12
-https://medium.com/dartlang/announcing-dart-2-12-499a6e689c87
-
-Announcing Dart 3
-https://medium.com/dartlang/announcing-dart-3-53f065a10635
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: dart, flutter, статическая типизация, null-safety, компиляция, aot-компиляция, jit-компиляция, виртуальная машина, асинхронность, изоляты, интероперабельность, экосистема, метапрограммирование, reified generics, methodchannel
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

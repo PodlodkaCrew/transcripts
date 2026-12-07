@@ -1,19 +1,41 @@
-================================================================================
 📌 ЭПИЗОД #278
-================================================================================
+Название: Podlodka #278 – Технический PR
+Дата выхода: 2022-07-25
+Длительность: 01:28:48
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/278
+Аудио: https://soundcloud.com/podlodka/podlodka-ep-278
+Ведущие: Стас Цыганов, Евгений Кателла, Екатерина Петрова
+Гости: Михаил Клюев
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Зачем компании проводят у себя митапы, уговаривают разработчиков выступать и писать статьи? Как работает технический PR? Обо всем этом поговорили с руководителем техпиара Авито Михаилом Клюевым.
 
-📝 НАЗВАНИЕ: Podlodka #278 – Технический PR
+Оставляйте заявку на сайте Selectel и экономьте на штатных DevOps-инженерах: https://slc.tl/8j5a4
 
-📅 ДАТА ВЫХОДА: 25.07.2022
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:28:48
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🔗 ССЫЛКА: https://podlodka.io/278
+Ведущие в выпуске:
+Стас Цыганов, Евгений Кателла, Катя Петрова
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-ep-278
+Полезные ссылки:
+State of Developer Relations – https://www.stateofdeveloperrelations.com/_files/ugd/383279_f1078321a1644f148c4d868da8a34651.pdf 
 
-👥 ГОСТИ:
-  • Михаил Клюев
+Матрица инфлюенсера –
+https://www.amazon.com/Influencer-Science-Leading-Change-Second/dp/0071808868 
+
+The business value of developer relations –
+https://www.amazon.com/Business-Value-Developer-Relations-Communities/dp/1484237471
+
+The macintosh way –
+https://www.amazon.com/Macintosh-Way-Guy-Kawasaki/dp/0673461750
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Михаил Клюев рассказывает о техническом PR, проведении митапов и мотивации разработчиков к публичным выступлениям и написанию статей.
@@ -58,37 +80,7 @@
 - **DevRel** в его классическом понимании — это про продвижение технологий, а не про найм. В России эти понятия часто смешиваются.
 - Успех в техпиаре зависит от стратегии, понимания аудитории и умения мотивировать инженеров, а не от слепого копирования популярных форматов.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Зачем компании проводят у себя митапы, уговаривают разработчиков выступать и писать статьи? Как работает технический PR? Обо всем этом поговорили с руководителем техпиара Авито Михаилом Клюевым.
-
-Оставляйте заявку на сайте Selectel и экономьте на штатных DevOps-инженерах: https://slc.tl/8j5a4
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Стас Цыганов, Евгений Кателла, Катя Петрова
-
-Полезные ссылки:
-State of Developer Relations – https://www.stateofdeveloperrelations.com/_files/ugd/383279_f1078321a1644f148c4d868da8a34651.pdf 
-
-Матрица инфлюенсера –
-https://www.amazon.com/Influencer-Science-Leading-Change-Second/dp/0071808868 
-
-The business value of developer relations –
-https://www.amazon.com/Business-Value-Developer-Relations-Communities/dp/1484237471
-
-The macintosh way –
-https://www.amazon.com/Macintosh-Way-Guy-Kawasaki/dp/0673461750
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: devrel, техпиар, hr-маркетинг, авито, брендинг, карго-культ, публичные выступления, коммуникационные навыки, стратегия, инженеры, мерч, хабр, конференции, гай кавасаки, microsoft
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

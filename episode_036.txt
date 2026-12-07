@@ -1,19 +1,37 @@
-================================================================================
 📌 ЭПИЗОД #36
-================================================================================
+Название: Podlodka #36 – Growth Hacking
+Дата выхода: 2017-12-03
+Длительность: 01:26:00
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/36
+Аудио: https://soundcloud.com/podlodka/podlodka-36-growth-hacking
+Ведущие: Глеб Новик, Стас Цыганов, Егор Толстой
+Гости: Байрам Аннаков
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Продолжаем делать выпуски правильной длины. В этот раз мы обсудили тему раскрутки мобильных продуктов. Байрам Аннаков, CEO AppInTheAir, рассказал нам о методиках "Growth Hacking" со всех сторон. Личный опыт, теория и практика – все в 36 выпуске подлодки!
 
-📝 НАЗВАНИЕ: Podlodka #36 – Growth Hacking
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 03.12.2017
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: t.me/podlodka 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: twitter.com/PodlodkaPodcast
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:26:00
+Содержание:
+- 00:01:00 - Знакомство с гостем
+- 00:04:10 - Как это быть CEO
+- 00:10:20 - Что такое Growth Hacking
+- 00:40:03 - В чем отличие от маркетинга
+- 00:54:32 - Mobile growth framework
+- 01:10:10 - Команда для GH
 
-🔗 ССЫЛКА: https://podlodka.io/36
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-36-growth-hacking
-
-👥 ГОСТИ:
-  • Байрам Аннаков
+Полезные ссылки:
+http://medium.com/@bayramannakov
+https://medium.com/mobile-growth
+https://www.youtube.com/watch?v=JH-IgOigQ-k
+https://www.amazon.com/Facebook-Effect-Inside-Company-Connecting/dp/1439102120
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Байрам Аннаков рассказывает о методиках "Growth Hacking" для раскрутки мобильных продуктов, делится личным опытом, теорией и практикой.
@@ -68,33 +86,7 @@
 - **Growth Hacking** — это не магия, а системный, итеративный процесс, основанный на данных и быстрых экспериментах.
 - Для мобильных приложений ключевой метрикой является **retention**, так как она напрямую влияет на все каналы роста: органический, виральный и платный.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Продолжаем делать выпуски правильной длины. В этот раз мы обсудили тему раскрутки мобильных продуктов. Байрам Аннаков, CEO AppInTheAir, рассказал нам о методиках "Growth Hacking" со всех сторон. Личный опыт, теория и практика – все в 36 выпуске подлодки!
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: t.me/podlodka 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: twitter.com/PodlodkaPodcast
-
-Содержание:
-- 00:01:00 - Знакомство с гостем
-- 00:04:10 - Как это быть CEO
-- 00:10:20 - Что такое Growth Hacking
-- 00:40:03 - В чем отличие от маркетинга
-- 00:54:32 - Mobile growth framework
-- 01:10:10 - Команда для GH
-
-Полезные ссылки:
-http://medium.com/@bayramannakov
-https://medium.com/mobile-growth
-https://www.youtube.com/watch?v=JH-IgOigQ-k
-https://www.amazon.com/Facebook-Effect-Inside-Company-Connecting/dp/1439102120
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: growth hacking, retention, growth team, a/b-тестирование, t-shaped специалисты, server-driven ui, firebase remote config, firebase predictions, feedback loops, product hunt, app store фичеринг, geofencing, google analytics, amplitude, react native
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

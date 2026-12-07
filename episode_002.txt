@@ -1,19 +1,38 @@
-================================================================================
 📌 ЭПИЗОД #2
-================================================================================
+Название: Podlodka #2 - Continuous Integration/Delivery/Deployment
+Дата выхода: 2017-03-13
+Длительность: 01:35:45
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/2
+Аудио: https://soundcloud.com/podlodka/podlodka-2-continuous-integrationdeliverydeployment
+Ведущие: Стас Цыганов, Егор Толстой, Глеб Новик
+Гости: не подтверждены
+Полнота состава: ведущие — частичный, гости — не подтверждён
+Описание:
+Обратная связь:
+https://docs.google.com/forms/d/e/1FAIpQLSdFuLZCTPJ18idlRBgh29QlQrcfIgHvqlfEZYsZMhqWhV9g8Q/formResponse
 
-📝 НАЗВАНИЕ: Podlodka #2 - Continuous Integration/Delivery/Deployment
+Обсуждение:
+https://telegram.me/podlodka
 
-📅 ДАТА ВЫХОДА: 13.03.2017
+Содержание:
+- 00:00 - Приветствие
+- 01:56 - Что такое Continuous Integration
+- 14:51 - Что такое Continuous Delivery
+- 18:07 - Что такое Continuous Testing
+- 27:18 - Особенности CI/CD в мобильной разработке
+- 34:55 - Вкратце про исследование мобильного CI/CD от Facebook
+- 39:07 - Устройство релизного цикла в Facebook
+- 55:11 - Как устроено тестирование в Facebook
+- 1:01:20 Результаты анализа статистики разработки в Facebook
+- 1:13:22 - Последние новости: релизы Kotlin и Gradle, слухи про iPhone 8, MWC 2017, WWDC Scholarship
+- 1:23:31 - Ответы на вопросы слушателей из нашего чата: используемые нами поды, разработка WatchKit/iMessage extensions
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:35:45
-
-🔗 ССЫЛКА: https://podlodka.io/2
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-2-continuous-integrationdeliverydeployment
-
-👥 ГОСТИ:
-  • Егор Толстой, Стас Цыганов, Глеб Новик
+Полезные ссылки:
+- Continuous Deployment of Mobile Software at Facebook
+  https://research.fb.com/wp-content/uploads/2017/02/fse-rossi.pdf
+- WWDC 2017 Scholarship
+  https://developer.apple.com/wwdc/scholarships/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Иван Иванов рассказывает о принципах и практиках Continuous Integration, Continuous Delivery и Continuous Deployment в рамках подкаста Podlodka #2.
@@ -67,34 +86,7 @@
 - Система CD в Facebook — это результат многолетней эволюции, нацеленный на масштабирование больших команд.
 - Внедрение подобных сложных процессов не всегда оправдано для небольших проектов, где стоимость поддержки может превысить выгоду.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Обратная связь:
-https://docs.google.com/forms/d/e/1FAIpQLSdFuLZCTPJ18idlRBgh29QlQrcfIgHvqlfEZYsZMhqWhV9g8Q/formResponse
-
-Обсуждение:
-https://telegram.me/podlodka
-
-Содержание:
-- 00:00 - Приветствие
-- 01:56 - Что такое Continuous Integration
-- 14:51 - Что такое Continuous Delivery
-- 18:07 - Что такое Continuous Testing
-- 27:18 - Особенности CI/CD в мобильной разработке
-- 34:55 - Вкратце про исследование мобильного CI/CD от Facebook
-- 39:07 - Устройство релизного цикла в Facebook
-- 55:11 - Как устроено тестирование в Facebook
-- 1:01:20 Результаты анализа статистики разработки в Facebook
-- 1:13:22 - Последние новости: релизы Kotlin и Gradle, слухи про iPhone 8, MWC 2017, WWDC Scholarship
-- 1:23:31 - Ответы на вопросы слушателей из нашего чата: используемые нами поды, разработка WatchKit/iMessage extensions
-
-Полезные ссылки:
-- Continuous Deployment of Mobile Software at Facebook
-  https://research.fb.com/wp-content/uploads/2017/02/fse-rossi.pdf
-- WWDC 2017 Scholarship
-  https://developer.apple.com/wwdc/scholarships/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: continuous integration, continuous delivery, continuous deployment, mobile development, trunk-based development, feature toggles, quality gates, dogfooding, phased rollout, single responsibility principle, facebook, android, ios, gitflow, kotlin
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

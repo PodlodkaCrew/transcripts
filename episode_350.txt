@@ -1,19 +1,47 @@
-================================================================================
 📌 ЭПИЗОД #350
-================================================================================
+Название: Podlodka #350 – Kotlin
+Дата выхода: 2023-12-11
+Длительность: 02:32:48
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/350
+Аудио: https://soundcloud.com/podlodka/podlodka-350
+Ведущие: Евгений Кателла, Стас Цыганов, Егор Толстой
+Гости: Света Исакова
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Возможно, вы знаете, что все ведущие нашего подкаста неровно дышат к Kotlin. Почему? Чем так хорош этот язык? Разбираемся со Светой Исаковой, Developer Advocate в JetBrains.
 
-📝 НАЗВАНИЕ: Podlodka #350 – Kotlin
+Облако КРОК – надежная и производительная платформа собственной разработки для быстрого развертывания корпоративных приложений и сервисов с тремя зонами доступности на базе дата-центров КРОК.
 
-📅 ДАТА ВЫХОДА: 11.12.2023
+Всё об Облаке КРОК: https://cloud.croc.ru
+Телеграм-канал CROC Cloud Live: https://t.me/croccloudlive
+Вакансии: https://t.me/crocteam/688
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:32:48
+Реклама. ЗАО "КРОК инкорпорейтед». ИНН: 7701004101, erid:2SDnjc4FRQk
 
-🔗 ССЫЛКА: https://podlodka.io/350
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-350
+Ведущие в выпуске:
+Женя Кателла, Стас Цыганов, Егор Толстой
 
-👥 ГОСТИ:
-  • Света Исакова
+Полезные ссылки:
+
+Книги гостьи про Kotlin
+https://www.manning.com/books/kotlin-in-action
+https://leanpub.com/AtomicKotlin
+
+Курс на Coursera
+https://www.coursera.org/learn/kotlin-for-java-developers
+
+Сайт Kotlin
+https://kotl.in/
+
+Сайт Kotlin Multiplatform
+https://kotl.in/kmp-portal
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Света Исакова рассказывает о преимуществах языка программирования Kotlin и его особенностях, будучи Developer Advocate в JetBrains.
@@ -70,43 +98,7 @@
 - `Kotlin` эволюционировал от «улучшенной `Java`» до многоплатформенного языка с фокусом на прагматичность, безопасность и выразительность.
 - Ключевые направления развития — стабили
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Возможно, вы знаете, что все ведущие нашего подкаста неровно дышат к Kotlin. Почему? Чем так хорош этот язык? Разбираемся со Светой Исаковой, Developer Advocate в JetBrains.
-
-Облако КРОК – надежная и производительная платформа собственной разработки для быстрого развертывания корпоративных приложений и сервисов с тремя зонами доступности на базе дата-центров КРОК.
-
-Всё об Облаке КРОК: https://cloud.croc.ru
-Телеграм-канал CROC Cloud Live: https://t.me/croccloudlive
-Вакансии: https://t.me/crocteam/688
-
-Реклама. ЗАО "КРОК инкорпорейтед». ИНН: 7701004101, erid:2SDnjc4FRQk
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-
-Книги гостьи про Kotlin
-https://www.manning.com/books/kotlin-in-action
-https://leanpub.com/AtomicKotlin
-
-Курс на Coursera
-https://www.coursera.org/learn/kotlin-for-java-developers
-
-Сайт Kotlin
-https://kotl.in/
-
-Сайт Kotlin Multiplatform
-https://kotl.in/kmp-portal
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: kotlin, java, android, kotlin multiplatform, coroutines, null-safety, structured concurrency, dsl, gradle, intellij idea, kotlin/js, webassembly, data science, jetbrains, community
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #115
-================================================================================
+Название: Podlodka #115 – Digital nomads
+Дата выхода: 2019-06-09
+Длительность: 02:07:42
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/115
+Аудио: https://soundcloud.com/podlodka/podlodka-115-digital-nomads
+Ведущие: Стас Цыганов, Екатерина Петрова
+Гости: Сергей Рябов
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+Есть люди, для которых отпуск – это не только повод поехать понежиться две недели на лазурном берегу океана, а еще и возможность попутешествовать, побывать в каком-то новом месте. И большинство из них сталкиваются с одним "но": отпуск имеет свойство быстро заканчиваться, а список еще не посещенных стран все такой же длинный.
+Digital nomads – это те ребята, которые ухитряются работать, постоянно путешествуя. А рассказать о том, как им это удается, к нам пришел Сергей Рябов
 
-📝 НАЗВАНИЕ: Podlodka #115 – Digital nomads
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 09.06.2019
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: t.me/podlodka 
+Telegram-канал: t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: twitter.com/PodlodkaPodcast
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:07:42
-
-🔗 ССЫЛКА: https://podlodka.io/115
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-115-digital-nomads
-
-👥 ГОСТИ:
-  • Сергей Рябов
+Полезные ссылки:
+– Соцсети гостя
+twitter.com/colriot
+instagram.com/colriot
+– Полезный портал для digital nomad-ов
+https://nomadlist.com
+– Коворкинги
+https://wework.com
+https://www.getcroissant.com
+– Работа
+https://weworkremotely.com
+https://remoteok.io
+https://stackoverflow.com/jobs?r=true
+– Remote, книга от Jason Fried and David Heinemeier Hansson
+https://basecamp.com/books/remote 
+– Подкаст Remote Dev Podcast
+https://soundcloud.com/the-remote-dev 
+– Информация по сим-картам в поездках
+https://prepaid-data-sim-card.fandom.com/wiki/Prepaid_SIM_with_data
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Сергей Рябов рассказывает о жизни и работе digital nomads, объясняя, как удается сочетать постоянные путешествия с профессиональной деятельностью.
@@ -64,41 +90,7 @@
 - Гость временно приостановил кочевой образ жизни и перешёл на работу в крупную компанию в Лондоне ради решения более масштабных задач и карьерного роста, недоступного в небольших удалённых командах.
 - Цифровое кочевничество — это стиль жизни, требующий баланса между свободой и ответственностью, который подходит не всем, но даёт уникальный опыт.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Есть люди, для которых отпуск – это не только повод поехать понежиться две недели на лазурном берегу океана, а еще и возможность попутешествовать, побывать в каком-то новом месте. И большинство из них сталкиваются с одним "но": отпуск имеет свойство быстро заканчиваться, а список еще не посещенных стран все такой же длинный.
-Digital nomads – это те ребята, которые ухитряются работать, постоянно путешествуя. А рассказать о том, как им это удается, к нам пришел Сергей Рябов
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: t.me/podlodka 
-Telegram-канал: t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: twitter.com/PodlodkaPodcast
-
-Полезные ссылки:
-– Соцсети гостя
-twitter.com/colriot
-instagram.com/colriot
-– Полезный портал для digital nomad-ов
-https://nomadlist.com
-– Коворкинги
-https://wework.com
-https://www.getcroissant.com
-– Работа
-https://weworkremotely.com
-https://remoteok.io
-https://stackoverflow.com/jobs?r=true
-– Remote, книга от Jason Fried and David Heinemeier Hansson
-https://basecamp.com/books/remote 
-– Подкаст Remote Dev Podcast
-https://soundcloud.com/the-remote-dev 
-– Информация по сим-картам в поездках
-https://prepaid-data-sim-card.fandom.com/wiki/Prepaid_SIM_with_data
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: digital nomad, remote work, android, nomadlist, каучсёрфинг, remote first, self-organization, финансовая независимость, налоговый резидент, социализация, самомотивация, путешествия, coworking, wework, self-employed
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

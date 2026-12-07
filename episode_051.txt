@@ -1,19 +1,49 @@
-================================================================================
 📌 ЭПИЗОД #51
-================================================================================
+Название: Podlodka #51 – ASO
+Дата выхода: 2018-03-18
+Длительность: 02:11:58
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/51
+Аудио: https://soundcloud.com/podlodka/podlodka-51-aso
+Ведущие: Стас Цыганов, Егор Толстой
+Гости: Анатолий Шарифулин
+Полнота состава: ведущие — частичный, гости — частичный
+Описание:
+А вот и выпуск про ASO, все что вы хотели, но боялись спросить! При грамотной настройке этот канал дает внушительный процент установок, причем абсолютно бесплатно. Про оптимизацию как яблочного, так и Play стора (мы не iOS-ный подкаст!) поговорили с Анатолием Шарифулиным, CEO небезызвестного AppFollow. Всем ASO!
 
-📝 НАЗВАНИЕ: Podlodka #51 – ASO
+Поддержи лучший подкаст про мобильную разработку:
+www.patreon.com/podlodka
 
-📅 ДАТА ВЫХОДА: 18.03.2018
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: t.me/podlodka 
+Telegram-канал: t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: twitter.com/PodlodkaPodcast
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:11:58
+Анатолий предложил вам, дорогие слушатели, сделать ASO вашего приложения/игры абсолютно бесплатно на условиях публикации процесса. Писать сюда: https://www.facebook.com/sharifulin
 
-🔗 ССЫЛКА: https://podlodka.io/51
+Содержание:
+00:00:35 - Знакомство с гостем
+00:04:01 - AppStore, Google Play, где еще есть жизнь?
+00:15:27 - ASO - непрерывная, кропотливая работа
+00:19:15 - Оптимальный момент для реализации ASO
+00:29:18 - Типы ASO
+00:43:46 - Конверсии и как их мерить
+01:00:08 - Black hat
+01:11:50 - Анатолий предлагает бесплатное ASO
+01:16:30 - Вопросы слушателей
+01:24:00 - Мобильное SEO
+01:28:29 - ASO-цикл
+01:37:00 - Инструменты ASO
+01:53:23 - Будущее ASO
+02:03:35 - Подводим черту
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-51-aso
-
-👥 ГОСТИ:
-  • Анатолий Шарифулин
+Ссылки:
+ASO Интро https://speakerdeck.com/sharifulin/kak-s-pomoshch-iu-aso-optimizatsii-privliech-pol-zovatieliei-v-prilozhieniie-i-ighru 
+ASO 2018 https://speakerdeck.com/sharifulin/aso-2018 
+ASO для iOS 11 https://speakerdeck.com/sharifulin/aso-for-ios-11
+ASO для игр (best practicies 2017) https://speakerdeck.com/sharifulin/aso-best-practices-2017-for-games 
+ASO и локализация https://speakerdeck.com/sharifulin/dopolnitiel-nyie-lokalizatsii-v-aso-aviasales
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Анатолий Шарифулин рассказывает об ASO (App Store Optimization), включая стратегии оптимизации для Apple App Store и Google Play Store, и как это может способствовать увеличению установок приложений.
@@ -71,45 +101,7 @@
 - ASO — это комплексная и постоянная работа, а не разовая настройка. Эффективность напрямую зависит от качества самого продукта.
 - Гость выпуска ищет приложение для публичного кейса по ASO-оптимизации, где в реальном времени будут показаны все этапы работы и результаты.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-А вот и выпуск про ASO, все что вы хотели, но боялись спросить! При грамотной настройке этот канал дает внушительный процент установок, причем абсолютно бесплатно. Про оптимизацию как яблочного, так и Play стора (мы не iOS-ный подкаст!) поговорили с Анатолием Шарифулиным, CEO небезызвестного AppFollow. Всем ASO!
-
-Поддержи лучший подкаст про мобильную разработку:
-www.patreon.com/podlodka
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: t.me/podlodka 
-Telegram-канал: t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: twitter.com/PodlodkaPodcast
-
-Анатолий предложил вам, дорогие слушатели, сделать ASO вашего приложения/игры абсолютно бесплатно на условиях публикации процесса. Писать сюда: https://www.facebook.com/sharifulin
-
-Содержание:
-00:00:35 - Знакомство с гостем
-00:04:01 - AppStore, Google Play, где еще есть жизнь?
-00:15:27 - ASO - непрерывная, кропотливая работа
-00:19:15 - Оптимальный момент для реализации ASO
-00:29:18 - Типы ASO
-00:43:46 - Конверсии и как их мерить
-01:00:08 - Black hat
-01:11:50 - Анатолий предлагает бесплатное ASO
-01:16:30 - Вопросы слушателей
-01:24:00 - Мобильное SEO
-01:28:29 - ASO-цикл
-01:37:00 - Инструменты ASO
-01:53:23 - Будущее ASO
-02:03:35 - Подводим черту
-
-Ссылки:
-ASO Интро https://speakerdeck.com/sharifulin/kak-s-pomoshch-iu-aso-optimizatsii-privliech-pol-zovatieliei-v-prilozhieniie-i-ighru 
-ASO 2018 https://speakerdeck.com/sharifulin/aso-2018 
-ASO для iOS 11 https://speakerdeck.com/sharifulin/aso-for-ios-11
-ASO для игр (best practicies 2017) https://speakerdeck.com/sharifulin/aso-best-practices-2017-for-games 
-ASO и локализация https://speakerdeck.com/sharifulin/dopolnitiel-nyie-lokalizatsii-v-aso-aviasales
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: aso, app store optimization, app store, google play, текстовая оптимизация, оптимизация конверсии, cro, black hat aso, мобильное seo, aso-цикл, a/b-тестирование, app intelligence, автоматизация, платные каналы, будущее aso
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

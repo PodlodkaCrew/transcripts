@@ -1,19 +1,50 @@
-================================================================================
 📌 ЭПИЗОД #431
-================================================================================
+Название: Podlodka #431 – Вычисления на GPU
+Дата выхода: 2025-06-30
+Длительность: 02:24:37
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/431
+Аудио: https://soundcloud.com/podlodka/podlodka-431
+Ведущие: Евгений Кателла, Екатерина Петрова
+Гости: Николай Полярный
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+GPU – это не только запустить новый Doom на максималках, но и возможность решать вычислительные задачи в тысячи раз быстрее, чем на CPU. Как это работает и для каких задач – разбираемся в выпуске с Николаем Полярным!
 
-📝 НАЗВАНИЕ: Podlodka #431 – Вычисления на GPU
 
-📅 ДАТА ВЫХОДА: 30.06.2025
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 02:24:37
+Ведущие в выпуске:
+Женя Кателла, Катя Петрова
 
-🔗 ССЫЛКА: https://podlodka.io/431
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-431
+Telegram-канал
+https://t.me/UnicornGlade
 
-👥 ГОСТИ:
-  • Николай Полярный
+
+Лекция про то как работает Nanite в Unreal Engine 5
+https://www.youtube.com/watch?v=ltUzX1IR9JI
+
+Концентрат-лекция про видеокарты
+https://www.youtube.com/watch?v=zJ6ru8dNAcs 
+
+Курс по видеокартам (OpenCL/CUDA)
+https://www.youtube.com/playlist?list=PLlb7e2G7aSpSkDWlyJQzT9Qx9rrgKSgAp 
+домашние задания - https://github.com/gpgpucourse
+
+Твитч (сессии Live Coding)
+https://www.twitch.tv/polarnick239 
+
+Сайт Николая Полярного
+https://polarnick.com/ 
+
+Алгоритм как конструировать BVH в realtime
+https://www.youtube.com/watch?v=WuycXesy4pQ&list=PLlb7e2G7aSpSptbl_yI5uvMlpRc1mwsCL&index=8
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Николай Полярный рассказывает о возможностях и принципах работы GPU в решении вычислительных задач и их эффективности по сравнению с CPU.
@@ -72,46 +103,7 @@
 - Будущее GPU определяется рыночными запросами, в первую очередь со стороны **AI** и игровой индустрии, что стимулирует развитие как аппаратного обеспечения, так и программной экосистемы.
 - Эффективное использование GPU требует не только низкоуровневых знаний об архитектуре, но и высокоуровневого проектирования алгоритмов и грамотной системной оркестрации.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-GPU – это не только запустить новый Doom на максималках, но и возможность решать вычислительные задачи в тысячи раз быстрее, чем на CPU. Как это работает и для каких задач – разбираемся в выпуске с Николаем Полярным!
-
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodcastPodlodka  
-
-Ведущие в выпуске:
-Женя Кателла, Катя Петрова
-
-Полезные ссылки:
-
-Telegram-канал
-https://t.me/UnicornGlade
-
-
-Лекция про то как работает Nanite в Unreal Engine 5
-https://www.youtube.com/watch?v=ltUzX1IR9JI
-
-Концентрат-лекция про видеокарты
-https://www.youtube.com/watch?v=zJ6ru8dNAcs 
-
-Курс по видеокартам (OpenCL/CUDA)
-https://www.youtube.com/playlist?list=PLlb7e2G7aSpSkDWlyJQzT9Qx9rrgKSgAp 
-домашние задания - https://github.com/gpgpucourse
-
-Твитч (сессии Live Coding)
-https://www.twitch.tv/polarnick239 
-
-Сайт Николая Полярного
-https://polarnick.com/ 
-
-Алгоритм как конструировать BVH в realtime
-https://www.youtube.com/watch?v=WuycXesy4pQ&list=PLlb7e2G7aSpSptbl_yI5uvMlpRc1mwsCL&index=8
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: gpu-компьютинг, cuda, opencl, видеокарты, параллельные вычисления, нейросети, архитектура gpu, оптимизация, vulkan, машинное обучение, nvidia, тензорные ядра, rt-ядра, оркестрация, renderdoc
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

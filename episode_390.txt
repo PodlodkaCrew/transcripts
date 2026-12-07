@@ -1,19 +1,44 @@
-================================================================================
 📌 ЭПИЗОД #390
-================================================================================
+Название: Podlodka 390 – Устройство JVM
+Дата выхода: 2024-09-16
+Длительность: 01:54:20
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/390
+Аудио: https://soundcloud.com/podlodka/podlodka-390
+Ведущие: Евгений Кателла, Екатерина Петрова, Стас Цыганов, Егор Толстой
+Гости: Никита Липский
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+В выпусках мы уже обсуждали Java, Kotlin, Scala и даже Clojure, но теперь пришло время разобраться с основой популярности этих языков — Java Virtual Machine. Кто сможет лучше всего рассказать о внутреннем устройстве JVM? Конечно, тот, кто сам создавал одну из её реализаций! В этом выпуске вместе с Никитой Липским, инициатором проекта Excelsior JET — JVM с AOT компилятором, мы углубляемся в анатомию JVM, разбираемся с её спецификацией и различными реализациями, обсуждаем особенности оптимизаций, текущие проблемы и тренды в экосистеме JVM.
 
-📝 НАЗВАНИЕ: Podlodka 390 – Устройство JVM
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-📅 ДАТА ВЫХОДА: 16.09.2024
+Ведущие в выпуске:
+Евгений Кателла, Катя Петрова, Стас Цыганов, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:54:20
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/390
+Никита Липский – Спасение от Jar Hell с помощью Jigsaw Layers
+https://www.youtube.com/watch?v=KVdZyj7_KVM
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-390
+GeeCON Prague 2019: Nikita Lipsky - Escaping The Jar Hell With Jigsaw Layers
+https://www.youtube.com/watch?v=UXlASXkMeN0
 
-👥 ГОСТИ:
-  • Никита Липский
+JVM Anatomy 101
+https://www.youtube.com/watch?v=BeMi8K0AFAc
+
+Никита Липский — Верификация Java-байткода: когда, как, а может отключить?
+https://www.youtube.com/watch?v=-OocG7tFIOQ
+
+Никита Липский — Модули Java 9. Почему не OSGi?
+https://www.youtube.com/watch?v=E3A6Z02TIjg&t=1374s
+
+Полный список всех остальных докладов Никиты
+https://habr.com/ru/companies/jugru/articles/329728/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Никита Липский рассказывает о внутреннем устройстве Java Virtual Machine, её спецификации, реализациях, оптимизациях и текущих трендах в экосистеме JVM.
@@ -51,40 +76,7 @@
 ## Влияние языка на производительность
 - **Типизация**: Статически типизированные языки (Java, Kotlin, Scala) на JVM по своей природе быстрее динамических (Clojure, JRuby) из-за отсутствия
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-В выпусках мы уже обсуждали Java, Kotlin, Scala и даже Clojure, но теперь пришло время разобраться с основой популярности этих языков — Java Virtual Machine. Кто сможет лучше всего рассказать о внутреннем устройстве JVM? Конечно, тот, кто сам создавал одну из её реализаций! В этом выпуске вместе с Никитой Липским, инициатором проекта Excelsior JET — JVM с AOT компилятором, мы углубляемся в анатомию JVM, разбираемся с её спецификацией и различными реализациями, обсуждаем особенности оптимизаций, текущие проблемы и тренды в экосистеме JVM.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Катя Петрова, Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-
-Никита Липский – Спасение от Jar Hell с помощью Jigsaw Layers
-https://www.youtube.com/watch?v=KVdZyj7_KVM
-
-GeeCON Prague 2019: Nikita Lipsky - Escaping The Jar Hell With Jigsaw Layers
-https://www.youtube.com/watch?v=UXlASXkMeN0
-
-JVM Anatomy 101
-https://www.youtube.com/watch?v=BeMi8K0AFAc
-
-Никита Липский — Верификация Java-байткода: когда, как, а может отключить?
-https://www.youtube.com/watch?v=-OocG7tFIOQ
-
-Никита Липский — Модули Java 9. Почему не OSGi?
-https://www.youtube.com/watch?v=E3A6Z02TIjg&t=1374s
-
-Полный список всех остальных докладов Никиты
-https://habr.com/ru/companies/jugru/articles/329728/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: jvm, java, aot компиляция, jit компиляция, сборка мусора, многопоточность, java memory model, hotspot, graalvm, openjdk, excelsior jet, class loading, jni, reflection api, типизация
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

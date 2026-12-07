@@ -1,19 +1,52 @@
-================================================================================
 📌 ЭПИЗОД #420
-================================================================================
+Название: Podlodka #420 – Crystal
+Дата выхода: 2025-04-14
+Длительность: 01:40:12
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/420
+Аудио: https://soundcloud.com/podlodka/podlodka-420
+Ведущие: Екатерина Петрова, Егор Толстой
+Гости: Сергей Кузнецов
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Все языки программирования вдохновляются друг другом, но иногда эволюцию конкретных идей между языками отследить довольно сложно. Crystal – уникальный случай. Его авторы одновременно невероятно сильно любили синтаксис Ruby и компилируемые языки со статической типизацией. В итоге у них получился очень душевный язык, на котором можно выразительно описывать как высокоуровневую бизнес-логику, так и требовательный к производительности низкоуровневый код. Сергей Кузнецов - разработчик дебаггера для Crystal, поделился своей большой любовью к языку и рассказал много интересного про то, как он устроен.
 
-📝 НАЗВАНИЕ: Podlodka #420 – Crystal
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-📅 ДАТА ВЫХОДА: 14.04.2025
+Ведущие в выпуске:
+Катя Петрова, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:40:12
 
-🔗 ССЫЛКА: https://podlodka.io/420
+Полезные ссылки:
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-420
+Основной сайт Crystal
+https://www.crystal-lang.org
 
-👥 ГОСТИ:
-  • Сергей Кузнецов
+Ссылки на все мануалы (язык, библиотека и многое другое)
+https://www.crystal-lang.org/reference/ 
+
+Обзорная статья Сергея про Crystal  
+https://www.linkedin.com/pulse/crystal-lang-quest-rubys-soul-c-powered-world-sergey-kuznetsov-fssve/ 
+
+Документация по языку
+https://www.crystal-lang.org/reference/1.16/syntax_and_semantics/index.html 
+
+Документация по стандартной библиотеке
+https://www.crystal-lang.org/api/1.16.0/ 
+
+Кто спонсирует проект
+https://www.crystal-lang.org/sponsors/ 
+
+LavinMQ
+https://www.github.com/cloudamqp/lavinmq 
+
+Awesome Crystal (list of curated Crystal libraries)
+https://www.github.com/veelenga/awesome-crystal 
+
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Сергей Кузнецов рассказывает о языке программирования Crystal, объясняя его уникальность через сочетание синтаксиса Ruby и компилируемости со статической типизацией, а также делится своим опытом разработки дебаггера для этого языка.
@@ -55,47 +88,7 @@
 - Приглашение к сотрудничеству и развитию Crystal
 - Заключительные мысли о языке и его потенциале
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Все языки программирования вдохновляются друг другом, но иногда эволюцию конкретных идей между языками отследить довольно сложно. Crystal – уникальный случай. Его авторы одновременно невероятно сильно любили синтаксис Ruby и компилируемые языки со статической типизацией. В итоге у них получился очень душевный язык, на котором можно выразительно описывать как высокоуровневую бизнес-логику, так и требовательный к производительности низкоуровневый код. Сергей Кузнецов - разработчик дебаггера для Crystal, поделился своей большой любовью к языку и рассказал много интересного про то, как он устроен.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Катя Петрова, Егор Толстой
-
-
-Полезные ссылки:
-
-Основной сайт Crystal
-https://www.crystal-lang.org
-
-Ссылки на все мануалы (язык, библиотека и многое другое)
-https://www.crystal-lang.org/reference/ 
-
-Обзорная статья Сергея про Crystal  
-https://www.linkedin.com/pulse/crystal-lang-quest-rubys-soul-c-powered-world-sergey-kuznetsov-fssve/ 
-
-Документация по языку
-https://www.crystal-lang.org/reference/1.16/syntax_and_semantics/index.html 
-
-Документация по стандартной библиотеке
-https://www.crystal-lang.org/api/1.16.0/ 
-
-Кто спонсирует проект
-https://www.crystal-lang.org/sponsors/ 
-
-LavinMQ
-https://www.github.com/cloudamqp/lavinmq 
-
-Awesome Crystal (list of curated Crystal libraries)
-https://www.github.com/veelenga/awesome-crystal
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: crystal, ruby, kotlin, go, rust, llvm, developer experience, borrowchecker, union type, синтаксис
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

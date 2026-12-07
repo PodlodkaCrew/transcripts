@@ -1,19 +1,56 @@
-================================================================================
 📌 ЭПИЗОД #377
-================================================================================
+Название: Podlodka #377 – Сетевой код в играх
+Дата выхода: 2024-06-17
+Длительность: 01:58:45
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/377
+Аудио: https://soundcloud.com/podlodka/podlodka-377
+Ведущие: Евгений Кателла, Стас Цыганов, Егор Толстой
+Гости: Михаил Панин
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Любой мультиплеер – это набор очень хитрых иллюзий, которые создают ощущение одновременной игры в окружении, где ее принципиально не может быть. Михаил Панин, инженер VR в Meta, а в прошлом техлид популярных мобильных онлайн-игр, рассказал про то, как решаются сложнейшие задачи синхронизации состояний между игроками и сервером, и как программисты сетевого кода оперируют таймлайнами, по запутанности близкими к фильмам Нолана.
 
-📝 НАЗВАНИЕ: Podlodka #377 – Сетевой код в играх
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-📅 ДАТА ВЫХОДА: 17.06.2024
+Ведущие в выпуске:
+Евгений Кателла, Стас Цыганов, Егор Толстой
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:58:45
+Полезные ссылки:
 
-🔗 ССЫЛКА: https://podlodka.io/377
+Статьи Михаила на Хабре про сетевой код
+https://habr.com/ru/users/marsermd/
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-377
+Youtube Михаила
+https://youtube.com/@michaelpanin
 
-👥 ГОСТИ:
-  • Михаил Панин
+Инстаграм Михаила
+https://www.instagram.com/marsermd 
+
+Подборка материалов про сетевой код в играх
+https://github.com/ThusSpokeNomad/GameNetworkingResources
+
+Доклад про мультиплеер от Destiny
+https://www.gdcvault.com/play/1022246/Shared-World-Shooter-Destiny-s
+
+Доклад про latency в Call of Duty
+https://gdcvault.com/play/1023220/Fighting-Latency-on-Call-of
+
+GDC Networking Scripted Weapons and Abilities in 'Overwatch'
+https://www.youtube.com/watch?v=odSBJ49rzDo
+
+Replay Technology in Overwatch: Kill Cam, Gameplay, and Highlights
+https://www.youtube.com/watch?v=W4oZq4tn57w
+
+Networking Scripted Weapons and Abilities in Overwatch
+https://www.youtube.com/watch?v=ScyZjcjTlA4
+
+GafferOnGames
+https://gafferongames.com/
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Михаил Панин рассказывает о сложностях синхронизации состояний между игроками и сервером в мультиплеерных играх, а также о методах работы с таймлайнами в сетевом коде.
@@ -62,52 +99,7 @@
 - Разработка сетевого кода для игр — это создание качественной иллюзии, где технические решения тесно переплетены с гейм-дизайном.
 - Основные ресурсы для изучения темы — сайт `gafferongames.com` и доклады с конференции GDC, особенно от разработчиков Overwatch и Destiny.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Любой мультиплеер – это набор очень хитрых иллюзий, которые создают ощущение одновременной игры в окружении, где ее принципиально не может быть. Михаил Панин, инженер VR в Meta, а в прошлом техлид популярных мобильных онлайн-игр, рассказал про то, как решаются сложнейшие задачи синхронизации состояний между игроками и сервером, и как программисты сетевого кода оперируют таймлайнами, по запутанности близкими к фильмам Нолана.
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Стас Цыганов, Егор Толстой
-
-Полезные ссылки:
-
-Статьи Михаила на Хабре про сетевой код
-https://habr.com/ru/users/marsermd/
-
-Youtube Михаила
-https://youtube.com/@michaelpanin
-
-Инстаграм Михаила
-https://www.instagram.com/marsermd 
-
-Подборка материалов про сетевой код в играх
-https://github.com/ThusSpokeNomad/GameNetworkingResources
-
-Доклад про мультиплеер от Destiny
-https://www.gdcvault.com/play/1022246/Shared-World-Shooter-Destiny-s
-
-Доклад про latency в Call of Duty
-https://gdcvault.com/play/1023220/Fighting-Latency-on-Call-of
-
-GDC Networking Scripted Weapons and Abilities in 'Overwatch'
-https://www.youtube.com/watch?v=odSBJ49rzDo
-
-Replay Technology in Overwatch: Kill Cam, Gameplay, and Highlights
-https://www.youtube.com/watch?v=W4oZq4tn57w
-
-Networking Scripted Weapons and Abilities in Overwatch
-https://www.youtube.com/watch?v=ScyZjcjTlA4
-
-GafferOnGames
-https://gafferongames.com/
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: сетевой код, многопользовательские игры, ping, авторитарный сервер, клиентское предсказание, lag compensation, tickrate, шардирование, джиттер, тестирование, борьба с читерами, p2p, wallhack, aimbot, gafferongames
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

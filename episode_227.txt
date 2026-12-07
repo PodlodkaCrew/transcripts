@@ -1,19 +1,44 @@
-================================================================================
 📌 ЭПИЗОД #227
-================================================================================
+Название: Podlodka #227 – Статический анализ кода
+Дата выхода: 2021-08-03
+Длительность: 01:53:11
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/227
+Аудио: https://soundcloud.com/podlodka/podlodka-227-staticheskiy-analiz-koda
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Алексей Гопаченко
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+В этом выпуске обсуждаем статический анализ кода – инструмент, помогающий экономить тысячи часов времени разработчиков. Вместе с Алексеем Гопаченко из JetBrains разбираемся, почему статический анализ – это сильно больше, чем просто поиск ошибок в коде.
 
-📝 НАЗВАНИЕ: Podlodka #227 – Статический анализ кода
+Храните любые данные в гибком облачном хранилище от Selectel: https://slc.tl/o7Ojc
 
-📅 ДАТА ВЫХОДА: 03.08.2021
+Вчера стартовала конференция Podlodka TechLead Crew: https://podlodka.io/techcrew 
+Темы недель: “System Design” и “Качество системы”. А по промокоду “linter” приятная скидка!
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:53:11
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-🔗 ССЫЛКА: https://podlodka.io/227
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-227-staticheskiy-analiz-koda
+Ведущие в выпуске:
+Женя Кателла, Егор Толстой
 
-👥 ГОСТИ:
-  • Алексей Гопаченко
+Полезные ссылки:
+Tagir Valeev - Java SA in IJ
+https://youtu.be/xOgGhF4OB3U
+
+Rust SA interactivity, dependency tracking, incremental update https://www.youtube.com/watch?v=N6b44kMS6OM
+
+License audit in QD 
+https://blog.jetbrains.com/qodana/2021/07/qodana-license-audit/
+
+Доклад Ивана Пономарева с Heisenbug
+https://youtu.be/_Wv-PvZeRlI
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Алексей Гопаченко рассказывает о статическом анализе кода как о мощном инструменте, экономящем время разработчиков и выходящем за рамки простого поиска ошибок, в подкасте Podlodka #227.
@@ -73,40 +98,7 @@
 - Статический анализ — это мощный инструмент не только для поиска ошибок, но и для формирования инженерной культуры, автоматизации **quality gates** и фиксации лучших практик команды в виде кастомных правил.
 - Современные платформы, такие как `Qodana`, стремятся предоставить готовое решение для CI/CD, которое упрощает внедрение статического анализа и помогает управлять техническим долгом на протяжении всего жизненного цикла проекта.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-В этом выпуске обсуждаем статический анализ кода – инструмент, помогающий экономить тысячи часов времени разработчиков. Вместе с Алексеем Гопаченко из JetBrains разбираемся, почему статический анализ – это сильно больше, чем просто поиск ошибок в коде.
-
-Храните любые данные в гибком облачном хранилище от Selectel: https://slc.tl/o7Ojc
-
-Вчера стартовала конференция Podlodka TechLead Crew: https://podlodka.io/techcrew 
-Темы недель: “System Design” и “Качество системы”. А по промокоду “linter” приятная скидка!
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Женя Кателла, Егор Толстой
-
-Полезные ссылки:
-Tagir Valeev - Java SA in IJ
-https://youtu.be/xOgGhF4OB3U
-
-Rust SA interactivity, dependency tracking, incremental update https://www.youtube.com/watch?v=N6b44kMS6OM
-
-License audit in QD 
-https://blog.jetbrains.com/qodana/2021/07/qodana-license-audit/
-
-Доклад Ивана Пономарева с Heisenbug
-https://youtu.be/_Wv-PvZeRlI
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: статический анализ, quality gates, qodana, интеграция в ide, ci/cd, динамический анализ, data-flow анализ, taint-анализ, jetbrains, оптимизация, инкрементальный анализ, ast, ml-подходы, sarif, docker
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

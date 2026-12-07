@@ -1,7 +1,51 @@
 📌 ЭПИЗОД #496
-📝 НАЗВАНИЕ: Podlodka #496 – RAG
-📅 ДАТА ВЫХОДА: 2026-09-29
-🔗 ССЫЛКА: https://podlodka.io/496
+Название: Podlodka #496 – RAG
+Дата выхода: 2026-09-29
+Длительность: 01:37:30
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/496
+Аудио: https://soundcloud.com/podlodka/podlodka-496
+Ведущие: Евгений Кателла, Екатерина Петрова
+Гости: Алексей Григорьев
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Несколько лет назад никто толком и не знал, что такое RAG, а сейчас трудно себе представить агентскую работу без них. Retrieval augmented generation - что это такое, и почему скрестить LLM с поиском оказалось такой удачной идеей - разбираемся в выпуске!
+
+
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Twitter-аккаунт: https://twitter.com/PodcastPodlodka
+
+Ведущие в выпуске:
+Женя Кателла, Катя Петрова
+
+Полезные ссылки:
+
+AI Engineering Buildcamp: From RAG to Agents
+https://maven.com/alexey-grigorev/from-rag-to-agents   
+
+AI Engineering Field Guide
+https://github.com/alexeygrigorev/ai-engineering-field-guide  
+
+AI Shipping Labs
+https://aishippinglabs.com/  
+
+AI Shipping Blog
+https://aishippingblog.com/   
+
+DataTalks.Club
+https://datatalks.club/   
+
+Личный сайт гостя
+https://alexeygrigorev.com/  
+
+GitHub гостя
+https://github.com/alexeygrigorev  
+
+LinkedIn гостя
+https://www.linkedin.com/in/agrigorev/   
+
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 

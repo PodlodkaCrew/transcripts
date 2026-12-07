@@ -1,19 +1,45 @@
-================================================================================
 📌 ЭПИЗОД #176
-================================================================================
+Название: Podlodka #176 – GPT-3 и Natural Language Processing
+Дата выхода: 2020-08-10
+Длительность: 01:33:35
+Формат: Обычный выпуск
+Страница выпуска: https://podlodka.io/176
+Аудио: https://soundcloud.com/podlodka/podlodka-176-gpt-3-i-natural-language-processing
+Ведущие: Евгений Кателла, Егор Толстой
+Гости: Артем Родичев
+Полнота состава: ведущие — полный, гости — частичный
+Описание:
+Генерация фейк-ньюз, создание макета в Figma по литературному описанию, формирование SQL запросов из строки текста – это только часть возможных применений новой NLP-модели GPT-3. Чтобы разобраться в том, что происходит сейчас в сфере Natural Language Processing в целом, и с GPT-3 в частности, мы пригласили Артема Родичева, Head of AI в Реплике.
 
-📝 НАЗВАНИЕ: Podlodka #176 – GPT-3 и Natural Language Processing
+Поддержи лучший подкаст про IT:
+www.patreon.com/podlodka 
 
-📅 ДАТА ВЫХОДА: 10.08.2020
+Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
+Telegram-чат: https://t.me/podlodka  
+Telegram-канал: https://t.me/podlodkanews 
+Страница в Facebook: www.facebook.com/podlodkacast/ 
+Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
 
-⏱️ ПРОДОЛЖИТЕЛЬНОСТЬ: 01:33:35
+Ведущие в выпуске:
+Евгений Кателла, Егор Толстой
 
-🔗 ССЫЛКА: https://podlodka.io/176
-
-🎧 АУДИО: https://soundcloud.com/podlodka/podlodka-176-gpt-3-i-natural-language-processing
-
-👥 ГОСТИ:
-  • Артем Родичев
+Полезные ссылки:
+- How GPT3 Works - Visualizations and Animations
+https://jalammar.github.io/how-gpt3-works-visualizations-animations/
+- OpenAI Waitlist
+https://beta.openai.com/
+- Write With Transformer
+https://transformer.huggingface.co/
+- Reading Comprehension
+https://demo.allennlp.org/reading-comprehension
+- A state-of-the-art open source chatbot
+https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot/
+- Чат-бот блендер от фейсбука
+https://colab.research.google.com/drive/1JxuWRZCV0C7bfCR6gvrju8noagIUj0oi?usp=sharing
+- Towards a Conversational Agent that Can Chat About…Anything
+https://ai.googleblog.com/2020/01/towards-conversational-agent-that-can.html
+- Telegram-канал “Говорит AI”
+https://t.me/govorit_ai
 
 📋 КРАТКОЕ ОПИСАНИЕ:
 Артем Родичев рассказывает о применении GPT-3 в генерации фейк-ньюз, создании макетов в Figma по текстовым описаниям и формировании SQL запросов, а также обзоре текущего состояния сферы Natural Language Processing.
@@ -72,41 +98,7 @@
 - NLP проделал путь от простых правил до гигантских нейросетей, способных демонстрировать признаки интеллекта, обучаясь на масштабах всего интернета.
 - Модели вроде **GPT-3** открывают новые возможности, но также создают серьёзные этические вызовы и риски централизации технологий.
 
-📄 ПОЛНОЕ ОПИСАНИЕ:
-Генерация фейк-ньюз, создание макета в Figma по литературному описанию, формирование SQL запросов из строки текста – это только часть возможных применений новой NLP-модели GPT-3. Чтобы разобраться в том, что происходит сейчас в сфере Natural Language Processing в целом, и с GPT-3 в частности, мы пригласили Артема Родичева, Head of AI в Реплике.
-
-Поддержи лучший подкаст про IT:
-www.patreon.com/podlodka 
-
-Также ждем вас, ваши лайки, репосты и комменты в мессенджерах и соцсетях! 
-Telegram-чат: https://t.me/podlodka  
-Telegram-канал: https://t.me/podlodkanews 
-Страница в Facebook: www.facebook.com/podlodkacast/ 
-Twitter-аккаунт: https://twitter.com/PodlodkaPodcast  
-
-Ведущие в выпуске:
-Евгений Кателла, Егор Толстой
-
-Полезные ссылки:
-- How GPT3 Works - Visualizations and Animations
-https://jalammar.github.io/how-gpt3-works-visualizations-animations/
-- OpenAI Waitlist
-https://beta.openai.com/
-- Write With Transformer
-https://transformer.huggingface.co/
-- Reading Comprehension
-https://demo.allennlp.org/reading-comprehension
-- A state-of-the-art open source chatbot
-https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot/
-- Чат-бот блендер от фейсбука
-https://colab.research.google.com/drive/1JxuWRZCV0C7bfCR6gvrju8noagIUj0oi?usp=sharing
-- Towards a Conversational Agent that Can Chat About…Anything
-https://ai.googleblog.com/2020/01/towards-conversational-agent-that-can.html
-- Telegram-канал “Говорит AI”
-https://t.me/govorit_ai
-
 🏷️ КЛЮЧЕВЫЕ СЛОВА: nlp, gpt-3, трансформер, deep learning, transfer learning, машинное обучение, искусственный интеллект, chatbot, replika, этика, few-shot learning, тест тьюринга, hugging face, dialogflow, reinforcement learning
-
 
 ---------------------------------------- РАСШИФРОВКА ----------------------------------------
 
